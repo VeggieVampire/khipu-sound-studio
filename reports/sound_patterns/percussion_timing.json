@@ -1,0 +1,5174 @@
+{
+  "method": "Exact ratios of adjacent physical knot spacings and written note onset intervals, one tempo scale, both readings. Separate uniform pulse matches. Overlapping windows are not independent tests.",
+  "limits": "Twist U remains unknown, not untwisted or drums. No explicitly untwisted cord label occurs in the parsed cord-twist field. Historical note timings are not drum scores. No accent annotations are available; knot count cannot validate an accent correspondence here. Existing Holm controls are linked, not new p-values. Different Bach and historical search spaces prevent direct inferential comparison of match counts.",
+  "cord_twist_inventory": {
+    "U": 7440,
+    "Z": 3385,
+    "S": 50616
+  },
+  "counts": {
+    "8:unknown_present:nonuniform:windows": 14,
+    "8:unknown_present:nonuniform:historical_matches": 0,
+    "8:unknown_present:nonuniform:bach_matches": 0,
+    "8:fully_S_Z:nonuniform:windows": 1,
+    "8:fully_S_Z:nonuniform:historical_matches": 0,
+    "8:fully_S_Z:nonuniform:bach_matches": 0,
+    "8:fully_S_Z:uniform:windows": 1,
+    "8:fully_S_Z:uniform:historical_matches": 1,
+    "8:fully_S_Z:uniform:bach_matches": 1,
+    "4:fully_S_Z:nonuniform:windows": 407,
+    "4:fully_S_Z:nonuniform:historical_matches": 15,
+    "4:fully_S_Z:nonuniform:bach_matches": 11,
+    "4:unknown_present:nonuniform:windows": 127,
+    "4:unknown_present:nonuniform:historical_matches": 12,
+    "4:unknown_present:nonuniform:bach_matches": 11,
+    "4:unknown_present:uniform:windows": 1,
+    "4:unknown_present:uniform:historical_matches": 1,
+    "4:unknown_present:uniform:bach_matches": 1,
+    "4:fully_S_Z:uniform:windows": 19,
+    "4:fully_S_Z:uniform:historical_matches": 19,
+    "4:fully_S_Z:uniform:bach_matches": 19
+  },
+  "matches": [
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 8,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(12.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(19.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "El Tupamaro",
+        "voice": "bass",
+        "start_measure": 1,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 8,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(19.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(12.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "El Tupamaro",
+        "voice": "bass",
+        "start_measure": 1,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p15s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 29,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "U",
+        "Z"
+      ],
+      "tokens": [
+        "3L(4.0,Z),3",
+        "2L(19.0,Z),2",
+        "2L(24.0,U),2",
+        "2L(34.0,Z),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "15",
+        "5",
+        "10"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 18,
+        "end_measure": 19,
+        "gaps_beats": [
+          "3",
+          "1",
+          "2"
+        ],
+        "holds_beats": [
+          "3.0",
+          "1.0",
+          "2.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p15s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 29,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "Z",
+        "U",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "2L(34.0,Z),2",
+        "2L(24.0,U),2",
+        "2L(19.0,Z),2",
+        "3L(4.0,Z),3"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "10",
+        "5",
+        "15"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 14,
+        "gaps_beats": [
+          "2",
+          "1",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "1.0",
+          "2.0",
+          "0.5"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p22s1s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 42,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "Z",
+        "U",
+        "U",
+        "Z"
+      ],
+      "tokens": [
+        "1S(11.0,Z),10",
+        "20L(7.0,U),20",
+        "1S(5.0,U),10",
+        "8L(2.0,Z),8"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "4",
+        "2",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 16,
+        "end_measure": 18,
+        "gaps_beats": [
+          "4",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p23s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 44,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "U",
+        "Z",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "1S(4.0,U),10",
+        "1S(9.0,Z),10",
+        "1S(19.0,U),10",
+        "1S(29.0,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "5",
+        "10",
+        "10"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p23s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 44,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "U",
+        "U",
+        "Z",
+        "U"
+      ],
+      "tokens": [
+        "1S(29.0,U),10",
+        "1S(19.0,U),10",
+        "1S(9.0,Z),10",
+        "1S(4.0,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "10",
+        "10",
+        "5"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/20",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p26s1s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 51,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "U"
+      ],
+      "tokens": [
+        "1S(3.0,Z),10",
+        "2L(8.0,Z),2",
+        "8L(18.0,Z),8",
+        "2L(28.0,U),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "5",
+        "10",
+        "10"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p26s1s1",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 51,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "Z",
+      "knot_twists": [
+        "U",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "2L(28.0,U),2",
+        "8L(18.0,Z),8",
+        "2L(8.0,Z),2",
+        "1S(3.0,Z),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "10",
+        "10",
+        "5"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/20",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0026",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0026.xlsx",
+      "row": 2,
+      "events": 4,
+      "start": 6,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "1S(40.5,U),10",
+        "1S(37.5,U),10",
+        "1S(34.5,U),10",
+        "1S(30.0,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3",
+        "3",
+        "9/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 3,
+        "end_measure": 4,
+        "gaps_beats": [
+          "2",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0030",
+      "cord": "p40",
+      "source": "data/raw/fieldguide/KH0030.xlsx",
+      "row": 46,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "U",
+        "U",
+        "U",
+        "S"
+      ],
+      "tokens": [
+        "2L(4.0,U),2000",
+        "2L(9.0,U),200",
+        "2L(14.0,U),20",
+        "3L(19.0,S),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "5",
+        "5",
+        "5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0030",
+      "cord": "p40",
+      "source": "data/raw/fieldguide/KH0030.xlsx",
+      "row": 46,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "U",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "3L(19.0,S),3",
+        "2L(14.0,U),20",
+        "2L(9.0,U),200",
+        "2L(4.0,U),2000"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "5",
+        "5",
+        "5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/5",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0047",
+      "cord": "p53",
+      "source": "data/raw/fieldguide/KH0047.xlsx",
+      "row": 55,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "4L(8.5,U),4",
+        "4L(10.5,U),4",
+        "6L(12.5,U),6",
+        "4L(15.5,U),4"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 3,
+        "end_measure": 4,
+        "gaps_beats": [
+          "2",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "start": 3,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "Z",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "1S(41.5,U),10",
+        "3L(43.0,Z),3",
+        "1S(46.0,U),10",
+        "1S(49.0,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3/2",
+        "3",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "start": 3,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "U",
+        "Z",
+        "U"
+      ],
+      "tokens": [
+        "1S(49.0,U),10",
+        "1S(46.0,U),10",
+        "3L(43.0,Z),3",
+        "1S(41.5,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3",
+        "3",
+        "3/2"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/6",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "start": 5,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "U",
+        "U",
+        "U"
+      ],
+      "tokens": [
+        "1S(53.0,U),10",
+        "6L(51.0,U),6",
+        "1S(49.0,U),10",
+        "1S(46.0,U),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 3,
+        "end_measure": 4,
+        "gaps_beats": [
+          "2",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "start": 9,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "U",
+        "Z",
+        "U",
+        "Z"
+      ],
+      "tokens": [
+        "8L(63.5,U),8",
+        "1E(59.5,Z),1",
+        "1S(57.5,U),10",
+        "2L(54.5,Z),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "4",
+        "2",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 16,
+        "end_measure": 18,
+        "gaps_beats": [
+          "4",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0241",
+      "cord": "p12",
+      "source": "data/raw/fieldguide/KH0241.xlsx",
+      "row": 16,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "2L(4.5,Z),2",
+        "1E(10.0,Z),1",
+        "1E(15.5,Z),1",
+        "3L(21.0,Z),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "11/2",
+        "11/2",
+        "11/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/11",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0241",
+      "cord": "p12",
+      "source": "data/raw/fieldguide/KH0241.xlsx",
+      "row": 16,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "3L(21.0,Z),3",
+        "1E(15.5,Z),1",
+        "1E(10.0,Z),1",
+        "2L(4.5,Z),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "11/2",
+        "11/2",
+        "11/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/11",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0251",
+      "cord": "p7s5s3",
+      "source": "data/raw/fieldguide/KH0251.xlsx",
+      "row": 23,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(5.5,S),1",
+        "1E(8.5,S),1",
+        "1E(9.5,S),1",
+        "1E(11.5,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 18,
+        "end_measure": 19,
+        "gaps_beats": [
+          "3",
+          "1",
+          "2"
+        ],
+        "holds_beats": [
+          "3.0",
+          "1.0",
+          "2.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0251",
+      "cord": "p7s5s3",
+      "source": "data/raw/fieldguide/KH0251.xlsx",
+      "row": 23,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(11.5,S),1",
+        "1E(9.5,S),1",
+        "1E(8.5,S),1",
+        "1E(5.5,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "1",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 14,
+        "gaps_beats": [
+          "2",
+          "1",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "1.0",
+          "2.0",
+          "0.5"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0251",
+      "cord": "p7s5s3",
+      "source": "data/raw/fieldguide/KH0251.xlsx",
+      "row": 23,
+      "events": 4,
+      "start": 2,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(8.5,S),1",
+        "1E(9.5,S),1",
+        "1E(11.5,S),1",
+        "1E(14.5,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "2",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 5,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "0.5"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0332",
+      "cord": "p4s16",
+      "source": "data/raw/fieldguide/KH0332.xlsx",
+      "row": 42,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "U",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "6L(28.0,S),6",
+        "1S(24.0,S),10",
+        "1S(22.0,S),10",
+        "3L(14.0,Z),3"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "4",
+        "2",
+        "8"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 15,
+        "end_measure": 17,
+        "gaps_beats": [
+          "2",
+          "1",
+          "4"
+        ],
+        "holds_beats": [
+          "2.0",
+          "1.0",
+          "2.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p29s1",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 32,
+      "events": 4,
+      "start": 4,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "4L(8.0,Z),4",
+        "1E(12.0,S),1",
+        "1E(12.4,S),1",
+        "1E(12.8,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "4",
+        "2/5",
+        "2/5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 10,
+        "end_measure": 11,
+        "gaps_beats": [
+          "5",
+          "1/2",
+          "1/2"
+        ],
+        "holds_beats": [
+          "4.0",
+          "0.5",
+          "0.5",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "5/4",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p29s1s2",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 34,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "6L(8.0,Z),6",
+        "1E(12.0,S),1",
+        "1E(12.4,S),1",
+        "1E(12.8,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "4",
+        "2/5",
+        "2/5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 10,
+        "end_measure": 11,
+        "gaps_beats": [
+          "5",
+          "1/2",
+          "1/2"
+        ],
+        "holds_beats": [
+          "4.0",
+          "0.5",
+          "0.5",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "5/4",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p30s1s1",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 37,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "6L(1.0,Z),6",
+        "2L(4.0,Z),2",
+        "1E(7.0,S),1",
+        "5L(10.0,Z),5"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3",
+        "3",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p30s1s1",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 37,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "5L(10.0,Z),5",
+        "1E(7.0,S),1",
+        "2L(4.0,Z),2",
+        "6L(1.0,Z),6"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3",
+        "3",
+        "3"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(2.5,Z),2",
+        "1E(4.0,S),1",
+        "1E(5.5,S),1",
+        "1E(7.0,S),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1E(7.0,S),1",
+        "1E(5.5,S),1",
+        "1E(4.0,S),1",
+        "2L(2.5,Z),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p34",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 43,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.5,S),1",
+        "1E(4.0,S),1",
+        "1E(5.5,S),1",
+        "1E(7.0,S),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p34",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 43,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(7.0,S),1",
+        "1E(5.5,S),1",
+        "1E(4.0,S),1",
+        "1E(2.5,S),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p45",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 54,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "3L(2.5,Z),3",
+        "3L(4.0,Z),3",
+        "3L(5.5,Z),3",
+        "3L(7.0,Z),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p45",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 54,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "3L(7.0,Z),3",
+        "3L(5.5,Z),3",
+        "3L(4.0,Z),3",
+        "3L(2.5,Z),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p47",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 56,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.0,S),1",
+        "1E(4.0,S),1",
+        "1E(6.0,S),1",
+        "1E(7.0,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "1"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/4",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p47",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 56,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(7.0,S),1",
+        "1E(6.0,S),1",
+        "1E(4.0,S),1",
+        "1E(2.0,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "2",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p49",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.0,S),1",
+        "1E(2.4,S),1",
+        "1E(2.8,S),1",
+        "1E(3.2,S),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "2/5",
+        "2/5",
+        "2/5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "5/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p49",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(3.2,S),1",
+        "1E(2.8,S),1",
+        "1E(2.4,S),1",
+        "1E(2.0,S),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "2/5",
+        "2/5",
+        "2/5"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "5/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0419",
+      "cord": "p2",
+      "source": "data/raw/fieldguide/KH0419.xlsx",
+      "row": 3,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "U",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "1E(3.5,Z),1",
+        "1E(7.0,U),1",
+        "1E(14.0,Z),1",
+        "1E(21.0,Z),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "7/2",
+        "7",
+        "7"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "2/7",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0419",
+      "cord": "p2",
+      "source": "data/raw/fieldguide/KH0419.xlsx",
+      "row": 3,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "U",
+        "Z"
+      ],
+      "tokens": [
+        "1E(21.0,Z),1",
+        "1E(14.0,Z),1",
+        "1E(7.0,U),1",
+        "1E(3.5,Z),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "7",
+        "7",
+        "7/2"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/14",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0426",
+      "cord": "p32",
+      "source": "data/raw/fieldguide/KH0426.xlsx",
+      "row": 40,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "1S(21.0,Z),1000",
+        "1S(28.5,Z),100",
+        "1S(36.0,Z),10",
+        "9L(43.5,Z),9"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "15/2",
+        "15/2",
+        "15/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/15",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0426",
+      "cord": "p32",
+      "source": "data/raw/fieldguide/KH0426.xlsx",
+      "row": 40,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "9L(43.5,Z),9",
+        "1S(36.0,Z),10",
+        "1S(28.5,Z),100",
+        "1S(21.0,Z),1000"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "15/2",
+        "15/2",
+        "15/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/15",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0453",
+      "cord": "p20s1s1",
+      "source": "data/raw/fieldguide/KH0453.xlsx",
+      "row": 51,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "U",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "7SP(16.0,U),7",
+        "1S(22.0,Z),10",
+        "1S(24.0,Z),10",
+        "1S(26.0,Z),10"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "6",
+        "2",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "3",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "3.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0453",
+      "cord": "p20s1s1",
+      "source": "data/raw/fieldguide/KH0453.xlsx",
+      "row": 51,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "unknown_present",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "U"
+      ],
+      "tokens": [
+        "1S(26.0,Z),10",
+        "1S(24.0,Z),10",
+        "1S(22.0,Z),10",
+        "7SP(16.0,U),7"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "6"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 7,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/4",
+          "1/4",
+          "3/4"
+        ],
+        "holds_beats": [
+          "0.25",
+          "0.25",
+          "0.75",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/8",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0476",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0476.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "6L(12.0,Z),6",
+        "4L(15.0,Z),4",
+        "3L(16.0,Z),3",
+        "2L(17.0,Z),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "3",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "3.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0476",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0476.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "2L(17.0,Z),2",
+        "3L(16.0,Z),3",
+        "4L(15.0,Z),4",
+        "6L(12.0,Z),6"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "3"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 7,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/4",
+          "1/4",
+          "3/4"
+        ],
+        "holds_beats": [
+          "0.25",
+          "0.25",
+          "0.75",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/4",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0476",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0476.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "4L(15.0,Z),4",
+        "3L(16.0,Z),3",
+        "2L(17.0,Z),2",
+        "3L(18.0,Z),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0476",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0476.xlsx",
+      "row": 58,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "3L(18.0,Z),3",
+        "2L(17.0,Z),2",
+        "3L(16.0,Z),3",
+        "4L(15.0,Z),4"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p9s1",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 16,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "4L(8.0,S),4",
+        "1E(6.0,S),1",
+        "2L(4.5,S),2",
+        "2L(4.0,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "3/2",
+        "1/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 16,
+        "end_measure": 18,
+        "gaps_beats": [
+          "4",
+          "3",
+          "1"
+        ],
+        "holds_beats": [
+          "2.0",
+          "3.0",
+          "1.0",
+          "4.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p9s1",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 16,
+      "events": 4,
+      "start": 2,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(6.0,S),1",
+        "4L(8.0,S),4",
+        "5L(10.0,S),5",
+        "2L(11.0,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "1"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "1/4"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "0.25",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/4",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p9s1",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 16,
+      "events": 4,
+      "start": 2,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(11.0,S),2",
+        "5L(10.0,S),5",
+        "4L(8.0,S),4",
+        "1E(6.0,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "2",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 4,
+        "gaps_beats": [
+          "1",
+          "2",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "2.0",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.0,S),1",
+        "1E(2.5,S),1",
+        "1E(3.5,S),1",
+        "4L(4.0,S),4"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "2",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "4L(4.0,S),4",
+        "1E(3.5,S),1",
+        "1E(2.5,S),1",
+        "1E(2.0,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1/2",
+        "1",
+        "1/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "2",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.5,S),1",
+        "1E(3.5,S),1",
+        "4L(4.0,S),4",
+        "9L(4.5,S),9"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "1/2",
+        "1/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 19,
+        "end_measure": 20,
+        "gaps_beats": [
+          "2",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "2.0",
+          "1.0",
+          "1.0",
+          "4.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "9L(4.5,S),9",
+        "4L(4.0,S),4",
+        "1E(3.5,S),1",
+        "1E(2.5,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "2"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "2.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 2,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(3.5,S),1",
+        "4L(4.0,S),4",
+        "9L(4.5,S),9",
+        "7L(6.0,S),7"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1/2",
+        "1/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "El Tuppamaro",
+        "voice": "violin",
+        "start_measure": 7,
+        "end_measure": 7,
+        "gaps_beats": [
+          "1/4",
+          "1/4",
+          "3/4"
+        ],
+        "holds_beats": [
+          "0.25",
+          "0.25",
+          "0.75",
+          "0.25"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 62,
+      "events": 4,
+      "start": 2,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "7L(6.0,S),7",
+        "9L(4.5,S),9",
+        "4L(4.0,S),4",
+        "1E(3.5,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "3/2",
+        "1/2",
+        "1/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "3",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "3.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42s1",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 63,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(2.0,S),2",
+        "1E(3.0,S),1",
+        "4L(4.0,S),4",
+        "7L(10.0,S),7"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "6"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 7,
+        "end_measure": 8,
+        "gaps_beats": [
+          "1/2",
+          "1/2",
+          "3"
+        ],
+        "holds_beats": [
+          "0.5",
+          "0.5",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0477",
+      "cord": "p42s1",
+      "source": "data/raw/fieldguide/KH0477.xlsx",
+      "row": 63,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "7L(10.0,S),7",
+        "4L(4.0,S),4",
+        "1E(3.0,S),1",
+        "2L(2.0,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "6",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 6,
+        "end_measure": 7,
+        "gaps_beats": [
+          "3",
+          "1/2",
+          "1/2"
+        ],
+        "holds_beats": [
+          "2.0",
+          "0.5",
+          "0.5",
+          "3.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 182,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(1.5,S),2",
+        "2L(2.5,S),2",
+        "2L(3.5,S),2",
+        "2L(4.5,S),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 182,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(4.5,S),2",
+        "2L(3.5,S),2",
+        "2L(2.5,S),2",
+        "2L(1.5,S),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1E(1.0,Z),1",
+        "1E(2.0,Z),1",
+        "1E(3.0,Z),1",
+        "2L(4.0,S),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "2L(4.0,S),2",
+        "1E(3.0,Z),1",
+        "1E(2.0,Z),1",
+        "1E(1.0,Z),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p182s1s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 189,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(2.5,S),2",
+        "2L(3.5,S),2",
+        "2L(4.5,S),2",
+        "2L(5.5,S),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p182s1s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 189,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(5.5,S),2",
+        "2L(4.5,S),2",
+        "2L(3.5,S),2",
+        "2L(2.5,S),2"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p185s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 197,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(2.0,Z),1",
+        "2L(3.5,S),2",
+        "4L(5.0,S),4",
+        "3L(6.5,S),3"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p185s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 197,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "3L(6.5,S),3",
+        "4L(5.0,S),4",
+        "2L(3.5,S),2",
+        "1E(2.0,Z),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p186s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 200,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "1E(2.0,Z),1",
+        "1E(3.5,Z),1",
+        "1E(5.0,Z),1",
+        "1E(6.5,Z),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p186s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 200,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "tokens": [
+        "1E(6.5,Z),1",
+        "1E(5.0,Z),1",
+        "1E(3.5,Z),1",
+        "1E(2.0,Z),1"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p187s1",
+      "source": "data/raw/fieldguide/KH0517.xlsx",
+      "row": 203,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(6.5,S),2",
+        "2L(5.5,S),2",
+        "2L(4.5,S),2",
+        "2L(3.0,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 3,
+        "end_measure": 4,
+        "gaps_beats": [
+          "2",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0678",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0678.xlsx",
+      "row": 56,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(15.0,S),10",
+        "1S(17.0,Z),10",
+        "1S(19.0,S),10",
+        "1S(21.0,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0678",
+      "cord": "p50",
+      "source": "data/raw/fieldguide/KH0678.xlsx",
+      "row": 56,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(21.0,Z),10",
+        "1S(19.0,S),10",
+        "1S(17.0,Z),10",
+        "1S(15.0,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "2",
+        "2",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1/2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(12.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(15.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(12.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(13.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(16.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(13.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 2,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 2,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(17.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(14.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 3,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(18.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 3,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(18.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(15.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 4,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "tokens": [
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(19.5,Z),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "events": 4,
+      "start": 4,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "Z",
+        "S",
+        "Z",
+        "S"
+      ],
+      "tokens": [
+        "1S(19.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(16.5,S),10"
+      ],
+      "uniform": true,
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 1,
+        "end_measure": 2,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0694",
+      "cord": "p98s1",
+      "source": "data/raw/fieldguide/KH0694.xlsx",
+      "row": 125,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(5.0,S),2",
+        "2L(3.0,S),2",
+        "2L(2.0,S),2",
+        "2L(0.5,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "2",
+        "1",
+        "3/2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 16,
+        "end_measure": 18,
+        "gaps_beats": [
+          "4",
+          "2",
+          "3"
+        ],
+        "holds_beats": [
+          "2.0",
+          "2.0",
+          "3.0",
+          "1.0"
+        ]
+      },
+      "beats_per_cm": "2",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0694",
+      "cord": "p98s1",
+      "source": "data/raw/fieldguide/KH0694.xlsx",
+      "row": 125,
+      "events": 4,
+      "start": 1,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "2L(2.0,S),2",
+        "2L(3.0,S),2",
+        "2L(5.0,S),2",
+        "1E(6.0,S),1"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "2",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "2",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0694",
+      "cord": "p98s1",
+      "source": "data/raw/fieldguide/KH0694.xlsx",
+      "row": 125,
+      "events": 4,
+      "start": 1,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "cord_twist": "S",
+      "knot_twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "tokens": [
+        "1E(6.0,S),1",
+        "2L(5.0,S),2",
+        "2L(3.0,S),2",
+        "2L(2.0,S),2"
+      ],
+      "uniform": false,
+      "physical_gaps_cm": [
+        "1",
+        "2",
+        "1"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "2",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "2.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "previous_timing_test_holm_p": 1.0
+    }
+  ],
+  "joint_timing_hold_matches": [
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p32",
+      "row": 41,
+      "events": 4,
+      "start": 0,
+      "reverse": true,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "2/3",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "alto",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "tenor",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 2,
+        "end_measure": 3,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 5,
+        "end_measure": 6,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 12,
+        "end_measure": 13,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    },
+    {
+      "khipu": "KH0517",
+      "cord": "p180s1s1",
+      "row": 183,
+      "events": 4,
+      "start": 0,
+      "reverse": false,
+      "twist_status": "fully_S_Z",
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1"
+      ],
+      "hold_weights": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "target": {
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "start_measure": 15,
+        "end_measure": 16,
+        "gaps_beats": [
+          "1",
+          "1",
+          "1"
+        ],
+        "holds_beats": [
+          "1.0",
+          "1.0",
+          "1.0",
+          "2.0"
+        ]
+      },
+      "beats_per_cm": "1",
+      "hold_beats_per_weight": "1",
+      "rule": "L turn count gives hold weight; other individual knots=1; separate global scales for onset timing and holds",
+      "previous_timing_test_holm_p": 1.0
+    }
+  ]
+}
