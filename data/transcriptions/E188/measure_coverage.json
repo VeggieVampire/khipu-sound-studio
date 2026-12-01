@@ -1,0 +1,746 @@
+[
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 1,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      280,
+      265,
+      395,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      90,
+      18,
+      155,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 2,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      395,
+      265,
+      526,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      155,
+      18,
+      217,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 3,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      526,
+      265,
+      622,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      217,
+      18,
+      277,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 4,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      622,
+      265,
+      733,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      277,
+      18,
+      345,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 5,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      733,
+      265,
+      863,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      345,
+      18,
+      405,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 6,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      863,
+      265,
+      976,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      405,
+      18,
+      472,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 7,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      976,
+      265,
+      1081,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      472,
+      18,
+      539,
+      63
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "violin",
+    "measure": 8,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      1081,
+      265,
+      1206,
+      350
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      45,
+      150,
+      120,
+      185
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 1,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      280,
+      465,
+      395,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      90,
+      103,
+      155,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 2,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      395,
+      465,
+      526,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      155,
+      103,
+      217,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 3,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      526,
+      465,
+      622,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      217,
+      103,
+      277,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 4,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      622,
+      465,
+      733,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      277,
+      103,
+      345,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 5,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      733,
+      465,
+      863,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      345,
+      103,
+      405,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 6,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      863,
+      465,
+      976,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      405,
+      103,
+      472,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 7,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      976,
+      465,
+      1081,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      472,
+      103,
+      539,
+      134
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "bass",
+    "measure": 8,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      1081,
+      465,
+      1206,
+      540
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      45,
+      234,
+      120,
+      259
+    ],
+    "source_state": "notated",
+    "normalized_span_quarters": "2",
+    "explicit_rest": null
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 1,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      280,
+      375,
+      395,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      90,
+      68,
+      155,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 2,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      395,
+      375,
+      526,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      155,
+      68,
+      217,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 3,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      526,
+      375,
+      622,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      217,
+      68,
+      277,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 4,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      622,
+      375,
+      733,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      277,
+      68,
+      345,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 5,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      733,
+      375,
+      863,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      345,
+      68,
+      405,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 6,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      863,
+      375,
+      976,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      405,
+      68,
+      472,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 7,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      976,
+      375,
+      1081,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      472,
+      68,
+      539,
+      97
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  },
+  {
+    "work_id": "E188",
+    "part": "voice",
+    "measure": 8,
+    "source_folio": "E188",
+    "source_system": 1,
+    "meter": "2/4",
+    "key_signature": {
+      "sharps": [
+        "F"
+      ]
+    },
+    "tempo_text": "Alegro.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      1081,
+      375,
+      1206,
+      445
+    ],
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      45,
+      196,
+      120,
+      221
+    ],
+    "source_state": "blank_staff",
+    "normalized_span_quarters": "2",
+    "explicit_rest": false
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "id": "U-E188-accidental-m2",
+    "event_ids": [
+      "E188:violin:m2:e2"
+    ],
+    "issue": "Primary accidental glyph not confidently distinguished at archived resolution",
+    "primary_reading_candidates": [
+      "D natural",
+      "D sharp"
+    ],
+    "edition_reading": "D sharp",
+    "normalized_choice": "D#5",
+    "action": "Excluded from strict absolute-pitch comparisons; contour/rank may be used only if invariant over alternatives",
+    "source_bbox": [
+      395,
+      265,
+      526,
+      350
+    ]
+  },
+  {
+    "id": "U-E188-accidental-m4",
+    "event_ids": [
+      "E188:violin:m4:e2"
+    ],
+    "issue": "Primary accidental glyph not confidently distinguished at archived resolution",
+    "primary_reading_candidates": [
+      "D natural",
+      "D sharp"
+    ],
+    "edition_reading": "D sharp",
+    "normalized_choice": "D#5",
+    "action": "Excluded from strict absolute-pitch comparisons; contour/rank may be used only if invariant over alternatives",
+    "source_bbox": [
+      622,
+      265,
+      733,
+      350
+    ]
+  },
+  {
+    "id": "U-E188-accidental-m8",
+    "event_ids": [
+      "E188:violin:m8:e2"
+    ],
+    "issue": "Primary accidental glyph not confidently distinguished at archived resolution",
+    "primary_reading_candidates": [
+      "D natural",
+      "D sharp"
+    ],
+    "edition_reading": "D sharp",
+    "normalized_choice": "D#5",
+    "action": "Excluded from strict absolute-pitch comparisons; contour/rank may be used only if invariant over alternatives",
+    "source_bbox": [
+      1081,
+      265,
+      1206,
+      350
+    ]
+  },
+  {
+    "id": "U-E188-vocal-blank",
+    "measures": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "part": "voice",
+    "issue": "Primary vocal staff is blank, not an explicit sequence of rests. Palmiero prints editorial bracketed silence.",
+    "action": "Recorded as blank measures; no invented rest events."
+  },
+  {
+    "id": "U-E188-voice-clef",
+    "part": "voice",
+    "issue": "Original vocal clef not yet resolved for later sung passages; modern edition uses G2.",
+    "action": "No vocal pitches inferred from the present blank excerpt."
+  }
+]

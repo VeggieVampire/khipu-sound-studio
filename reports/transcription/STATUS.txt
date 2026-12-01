@@ -1,0 +1,51 @@
+Transcription checkpoint — 2026-12-01 (America/Chicago)
+
+Worktree: C:\Users\farro\codex-worktrees\khipu-song-transcription
+Branch: codex/song-transcription
+Base commit: 6351ebbc837f64985bb97f5a12c3a1bfffacbfbb
+Applicable AGENTS.md files found: none.
+
+Completed in this checkpoint
+- E188 El Tupamaro, measures 1–8, violin and bass: 52 note events,
+  with rational onsets/durations, pitch spelling, key accidentals, explicit
+  accidental status, voice/measure identities and source-image bounding boxes.
+- 24 part/measure coverage records, including eight blank vocal measures.
+  Blank manuscript staves are not silently converted to explicit written rests.
+- Original Real Biblioteca notation and Palmiero's 2011 edited notation remain
+  separate linked sources. Four source files are hashed in the source manifest.
+- Three D-accidental events have a clear secondary-edition sharp but an uncertain
+  manuscript glyph. Both candidate readings remain; they are excluded from
+  strict absolute-pitch comparisons. Contours are used only when every retained
+  accidental alternative gives the same contour.
+- 32 ranked exploratory candidates, with rhythm, fixed twist-direction,
+  repeat/change and the existing spacing-to-interval-shape hypotheses separated.
+  No raw sources, shared datasets or decoding rules were modified.
+
+Inspectable candidates
+1. KH0679 / p35, El Tupamaro violin measures 4–6: eight notes (8/36 of
+   the checked violin passage), seven of seven pitch-direction transitions.
+   Source and target: -1,+1,-1,+1,-1,+1,-1. This is direction only;
+   physical timing and interval sizes do not follow from that match.
+2. KH0679 / p35, bass measures 1–4: eight equal onsets (8/16 checked bass
+   events). Equal spacing is a simple/common pulse pattern, explicitly labeled.
+3. KH0015 / p22s1s1, violin measures 5–6: four notes, measured gap values
+   4,2,3 matching absolute interval-shape values 4,2,3 under the existing
+   exploratory magnitude hypothesis. This does not establish musical semantics.
+
+Validation
+Run python -B reports/transcription/validate_transcription.py from this worktree.
+Checks cover exact measure sums, continuous instrumental coverage, pitch spelling,
+source-file hashes, bounding boxes, source khipu events and candidate arithmetic.
+No fresh significance tests were run for the new musical targets; these are
+inspectable similarities, not decipherment or independent validation.
+
+Remaining work
+- E188 measures 9–34, including the vocal entrance and source clef, remain to be
+  fully transcribed and checked. End repeat and all later tuplets/rests are not
+  claimed complete by this checkpoint.
+- E191(b), the second Tupamaro work, remains to be completed after E188.
+- The remainder of the twenty-work corpus is not complete.
+- No new uncommitted source-repository music file was needed: all four musical
+  inputs are already in the base commit. The newer uncommitted PROGRESS.md and
+  SOURCES.md were read without copying; their origin/hashes are retained in
+  source_context_manifest.json. Original-folder changes remain untouched.

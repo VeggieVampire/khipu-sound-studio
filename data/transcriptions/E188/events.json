@@ -1,0 +1,3166 @@
+{
+  "work_id": "E188",
+  "title_manuscript": "Tonada el tupamaro. Caxamarca.",
+  "piece_extent_estimate": 34,
+  "completion_status": "source_checked_passage_m1_to_m8_only",
+  "full_piece_complete": false,
+  "normalization": {
+    "time_unit": "quarter note",
+    "meter": "2/4",
+    "source_pitch_not_equal_temperament_claim": true,
+    "repeat_policy": "written order only, no unfolding",
+    "voices": [
+      "violin",
+      "voice",
+      "bass"
+    ],
+    "clefs": {
+      "violin": "G2",
+      "bass": "F4",
+      "voice": "primary unresolved; edition G2"
+    }
+  },
+  "events": [
+    {
+      "event_id": "E188:violin:m1:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 1,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "0",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        265,
+        395,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        18,
+        155,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m1:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 1,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "1/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "B4",
+      "pitch_midi": 71,
+      "pitch_diatonic": "B4",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B4"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        265,
+        395,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        18,
+        155,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m1:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 1,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "1",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        265,
+        395,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        18,
+        155,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m1:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 1,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "5/4",
+      "measure_offset_quarters": "5/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "B4",
+      "pitch_midi": 71,
+      "pitch_diatonic": "B4",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B4"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        265,
+        395,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        18,
+        155,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m2:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "2",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m2:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "9/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "D#5",
+      "pitch_midi": 75,
+      "pitch_diatonic": "D5",
+      "accidental_edition": "sharp",
+      "accidental_primary": "unclear",
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "secondary_sharp_primary_glyph_uncertain",
+      "strict_pitch_eligible": false,
+      "primary_pitch_candidates": [
+        "D5",
+        "D#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": "Rhythm and diatonic placement checked against original plate; Palmiero explicit D-sharp retained as an editorially supported candidate, not silently asserted as certain manuscript accidental."
+    },
+    {
+      "event_id": "E188:violin:m2:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "5/2",
+      "measure_offset_quarters": "1/2",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m2:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "11/4",
+      "measure_offset_quarters": "3/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m2:e5",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 5,
+      "kind": "note",
+      "onset_quarters": "3",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m3:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "4",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        265,
+        622,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        18,
+        277,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m3:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "17/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "B4",
+      "pitch_midi": 71,
+      "pitch_diatonic": "B4",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B4"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        265,
+        622,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        18,
+        277,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m3:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "5",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        265,
+        622,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        18,
+        277,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m3:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "21/4",
+      "measure_offset_quarters": "5/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "B4",
+      "pitch_midi": 71,
+      "pitch_diatonic": "B4",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B4"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        265,
+        622,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        18,
+        277,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m4:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "6",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m4:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "25/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "D#5",
+      "pitch_midi": 75,
+      "pitch_diatonic": "D5",
+      "accidental_edition": "sharp",
+      "accidental_primary": "unclear",
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "secondary_sharp_primary_glyph_uncertain",
+      "strict_pitch_eligible": false,
+      "primary_pitch_candidates": [
+        "D5",
+        "D#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": "Rhythm and diatonic placement checked against original plate; Palmiero explicit D-sharp retained as an editorially supported candidate, not silently asserted as certain manuscript accidental."
+    },
+    {
+      "event_id": "E188:violin:m4:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "13/2",
+      "measure_offset_quarters": "1/2",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m4:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "27/4",
+      "measure_offset_quarters": "3/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m4:e5",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "event_in_measure": 5,
+      "kind": "note",
+      "onset_quarters": "7",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m5:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 5,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "8",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "B5",
+      "pitch_midi": 83,
+      "pitch_diatonic": "B5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        265,
+        863,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        18,
+        405,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m5:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 5,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "33/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        265,
+        863,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        18,
+        405,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m5:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 5,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "9",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "B5",
+      "pitch_midi": 83,
+      "pitch_diatonic": "B5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        265,
+        863,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        18,
+        405,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m5:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 5,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "37/4",
+      "measure_offset_quarters": "5/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        265,
+        863,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        18,
+        405,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m6:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "10",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "A5",
+      "pitch_midi": 81,
+      "pitch_diatonic": "A5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "A5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m6:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "41/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m6:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "21/2",
+      "measure_offset_quarters": "1/2",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m6:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "43/4",
+      "measure_offset_quarters": "3/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "A5",
+      "pitch_midi": 81,
+      "pitch_diatonic": "A5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "A5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m6:e5",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "event_in_measure": 5,
+      "kind": "note",
+      "onset_quarters": "11",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m7:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 7,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "12",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        265,
+        1081,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        18,
+        539,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m7:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 7,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "49/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        265,
+        1081,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        18,
+        539,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m7:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 7,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "13",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "G5",
+      "pitch_midi": 79,
+      "pitch_diatonic": "G5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "G5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        265,
+        1081,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        18,
+        539,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m7:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 7,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "53/4",
+      "measure_offset_quarters": "5/4",
+      "duration_quarters": "3/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "eighth",
+        "dots": 1
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        265,
+        1081,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        18,
+        539,
+        63
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m8:e1",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "14",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m8:e2",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "57/4",
+      "measure_offset_quarters": "1/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "D#5",
+      "pitch_midi": 75,
+      "pitch_diatonic": "D5",
+      "accidental_edition": "sharp",
+      "accidental_primary": "unclear",
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "secondary_sharp_primary_glyph_uncertain",
+      "strict_pitch_eligible": false,
+      "primary_pitch_candidates": [
+        "D5",
+        "D#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": "Rhythm and diatonic placement checked against original plate; Palmiero explicit D-sharp retained as an editorially supported candidate, not silently asserted as certain manuscript accidental."
+    },
+    {
+      "event_id": "E188:violin:m8:e3",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "event_in_measure": 3,
+      "kind": "note",
+      "onset_quarters": "29/2",
+      "measure_offset_quarters": "1/2",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m8:e4",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "event_in_measure": 4,
+      "kind": "note",
+      "onset_quarters": "59/4",
+      "measure_offset_quarters": "3/4",
+      "duration_quarters": "1/4",
+      "pitch_normalized": "F#5",
+      "pitch_midi": 78,
+      "pitch_diatonic": "F5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": "sharp",
+      "written_duration": {
+        "type": "16th",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "F#5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:violin:m8:e5",
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "event_in_measure": 5,
+      "kind": "note",
+      "onset_quarters": "15",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E5",
+      "pitch_midi": 76,
+      "pitch_diatonic": "E5",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E5"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m1:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 1,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "0",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        465,
+        395,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        103,
+        155,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m1:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 1,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "1",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        465,
+        395,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        103,
+        155,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m2:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 2,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "2",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "B3",
+      "pitch_midi": 59,
+      "pitch_diatonic": "B3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        465,
+        526,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        103,
+        217,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m2:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 2,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "3",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        465,
+        526,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        103,
+        217,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m3:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 3,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "4",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        465,
+        622,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        103,
+        277,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m3:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 3,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "5",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        465,
+        622,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        103,
+        277,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m4:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 4,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "6",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "B3",
+      "pitch_midi": 59,
+      "pitch_diatonic": "B3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        465,
+        733,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        103,
+        345,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m4:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 4,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "7",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        465,
+        733,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        103,
+        345,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m5:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 5,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "8",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        465,
+        863,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        103,
+        405,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m5:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 5,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "9",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        465,
+        863,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        103,
+        405,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m6:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 6,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "10",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "B2",
+      "pitch_midi": 47,
+      "pitch_diatonic": "B2",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B2"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        465,
+        976,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        103,
+        472,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m6:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 6,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "11",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        465,
+        976,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        103,
+        472,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m7:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 7,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "12",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        465,
+        1081,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        103,
+        539,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m7:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 7,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "13",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        465,
+        1081,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        103,
+        539,
+        134
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m8:e1",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 8,
+      "event_in_measure": 1,
+      "kind": "note",
+      "onset_quarters": "14",
+      "measure_offset_quarters": "0",
+      "duration_quarters": "1",
+      "pitch_normalized": "B2",
+      "pitch_midi": 47,
+      "pitch_diatonic": "B2",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "B2"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        465,
+        1206,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        234,
+        120,
+        259
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    },
+    {
+      "event_id": "E188:bass:m8:e2",
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 8,
+      "event_in_measure": 2,
+      "kind": "note",
+      "onset_quarters": "15",
+      "measure_offset_quarters": "1",
+      "duration_quarters": "1",
+      "pitch_normalized": "E3",
+      "pitch_midi": 52,
+      "pitch_diatonic": "E3",
+      "accidental_edition": null,
+      "accidental_primary": null,
+      "key_accidental": null,
+      "written_duration": {
+        "type": "quarter",
+        "dots": 0
+      },
+      "tuplet": null,
+      "tie_start": false,
+      "tie_stop": false,
+      "pitch_status": "primary_and_edition_checked",
+      "strict_pitch_eligible": true,
+      "primary_pitch_candidates": [
+        "E3"
+      ],
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        465,
+        1206,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        234,
+        120,
+        259
+      ],
+      "source_system": 1,
+      "source_folio": "E188",
+      "reading_note": ""
+    }
+  ],
+  "measures": [
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 1,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        265,
+        395,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        18,
+        155,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 2,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        265,
+        526,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        18,
+        217,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 3,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        265,
+        622,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        18,
+        277,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 4,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        265,
+        733,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        18,
+        345,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 5,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        265,
+        863,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        18,
+        405,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 6,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        265,
+        976,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        18,
+        472,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 7,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        265,
+        1081,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        18,
+        539,
+        63
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "violin",
+      "measure": 8,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        265,
+        1206,
+        350
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        150,
+        120,
+        185
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 1,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        465,
+        395,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        103,
+        155,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 2,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        465,
+        526,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        103,
+        217,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 3,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        465,
+        622,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        103,
+        277,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 4,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        465,
+        733,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        103,
+        345,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 5,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        465,
+        863,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        103,
+        405,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 6,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        465,
+        976,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        103,
+        472,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 7,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        465,
+        1081,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        103,
+        539,
+        134
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "bass",
+      "measure": 8,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        465,
+        1206,
+        540
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        234,
+        120,
+        259
+      ],
+      "source_state": "notated",
+      "normalized_span_quarters": "2",
+      "explicit_rest": null
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 1,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        280,
+        375,
+        395,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        90,
+        68,
+        155,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 2,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        395,
+        375,
+        526,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        155,
+        68,
+        217,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 3,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        526,
+        375,
+        622,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        217,
+        68,
+        277,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 4,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        622,
+        375,
+        733,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        277,
+        68,
+        345,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 5,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        733,
+        375,
+        863,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        345,
+        68,
+        405,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 6,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        863,
+        375,
+        976,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        405,
+        68,
+        472,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 7,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        976,
+        375,
+        1081,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        472,
+        68,
+        539,
+        97
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    },
+    {
+      "work_id": "E188",
+      "part": "voice",
+      "measure": 8,
+      "source_folio": "E188",
+      "source_system": 1,
+      "meter": "2/4",
+      "key_signature": {
+        "sharps": [
+          "F"
+        ]
+      },
+      "tempo_text": "Alegro.",
+      "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "primary_bbox": [
+        1081,
+        375,
+        1206,
+        445
+      ],
+      "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+      "edition_bbox": [
+        45,
+        196,
+        120,
+        221
+      ],
+      "source_state": "blank_staff",
+      "normalized_span_quarters": "2",
+      "explicit_rest": false
+    }
+  ]
+}

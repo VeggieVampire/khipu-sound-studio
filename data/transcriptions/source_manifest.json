@@ -1,0 +1,46 @@
+[
+  {
+    "path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0194.jpg/full/full/0/default.jpg",
+    "role": "primary manuscript, Real Biblioteca II/344 E188",
+    "sha256": "7b5247bc5d8a2df3bd671ce1cd6a3bbafc6ae7123182a124db49e0861bbff446",
+    "bytes": 226447,
+    "input_commit": "6351ebbc837f64985bb97f5a12c3a1bfffacbfbb",
+    "source_repository": "C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis",
+    "copied_uncommitted_input": false,
+    "rights": "Original source notices retained; no additional publication or relicensing asserted"
+  },
+  {
+    "path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "url": "https://www.scielo.cl/fbpe/img/rmusic/v65n216/fig02-01.jpg",
+    "role": "Palmiero2011 example1, complete edited score; distinct from diplomatic manuscript",
+    "sha256": "9afdd3659db3e2cad9af7c1cddb7cdb4dbb89a324dc2314302d996c757ab6e3e",
+    "bytes": 139535,
+    "input_commit": "6351ebbc837f64985bb97f5a12c3a1bfffacbfbb",
+    "source_repository": "C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis",
+    "copied_uncommitted_input": false,
+    "rights": "Original source notices retained; no additional publication or relicensing asserted"
+  },
+  {
+    "path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0197.jpg/full/full/0/default.jpg",
+    "role": "primary manuscript E191, second Tupamaro work in lower half",
+    "sha256": "64c53603c4085230a3ce306c4efff31d513530267bcd0b36161390603679f654",
+    "bytes": 239969,
+    "input_commit": "6351ebbc837f64985bb97f5a12c3a1bfffacbfbb",
+    "source_repository": "C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis",
+    "copied_uncommitted_input": false,
+    "rights": "Original source notices retained; no additional publication or relicensing asserted"
+  },
+  {
+    "path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "url": "https://www.scielo.cl/fbpe/img/rmusic/v65n216/fig02-02.jpg",
+    "role": "Palmiero2011 example2",
+    "sha256": "2c8d1a8495d938d53b6fee081b3f9086d83824fcd9e8ba339f43235d724c39c8",
+    "bytes": 94276,
+    "input_commit": "6351ebbc837f64985bb97f5a12c3a1bfffacbfbb",
+    "source_repository": "C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis",
+    "copied_uncommitted_input": false,
+    "rights": "Original source notices retained; no additional publication or relicensing asserted"
+  }
+]

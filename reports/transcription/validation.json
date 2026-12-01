@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "work": "E188",
+  "covered_measures": [
+    1,
+    8
+  ],
+  "full_piece_complete": false,
+  "note_events": 52,
+  "strict_pitch_events": 49,
+  "ambiguous_accidental_events": 3,
+  "voice_measure_records": 24,
+  "candidate_records": 32,
+  "source_hashes": 4
+}
