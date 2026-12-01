@@ -1,0 +1,45 @@
+Exploratory comparisons of two Tupamaro inventories
+
+The fixed S→Z down / Z→S up / same repeat rule was unchanged. Relative physical
+spacing, binary repeat/change and the previously tested spacing-to-interval-shape
+hypothesis remain separate comparisons. Pitches are used only when a pattern is
+invariant across retained accidental alternatives. Rests/chords break windows;
+E191b ornament bars11/16, voices and crossings of the internal repeat are excluded.
+Strict timing excludes E188 inferred triplet continuations. No missing pitches,
+per-event scales or altered rules were introduced.
+
+Longest direction candidate: KH0679 p35, E188 violin bars4–6, eight events,
+7/7 transitions. E191b adds KH0360 p29 (fieldguide workbook row31), violin bars5–6,
+six events (6/107 principal violin notes):
+  twists: Z S S Z S Z
+  source direction: +1 0 -1 +1 -1
+  notes: E5 B5 B5 F#5 A5 G5
+  target direction: +1 0 -1 +1 -1
+  physical onset gaps(cm): 1.5,0.4,0.6,1,1
+  musical onset gaps(quarter units): 3/4,1/4,1/3,1/3,1/3
+  absolute pitch-index changes: 7,0,6,3,2
+Direction matches exactly; neither timing nor magnitude follows. In particular,
+a repeated target pitch has zero magnitude despite a nonzero source gap.
+
+A separate five-event rhythm similarity is KH0477 p42, reverse physical order,
+E191b violin bars7–8: measured gaps 1/2,1/2,1,1/2 map under one scale1/2 to
+1/4,1/4,1/2,1/4 quarter units. Its unchanged S twists predict repeated pitch,
+which fails the target contour. Exact source IDs, tokens, measures and mismatches
+for each tested dimension are in candidates.json; candidates.csv/html are readable.
+
+Search scope: 7,966 measured individual-knot runs from537 khipus, but only380
+cords have eligible four-event physical-spacing windows and319 have eligible
+twist windows. No exact rhythm fit occurred for347/380 eligible cords; no exact
+direction fit for258/319; no interval-shape fit for351/380. Exact matched cords
+are33,61 and29 respectively. Longest matches are8 events for rhythm/direction,
+7 for interval shape; longest rhythm and magnitude examples are constant/simple.
+Unsuccessful eligible cords are listed in unsuccessful_cords.json. Ineligible
+cords are not counted as failed musical readings. Both reading orientations were
+searched, as in the existing exploratory experiment, and are labeled.
+
+These are selected exploratory similarities. Overlapping windows and repeated
+musical phrases inflate raw match counts; they are not independent trials.
+No randomized, accounting or unrelated-music control was rerun for these new
+targets, so no statistical significance or decipherment is claimed. The full
+historical corpus and stronger controls remain unfinished. Earlier failed tests
+and the original m1–8 candidate files were preserved.

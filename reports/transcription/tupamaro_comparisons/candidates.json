@@ -1,0 +1,2950 @@
+[
+  {
+    "model": "rhythm",
+    "khipu": "KH0679",
+    "cord": "p35",
+    "sequence_id": "KH0679:p35:r0",
+    "source": "data/raw/fieldguide/KH0679.xlsx",
+    "source_row": 38,
+    "source_event_ids": [
+      "p35:token0",
+      "p35:token1",
+      "p35:token2",
+      "p35:token3",
+      "p35:token4",
+      "p35:token5",
+      "p35:token6",
+      "p35:token7"
+    ],
+    "source_tokens": [
+      "1S(12.5,S),10",
+      "1S(13.5,Z),10",
+      "1S(14.5,S),10",
+      "1S(15.5,Z),10",
+      "1S(16.5,S),10",
+      "1S(17.5,Z),10",
+      "1S(18.5,S),10",
+      "1S(19.5,Z),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "25/2",
+      "27/2",
+      "29/2",
+      "31/2",
+      "33/2",
+      "35/2",
+      "37/2",
+      "39/2"
+    ],
+    "source_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "target_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mapped_source_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      4
+    ],
+    "events": 8,
+    "fraction_of_part": "8/103",
+    "music_event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2",
+      "E188:bass:m4:e1",
+      "E188:bass:m4:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "E3",
+      "B3",
+      "E3",
+      "E3",
+      "E3",
+      "B3",
+      "E3"
+    ],
+    "music_onsets": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": true,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-01"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0476",
+    "cord": "p50",
+    "sequence_id": "KH0476:p50:r0",
+    "source": "data/raw/fieldguide/KH0476.xlsx",
+    "source_row": 58,
+    "source_event_ids": [
+      "p50:token0",
+      "p50:token1",
+      "p50:token2",
+      "p50:token3",
+      "p50:token4"
+    ],
+    "source_tokens": [
+      "6L(12.0,Z),6",
+      "4L(15.0,Z),4",
+      "3L(16.0,Z),3",
+      "2L(17.0,Z),2",
+      "3L(18.0,Z),3"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "12",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "source_values": [
+      "3",
+      "1",
+      "1",
+      "1"
+    ],
+    "target_values": [
+      "3/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "mapped_source_values": [
+      "3/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "global_scale": "1/4",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      1,
+      2
+    ],
+    "events": 5,
+    "fraction_of_part": "5/122",
+    "music_event_ids": [
+      "E188:violin:m1:e4",
+      "E188:violin:m2:e1",
+      "E188:violin:m2:e2",
+      "E188:violin:m2:e3",
+      "E188:violin:m2:e4"
+    ],
+    "music_pitches": [
+      "B4",
+      "F#5",
+      "D#5",
+      "E5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "5/4",
+      "2",
+      "9/4",
+      "5/2",
+      "11/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E188:violin:m2:e2"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-02"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0477",
+    "cord": "p42",
+    "sequence_id": "KH0477:p42:r0",
+    "source": "data/raw/fieldguide/KH0477.xlsx",
+    "source_row": 62,
+    "source_event_ids": [
+      "p42:token4",
+      "p42:token3",
+      "p42:token2",
+      "p42:token1",
+      "p42:token0"
+    ],
+    "source_tokens": [
+      "9L(4.5,S),9",
+      "4L(4.0,S),4",
+      "1E(3.5,S),1",
+      "1E(2.5,S),1",
+      "1E(2.0,S),1"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "9/2",
+      "4",
+      "7/2",
+      "5/2",
+      "2"
+    ],
+    "source_values": [
+      "1/2",
+      "1/2",
+      "1",
+      "1/2"
+    ],
+    "target_values": [
+      "1/4",
+      "1/4",
+      "1/2",
+      "1/4"
+    ],
+    "mapped_source_values": [
+      "1/4",
+      "1/4",
+      "1/2",
+      "1/4"
+    ],
+    "global_scale": "1/2",
+    "reading": "reverse",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      7,
+      8
+    ],
+    "events": 5,
+    "fraction_of_part": "5/107",
+    "music_event_ids": [
+      "E191b:violin:m7:e3",
+      "E191b:violin:m7:e4",
+      "E191b:violin:m7:e5",
+      "E191b:violin:m7:e6",
+      "E191b:violin:m8:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "F#5",
+      "A5",
+      "F#5",
+      "G5"
+    ],
+    "music_onsets": [
+      "51/4",
+      "13",
+      "53/4",
+      "55/4",
+      "14"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-03"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0015",
+    "cord": "p15s1",
+    "sequence_id": "KH0015:p15s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 29,
+    "source_event_ids": [
+      "p15s1:token0",
+      "p15s1:token1",
+      "p15s1:token2",
+      "p15s1:token3"
+    ],
+    "source_tokens": [
+      "3L(4.0,Z),3",
+      "2L(19.0,Z),2",
+      "2L(24.0,U),2",
+      "2L(34.0,Z),2"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "U",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "4",
+      "19",
+      "24",
+      "34"
+    ],
+    "source_values": [
+      "15",
+      "5",
+      "10"
+    ],
+    "target_values": [
+      "3/4",
+      "1/4",
+      "1/2"
+    ],
+    "mapped_source_values": [
+      "3/4",
+      "1/4",
+      "1/2"
+    ],
+    "global_scale": "1/20",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      2,
+      2
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m2:e1",
+      "E191b:violin:m2:e2",
+      "E191b:violin:m2:e3",
+      "E191b:violin:m2:e4"
+    ],
+    "music_pitches": [
+      "G5",
+      "E5",
+      "E5",
+      "D#5"
+    ],
+    "music_onsets": [
+      "2",
+      "11/4",
+      "3",
+      "7/2"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m2:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-04"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0015",
+    "cord": "p23s1",
+    "sequence_id": "KH0015:p23s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 44,
+    "source_event_ids": [
+      "p23s1:token0",
+      "p23s1:token1",
+      "p23s1:token2",
+      "p23s1:token3"
+    ],
+    "source_tokens": [
+      "1S(4.0,U),10",
+      "1S(9.0,Z),10",
+      "1S(19.0,U),10",
+      "1S(29.0,U),10"
+    ],
+    "source_twists": [
+      "U",
+      "Z",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "4",
+      "9",
+      "19",
+      "29"
+    ],
+    "source_values": [
+      "5",
+      "10",
+      "10"
+    ],
+    "target_values": [
+      "1/4",
+      "1/2",
+      "1/2"
+    ],
+    "mapped_source_values": [
+      "1/4",
+      "1/2",
+      "1/2"
+    ],
+    "global_scale": "1/20",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      2,
+      3
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m2:e2",
+      "E191b:violin:m2:e3",
+      "E191b:violin:m2:e4",
+      "E191b:violin:m3:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "D#5",
+      "E5"
+    ],
+    "music_onsets": [
+      "11/4",
+      "3",
+      "7/2",
+      "4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m2:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-05"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0015",
+    "cord": "p26s1s1",
+    "sequence_id": "KH0015:p26s1s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 51,
+    "source_event_ids": [
+      "p26s1s1:token0",
+      "p26s1s1:token1",
+      "p26s1s1:token2",
+      "p26s1s1:token3"
+    ],
+    "source_tokens": [
+      "1S(3.0,Z),10",
+      "2L(8.0,Z),2",
+      "8L(18.0,Z),8",
+      "2L(28.0,U),2"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "3",
+      "8",
+      "18",
+      "28"
+    ],
+    "source_values": [
+      "5",
+      "10",
+      "10"
+    ],
+    "target_values": [
+      "1/4",
+      "1/2",
+      "1/2"
+    ],
+    "mapped_source_values": [
+      "1/4",
+      "1/2",
+      "1/2"
+    ],
+    "global_scale": "1/20",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      2,
+      3
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m2:e2",
+      "E191b:violin:m2:e3",
+      "E191b:violin:m2:e4",
+      "E191b:violin:m3:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "D#5",
+      "E5"
+    ],
+    "music_onsets": [
+      "11/4",
+      "3",
+      "7/2",
+      "4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m2:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-06"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0026",
+    "cord": "p1",
+    "sequence_id": "KH0026:p1:r0",
+    "source": "data/raw/fieldguide/KH0026.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token9",
+      "p1:token8",
+      "p1:token7",
+      "p1:token6"
+    ],
+    "source_tokens": [
+      "1S(40.5,U),10",
+      "1S(37.5,U),10",
+      "1S(34.5,U),10",
+      "1S(30.0,U),10"
+    ],
+    "source_twists": [
+      "U",
+      "U",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "81/2",
+      "75/2",
+      "69/2",
+      "30"
+    ],
+    "source_values": [
+      "3",
+      "3",
+      "9/2"
+    ],
+    "target_values": [
+      "1/2",
+      "1/2",
+      "3/4"
+    ],
+    "mapped_source_values": [
+      "1/2",
+      "1/2",
+      "3/4"
+    ],
+    "global_scale": "1/6",
+    "reading": "reverse",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      2,
+      3
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m2:e3",
+      "E191b:violin:m2:e4",
+      "E191b:violin:m3:e1",
+      "E191b:violin:m3:e2"
+    ],
+    "music_pitches": [
+      "E5",
+      "D#5",
+      "E5",
+      "E5"
+    ],
+    "music_onsets": [
+      "3",
+      "7/2",
+      "4",
+      "19/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m2:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-07"
+  },
+  {
+    "model": "rhythm",
+    "khipu": "KH0047",
+    "cord": "p53",
+    "sequence_id": "KH0047:p53:r0",
+    "source": "data/raw/fieldguide/KH0047.xlsx",
+    "source_row": 55,
+    "source_event_ids": [
+      "p53:token1",
+      "p53:token2",
+      "p53:token3",
+      "p53:token4"
+    ],
+    "source_tokens": [
+      "4L(8.5,U),4",
+      "4L(10.5,U),4",
+      "6L(12.5,U),6",
+      "4L(15.5,U),4"
+    ],
+    "source_twists": [
+      "U",
+      "U",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "17/2",
+      "21/2",
+      "25/2",
+      "31/2"
+    ],
+    "source_values": [
+      "2",
+      "2",
+      "3"
+    ],
+    "target_values": [
+      "1/2",
+      "1/2",
+      "3/4"
+    ],
+    "mapped_source_values": [
+      "1/2",
+      "1/2",
+      "3/4"
+    ],
+    "global_scale": "1/4",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      2,
+      3
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m2:e3",
+      "E191b:violin:m2:e4",
+      "E191b:violin:m3:e1",
+      "E191b:violin:m3:e2"
+    ],
+    "music_pitches": [
+      "E5",
+      "D#5",
+      "E5",
+      "E5"
+    ],
+    "music_onsets": [
+      "3",
+      "7/2",
+      "4",
+      "19/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m2:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-08"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0679",
+    "cord": "p35",
+    "sequence_id": "KH0679:p35:r0",
+    "source": "data/raw/fieldguide/KH0679.xlsx",
+    "source_row": 38,
+    "source_event_ids": [
+      "p35:token0",
+      "p35:token1",
+      "p35:token2",
+      "p35:token3",
+      "p35:token4",
+      "p35:token5",
+      "p35:token6",
+      "p35:token7"
+    ],
+    "source_tokens": [
+      "1S(12.5,S),10",
+      "1S(13.5,Z),10",
+      "1S(14.5,S),10",
+      "1S(15.5,Z),10",
+      "1S(16.5,S),10",
+      "1S(17.5,Z),10",
+      "1S(18.5,S),10",
+      "1S(19.5,Z),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "25/2",
+      "27/2",
+      "29/2",
+      "31/2",
+      "33/2",
+      "35/2",
+      "37/2",
+      "39/2"
+    ],
+    "source_values": [
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "target_values": [
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "mapped_source_values": [
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      4,
+      6
+    ],
+    "events": 8,
+    "fraction_of_part": "8/122",
+    "music_event_ids": [
+      "E188:violin:m4:e4",
+      "E188:violin:m4:e5",
+      "E188:violin:m5:e1",
+      "E188:violin:m5:e2",
+      "E188:violin:m5:e3",
+      "E188:violin:m5:e4",
+      "E188:violin:m6:e1",
+      "E188:violin:m6:e2"
+    ],
+    "music_pitches": [
+      "F#5",
+      "E5",
+      "B5",
+      "G5",
+      "B5",
+      "G5",
+      "A5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "27/4",
+      "7",
+      "8",
+      "33/4",
+      "9",
+      "37/4",
+      "10",
+      "41/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-09"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0360",
+    "cord": "p29",
+    "sequence_id": "KH0360:p29:r0",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 31,
+    "source_event_ids": [
+      "p29:token0",
+      "p29:token1",
+      "p29:token2",
+      "p29:token3",
+      "p29:token4",
+      "p29:token5"
+    ],
+    "source_tokens": [
+      "4L(3.5,Z),4",
+      "1E(5.0,S),1",
+      "1E(5.4,S),1",
+      "2L(6.0,Z),2",
+      "1E(7.0,S),1",
+      "5L(8.0,Z),5"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "7/2",
+      "5",
+      "27/5",
+      "6",
+      "7",
+      "8"
+    ],
+    "source_values": [
+      "1",
+      "0",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "target_values": [
+      "1",
+      "0",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "mapped_source_values": [
+      "1",
+      "0",
+      "-1",
+      "1",
+      "-1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      5,
+      6
+    ],
+    "events": 6,
+    "fraction_of_part": "6/107",
+    "music_event_ids": [
+      "E191b:violin:m5:e1",
+      "E191b:violin:m5:e2",
+      "E191b:violin:m5:e3",
+      "E191b:violin:m5:e4",
+      "E191b:violin:m5:e5",
+      "E191b:violin:m6:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "B5",
+      "B5",
+      "F#5",
+      "A5",
+      "G5"
+    ],
+    "music_onsets": [
+      "8",
+      "35/4",
+      "9",
+      "28/3",
+      "29/3",
+      "10"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-10"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0108",
+    "cord": "p81",
+    "sequence_id": "KH0108:p81:r0",
+    "source": "data/raw/fieldguide/KH0108.xlsx",
+    "source_row": 106,
+    "source_event_ids": [
+      "p81:token0",
+      "p81:token1",
+      "p81:token2",
+      "p81:token3",
+      "p81:token4"
+    ],
+    "source_tokens": [
+      "1S(20.5,Z),1000",
+      "1S(21.5,Z),100",
+      "1E(22.5,S),1",
+      "1S(25.0,Z),10",
+      "1E(28.0,Z),1"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "41/2",
+      "43/2",
+      "45/2",
+      "25",
+      "28"
+    ],
+    "source_values": [
+      "0",
+      "1",
+      "-1",
+      "0"
+    ],
+    "target_values": [
+      "0",
+      "1",
+      "-1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "0",
+      "1",
+      "-1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1"
+    ],
+    "music_pitches": [
+      "E3",
+      "E3",
+      "B3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-11"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0251",
+    "cord": "p7s5s4",
+    "sequence_id": "KH0251:p7s5s4:r0",
+    "source": "data/raw/fieldguide/KH0251.xlsx",
+    "source_row": 24,
+    "source_event_ids": [
+      "p7s5s4:token0",
+      "p7s5s4:token1",
+      "p7s5s4:token2",
+      "p7s5s4:token3",
+      "p7s5s4:token4"
+    ],
+    "source_tokens": [
+      "3L(2.0,S),3",
+      "1E(5.5,Z),1",
+      "2L(8.0,S),2",
+      "3L(10.5,S),3",
+      "1S(15.0,S),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "2",
+      "11/2",
+      "8",
+      "21/2",
+      "15"
+    ],
+    "source_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "target_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mapped_source_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      5,
+      7
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1",
+      "E188:bass:m7:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "B2",
+      "E3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-12"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0289",
+    "cord": "p174",
+    "sequence_id": "KH0289:p174:r0",
+    "source": "data/raw/fieldguide/KH0289.xlsx",
+    "source_row": 175,
+    "source_event_ids": [
+      "p174:token0",
+      "p174:token1",
+      "p174:token2",
+      "p174:token3",
+      "p174:token4"
+    ],
+    "source_tokens": [
+      "6L(24.0,S),6",
+      "8L(40.0,S),8",
+      "1S(58.0,Z),10",
+      "6L(71.0,S),6",
+      "5L(85.5,S),5"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "Z",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "24",
+      "40",
+      "58",
+      "71",
+      "171/2"
+    ],
+    "source_values": [
+      "0",
+      "-1",
+      "1",
+      "0"
+    ],
+    "target_values": [
+      "0",
+      "-1",
+      "1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "0",
+      "-1",
+      "1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      5,
+      7
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m5:e1",
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1"
+    ],
+    "music_pitches": [
+      "E3",
+      "E3",
+      "B2",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-13"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0360",
+    "cord": "p30s1",
+    "sequence_id": "KH0360:p30s1:r0",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 36,
+    "source_event_ids": [
+      "p30s1:token1",
+      "p30s1:token2",
+      "p30s1:token3",
+      "p30s1:token4",
+      "p30s1:token5"
+    ],
+    "source_tokens": [
+      "2L(4.0,Z),2",
+      "1E(7.0,S),1",
+      "1E(7.4,S),1",
+      "5L(10.0,Z),5",
+      "8L(12.0,Z),8"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "4",
+      "7",
+      "37/5",
+      "10",
+      "12"
+    ],
+    "source_values": [
+      "1",
+      "0",
+      "-1",
+      "0"
+    ],
+    "target_values": [
+      "1",
+      "0",
+      "-1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "1",
+      "0",
+      "-1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      3,
+      4
+    ],
+    "events": 5,
+    "fraction_of_part": "5/107",
+    "music_event_ids": [
+      "E191b:violin:m3:e4",
+      "E191b:violin:m3:e5",
+      "E191b:violin:m4:e1",
+      "E191b:violin:m4:e2",
+      "E191b:violin:m4:e3"
+    ],
+    "music_pitches": [
+      "F#5",
+      "G5",
+      "G5",
+      "E5",
+      "E5"
+    ],
+    "music_onsets": [
+      "16/3",
+      "17/3",
+      "6",
+      "27/4",
+      "7"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-14"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0657",
+    "cord": "p1",
+    "sequence_id": "KH0657:p1:r0",
+    "source": "data/raw/fieldguide/KH0657.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token0",
+      "p1:token1",
+      "p1:token2",
+      "p1:token3",
+      "p1:token4"
+    ],
+    "source_tokens": [
+      "1S(3.5,Z),10",
+      "1E(5.0,S),1",
+      "4L(8.5,Z),4",
+      "3L(12.5,Z),3",
+      "4L(15.5,Z),4"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "Z",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "7/2",
+      "5",
+      "17/2",
+      "25/2",
+      "31/2"
+    ],
+    "source_values": [
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "target_values": [
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "mapped_source_values": [
+      "1",
+      "-1",
+      "0",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "B3",
+      "E3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-15"
+  },
+  {
+    "model": "twist_direction",
+    "khipu": "KH0671",
+    "cord": "p1",
+    "sequence_id": "KH0671:p1:r0",
+    "source": "data/raw/fieldguide/KH0671.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token1",
+      "p1:token2",
+      "p1:token3",
+      "p1:token4",
+      "p1:token5"
+    ],
+    "source_tokens": [
+      "6L(31.1,S),6",
+      "1E(150.9,Z),1",
+      "9L(154.2,S),9",
+      "9L(165.2,S),9",
+      "9L(175.2,S),9"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "311/10",
+      "1509/10",
+      "771/5",
+      "826/5",
+      "876/5"
+    ],
+    "source_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "target_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mapped_source_values": [
+      "-1",
+      "1",
+      "0",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      5,
+      7
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1",
+      "E188:bass:m7:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "B2",
+      "E3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "9",
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-16"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0679",
+    "cord": "p35",
+    "sequence_id": "KH0679:p35:r0",
+    "source": "data/raw/fieldguide/KH0679.xlsx",
+    "source_row": 38,
+    "source_event_ids": [
+      "p35:token0",
+      "p35:token1",
+      "p35:token2",
+      "p35:token3",
+      "p35:token4",
+      "p35:token5",
+      "p35:token6",
+      "p35:token7"
+    ],
+    "source_tokens": [
+      "1S(12.5,S),10",
+      "1S(13.5,Z),10",
+      "1S(14.5,S),10",
+      "1S(15.5,Z),10",
+      "1S(16.5,S),10",
+      "1S(17.5,Z),10",
+      "1S(18.5,S),10",
+      "1S(19.5,Z),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "25/2",
+      "27/2",
+      "29/2",
+      "31/2",
+      "33/2",
+      "35/2",
+      "37/2",
+      "39/2"
+    ],
+    "source_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "target_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "mapped_source_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      1,
+      2
+    ],
+    "events": 8,
+    "fraction_of_part": "8/122",
+    "music_event_ids": [
+      "E188:violin:m1:e1",
+      "E188:violin:m1:e2",
+      "E188:violin:m1:e3",
+      "E188:violin:m1:e4",
+      "E188:violin:m2:e1",
+      "E188:violin:m2:e2",
+      "E188:violin:m2:e3",
+      "E188:violin:m2:e4"
+    ],
+    "music_pitches": [
+      "E5",
+      "B4",
+      "E5",
+      "B4",
+      "F#5",
+      "D#5",
+      "E5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "1/4",
+      "1",
+      "5/4",
+      "2",
+      "9/4",
+      "5/2",
+      "11/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": true,
+    "uncertain_music_events": [
+      "E188:violin:m2:e2"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-17"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0360",
+    "cord": "p29",
+    "sequence_id": "KH0360:p29:r0",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 31,
+    "source_event_ids": [
+      "p29:token0",
+      "p29:token1",
+      "p29:token2",
+      "p29:token3",
+      "p29:token4",
+      "p29:token5"
+    ],
+    "source_tokens": [
+      "4L(3.5,Z),4",
+      "1E(5.0,S),1",
+      "1E(5.4,S),1",
+      "2L(6.0,Z),2",
+      "1E(7.0,S),1",
+      "5L(8.0,Z),5"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "7/2",
+      "5",
+      "27/5",
+      "6",
+      "7",
+      "8"
+    ],
+    "source_values": [
+      "1",
+      "0",
+      "1",
+      "1",
+      "1"
+    ],
+    "target_values": [
+      "1",
+      "0",
+      "1",
+      "1",
+      "1"
+    ],
+    "mapped_source_values": [
+      "1",
+      "0",
+      "1",
+      "1",
+      "1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      2,
+      3
+    ],
+    "events": 6,
+    "fraction_of_part": "6/122",
+    "music_event_ids": [
+      "E188:violin:m2:e4",
+      "E188:violin:m2:e5",
+      "E188:violin:m3:e1",
+      "E188:violin:m3:e2",
+      "E188:violin:m3:e3",
+      "E188:violin:m3:e4"
+    ],
+    "music_pitches": [
+      "F#5",
+      "E5",
+      "E5",
+      "B4",
+      "E5",
+      "B4"
+    ],
+    "music_onsets": [
+      "11/4",
+      "3",
+      "4",
+      "17/4",
+      "5",
+      "21/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-18"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0108",
+    "cord": "p81",
+    "sequence_id": "KH0108:p81:r0",
+    "source": "data/raw/fieldguide/KH0108.xlsx",
+    "source_row": 106,
+    "source_event_ids": [
+      "p81:token0",
+      "p81:token1",
+      "p81:token2",
+      "p81:token3",
+      "p81:token4"
+    ],
+    "source_tokens": [
+      "1S(20.5,Z),1000",
+      "1S(21.5,Z),100",
+      "1E(22.5,S),1",
+      "1S(25.0,Z),10",
+      "1E(28.0,Z),1"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "41/2",
+      "43/2",
+      "45/2",
+      "25",
+      "28"
+    ],
+    "source_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "target_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1"
+    ],
+    "music_pitches": [
+      "E3",
+      "E3",
+      "B3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-19"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0251",
+    "cord": "p7s5s4",
+    "sequence_id": "KH0251:p7s5s4:r0",
+    "source": "data/raw/fieldguide/KH0251.xlsx",
+    "source_row": 24,
+    "source_event_ids": [
+      "p7s5s4:token0",
+      "p7s5s4:token1",
+      "p7s5s4:token2",
+      "p7s5s4:token3",
+      "p7s5s4:token4"
+    ],
+    "source_tokens": [
+      "3L(2.0,S),3",
+      "1E(5.5,Z),1",
+      "2L(8.0,S),2",
+      "3L(10.5,S),3",
+      "1S(15.0,S),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "2",
+      "11/2",
+      "8",
+      "21/2",
+      "15"
+    ],
+    "source_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "target_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mapped_source_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "B3",
+      "E3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-20"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0289",
+    "cord": "p174",
+    "sequence_id": "KH0289:p174:r0",
+    "source": "data/raw/fieldguide/KH0289.xlsx",
+    "source_row": 175,
+    "source_event_ids": [
+      "p174:token0",
+      "p174:token1",
+      "p174:token2",
+      "p174:token3",
+      "p174:token4"
+    ],
+    "source_tokens": [
+      "6L(24.0,S),6",
+      "8L(40.0,S),8",
+      "1S(58.0,Z),10",
+      "6L(71.0,S),6",
+      "5L(85.5,S),5"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "Z",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "24",
+      "40",
+      "58",
+      "71",
+      "171/2"
+    ],
+    "source_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "target_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "0",
+      "1",
+      "1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1"
+    ],
+    "music_pitches": [
+      "E3",
+      "E3",
+      "B3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-21"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0360",
+    "cord": "p29s1",
+    "sequence_id": "KH0360:p29s1:r0",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 32,
+    "source_event_ids": [
+      "p29s1:token1",
+      "p29s1:token2",
+      "p29s1:token3",
+      "p29s1:token4",
+      "p29s1:token5"
+    ],
+    "source_tokens": [
+      "1E(1.4,S),1",
+      "1E(1.8,S),1",
+      "3L(4.0,Z),3",
+      "4L(8.0,Z),4",
+      "1E(12.0,S),1"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "7/5",
+      "9/5",
+      "4",
+      "8",
+      "12"
+    ],
+    "source_values": [
+      "0",
+      "1",
+      "0",
+      "1"
+    ],
+    "target_values": [
+      "0",
+      "1",
+      "0",
+      "1"
+    ],
+    "mapped_source_values": [
+      "0",
+      "1",
+      "0",
+      "1"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      3,
+      4
+    ],
+    "events": 5,
+    "fraction_of_part": "5/107",
+    "music_event_ids": [
+      "E191b:violin:m3:e5",
+      "E191b:violin:m4:e1",
+      "E191b:violin:m4:e2",
+      "E191b:violin:m4:e3",
+      "E191b:violin:m4:e4"
+    ],
+    "music_pitches": [
+      "G5",
+      "G5",
+      "E5",
+      "E5",
+      "D#5"
+    ],
+    "music_onsets": [
+      "17/3",
+      "6",
+      "27/4",
+      "7",
+      "15/2"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [
+      "E191b:violin:m4:e4"
+    ],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-22"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0360",
+    "cord": "p30s1",
+    "sequence_id": "KH0360:p30s1:r0",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 36,
+    "source_event_ids": [
+      "p30s1:token1",
+      "p30s1:token2",
+      "p30s1:token3",
+      "p30s1:token4",
+      "p30s1:token5"
+    ],
+    "source_tokens": [
+      "2L(4.0,Z),2",
+      "1E(7.0,S),1",
+      "1E(7.4,S),1",
+      "5L(10.0,Z),5",
+      "8L(12.0,Z),8"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "4",
+      "7",
+      "37/5",
+      "10",
+      "12"
+    ],
+    "source_values": [
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    "target_values": [
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    "mapped_source_values": [
+      "1",
+      "0",
+      "1",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      3,
+      4
+    ],
+    "events": 5,
+    "fraction_of_part": "5/107",
+    "music_event_ids": [
+      "E191b:violin:m3:e4",
+      "E191b:violin:m3:e5",
+      "E191b:violin:m4:e1",
+      "E191b:violin:m4:e2",
+      "E191b:violin:m4:e3"
+    ],
+    "music_pitches": [
+      "F#5",
+      "G5",
+      "G5",
+      "E5",
+      "E5"
+    ],
+    "music_onsets": [
+      "16/3",
+      "17/3",
+      "6",
+      "27/4",
+      "7"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-23"
+  },
+  {
+    "model": "repeat_change",
+    "khipu": "KH0657",
+    "cord": "p1",
+    "sequence_id": "KH0657:p1:r0",
+    "source": "data/raw/fieldguide/KH0657.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token0",
+      "p1:token1",
+      "p1:token2",
+      "p1:token3",
+      "p1:token4"
+    ],
+    "source_tokens": [
+      "1S(3.5,Z),10",
+      "1E(5.0,S),1",
+      "4L(8.5,Z),4",
+      "3L(12.5,Z),3",
+      "4L(15.5,Z),4"
+    ],
+    "source_twists": [
+      "Z",
+      "S",
+      "Z",
+      "Z",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "7/2",
+      "5",
+      "17/2",
+      "25/2",
+      "31/2"
+    ],
+    "source_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "target_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "mapped_source_values": [
+      "1",
+      "1",
+      "0",
+      "0"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E188",
+    "part": "bass",
+    "measures": [
+      1,
+      3
+    ],
+    "events": 5,
+    "fraction_of_part": "5/103",
+    "music_event_ids": [
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2"
+    ],
+    "music_pitches": [
+      "E3",
+      "B3",
+      "E3",
+      "E3",
+      "E3"
+    ],
+    "music_onsets": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-24"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0679",
+    "cord": "p35",
+    "sequence_id": "KH0679:p35:r0",
+    "source": "data/raw/fieldguide/KH0679.xlsx",
+    "source_row": 38,
+    "source_event_ids": [
+      "p35:token0",
+      "p35:token1",
+      "p35:token2",
+      "p35:token3",
+      "p35:token4",
+      "p35:token5",
+      "p35:token6"
+    ],
+    "source_tokens": [
+      "1S(12.5,S),10",
+      "1S(13.5,Z),10",
+      "1S(14.5,S),10",
+      "1S(15.5,Z),10",
+      "1S(16.5,S),10",
+      "1S(17.5,Z),10",
+      "1S(18.5,S),10"
+    ],
+    "source_twists": [
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S",
+      "Z",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "25/2",
+      "27/2",
+      "29/2",
+      "31/2",
+      "33/2",
+      "35/2",
+      "37/2"
+    ],
+    "source_values": [
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "target_values": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "mapped_source_values": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2"
+    ],
+    "global_scale": "2",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      23,
+      24
+    ],
+    "events": 7,
+    "fraction_of_part": "7/122",
+    "music_event_ids": [
+      "E188:violin:m23:e1",
+      "E188:violin:m23:e2",
+      "E188:violin:m23:e3",
+      "E188:violin:m23:e4",
+      "E188:violin:m24:e1",
+      "E188:violin:m24:e2",
+      "E188:violin:m24:e3"
+    ],
+    "music_pitches": [
+      "E5",
+      "F#5",
+      "E5",
+      "D5",
+      "E5",
+      "F#5",
+      "E5"
+    ],
+    "music_onsets": [
+      "44",
+      "45",
+      "136/3",
+      "137/3",
+      "46",
+      "47",
+      "142/3"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": true,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-25"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0015",
+    "cord": "p26",
+    "sequence_id": "KH0015:p26:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 49,
+    "source_event_ids": [
+      "p26:token0",
+      "p26:token1",
+      "p26:token2",
+      "p26:token3",
+      "p26:token4"
+    ],
+    "source_tokens": [
+      "4L(3.0,U),4",
+      "1S(7.0,Z),10",
+      "7L(13.0,Z),7",
+      "1S(17.0,Z),10",
+      "6L(23.0,U),6"
+    ],
+    "source_twists": [
+      "U",
+      "Z",
+      "Z",
+      "Z",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "3",
+      "7",
+      "13",
+      "17",
+      "23"
+    ],
+    "source_values": [
+      "4",
+      "6",
+      "4",
+      "6"
+    ],
+    "target_values": [
+      "2",
+      "3",
+      "2",
+      "3"
+    ],
+    "mapped_source_values": [
+      "2",
+      "3",
+      "2",
+      "3"
+    ],
+    "global_scale": "1/2",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      20,
+      21
+    ],
+    "events": 5,
+    "fraction_of_part": "5/107",
+    "music_event_ids": [
+      "E191b:violin:m20:e3",
+      "E191b:violin:m20:e4",
+      "E191b:violin:m20:e5",
+      "E191b:violin:m21:e1",
+      "E191b:violin:m21:e2"
+    ],
+    "music_pitches": [
+      "E5",
+      "F#5",
+      "A5",
+      "G5",
+      "E5"
+    ],
+    "music_onsets": [
+      "37",
+      "112/3",
+      "113/3",
+      "38",
+      "155/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-26"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0015",
+    "cord": "p22s1s1",
+    "sequence_id": "KH0015:p22s1s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 42,
+    "source_event_ids": [
+      "p22s1s1:token3",
+      "p22s1s1:token2",
+      "p22s1s1:token1",
+      "p22s1s1:token0"
+    ],
+    "source_tokens": [
+      "1S(11.0,Z),10",
+      "20L(7.0,U),20",
+      "1S(5.0,U),10",
+      "8L(2.0,Z),8"
+    ],
+    "source_twists": [
+      "Z",
+      "U",
+      "U",
+      "Z"
+    ],
+    "physical_coordinates_cm": [
+      "11",
+      "7",
+      "5",
+      "2"
+    ],
+    "source_values": [
+      "4",
+      "2",
+      "3"
+    ],
+    "target_values": [
+      "4",
+      "2",
+      "3"
+    ],
+    "mapped_source_values": [
+      "4",
+      "2",
+      "3"
+    ],
+    "global_scale": "1",
+    "reading": "reverse",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      5,
+      6
+    ],
+    "events": 4,
+    "fraction_of_part": "4/122",
+    "music_event_ids": [
+      "E188:violin:m5:e3",
+      "E188:violin:m5:e4",
+      "E188:violin:m6:e1",
+      "E188:violin:m6:e2"
+    ],
+    "music_pitches": [
+      "B5",
+      "G5",
+      "A5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "9",
+      "37/4",
+      "10",
+      "41/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-27"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0015",
+    "cord": "p23s1",
+    "sequence_id": "KH0015:p23s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 44,
+    "source_event_ids": [
+      "p23s1:token0",
+      "p23s1:token1",
+      "p23s1:token2",
+      "p23s1:token3"
+    ],
+    "source_tokens": [
+      "1S(4.0,U),10",
+      "1S(9.0,Z),10",
+      "1S(19.0,U),10",
+      "1S(29.0,U),10"
+    ],
+    "source_twists": [
+      "U",
+      "Z",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "4",
+      "9",
+      "19",
+      "29"
+    ],
+    "source_values": [
+      "5",
+      "10",
+      "10"
+    ],
+    "target_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "mapped_source_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "global_scale": "1/5",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      6,
+      6
+    ],
+    "events": 4,
+    "fraction_of_part": "4/122",
+    "music_event_ids": [
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5"
+    ],
+    "music_pitches": [
+      "F#5",
+      "G5",
+      "A5",
+      "G5"
+    ],
+    "music_onsets": [
+      "41/4",
+      "21/2",
+      "43/4",
+      "11"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-28"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0015",
+    "cord": "p26s1s1",
+    "sequence_id": "KH0015:p26s1s1:r0",
+    "source": "data/raw/fieldguide/KH0015.xlsx",
+    "source_row": 51,
+    "source_event_ids": [
+      "p26s1s1:token0",
+      "p26s1s1:token1",
+      "p26s1s1:token2",
+      "p26s1s1:token3"
+    ],
+    "source_tokens": [
+      "1S(3.0,Z),10",
+      "2L(8.0,Z),2",
+      "8L(18.0,Z),8",
+      "2L(28.0,U),2"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "3",
+      "8",
+      "18",
+      "28"
+    ],
+    "source_values": [
+      "5",
+      "10",
+      "10"
+    ],
+    "target_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "mapped_source_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "global_scale": "1/5",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      6,
+      6
+    ],
+    "events": 4,
+    "fraction_of_part": "4/122",
+    "music_event_ids": [
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5"
+    ],
+    "music_pitches": [
+      "F#5",
+      "G5",
+      "A5",
+      "G5"
+    ],
+    "music_onsets": [
+      "41/4",
+      "21/2",
+      "43/4",
+      "11"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-29"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0095",
+    "cord": "p1",
+    "sequence_id": "KH0095:p1:r2",
+    "source": "data/raw/fieldguide/KH0095.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token17",
+      "p1:token18",
+      "p1:token19",
+      "p1:token20"
+    ],
+    "source_tokens": [
+      "1S(41.5,U),10",
+      "3L(43.0,Z),3",
+      "1S(46.0,U),10",
+      "1S(49.0,U),10"
+    ],
+    "source_twists": [
+      "U",
+      "Z",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "83/2",
+      "43",
+      "46",
+      "49"
+    ],
+    "source_values": [
+      "3/2",
+      "3",
+      "3"
+    ],
+    "target_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "mapped_source_values": [
+      "1",
+      "2",
+      "2"
+    ],
+    "global_scale": "2/3",
+    "reading": "forward",
+    "song": "E188",
+    "part": "violin",
+    "measures": [
+      6,
+      6
+    ],
+    "events": 4,
+    "fraction_of_part": "4/122",
+    "music_event_ids": [
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5"
+    ],
+    "music_pitches": [
+      "F#5",
+      "G5",
+      "A5",
+      "G5"
+    ],
+    "music_onsets": [
+      "41/4",
+      "21/2",
+      "43/4",
+      "11"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-30"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0251",
+    "cord": "p7s5s3",
+    "sequence_id": "KH0251:p7s5s3:r0",
+    "source": "data/raw/fieldguide/KH0251.xlsx",
+    "source_row": 23,
+    "source_event_ids": [
+      "p7s5s3:token3",
+      "p7s5s3:token4",
+      "p7s5s3:token5",
+      "p7s5s3:token6"
+    ],
+    "source_tokens": [
+      "1E(9.5,S),1",
+      "1E(11.5,S),1",
+      "1E(14.5,S),1",
+      "3L(16.5,S),3"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "physical_coordinates_cm": [
+      "19/2",
+      "23/2",
+      "29/2",
+      "33/2"
+    ],
+    "source_values": [
+      "2",
+      "3",
+      "2"
+    ],
+    "target_values": [
+      "2",
+      "3",
+      "2"
+    ],
+    "mapped_source_values": [
+      "2",
+      "3",
+      "2"
+    ],
+    "global_scale": "1",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      20,
+      21
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m20:e3",
+      "E191b:violin:m20:e4",
+      "E191b:violin:m20:e5",
+      "E191b:violin:m21:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "F#5",
+      "A5",
+      "G5"
+    ],
+    "music_onsets": [
+      "37",
+      "112/3",
+      "113/3",
+      "38"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-31"
+  },
+  {
+    "model": "spacing_interval_shape",
+    "khipu": "KH0289",
+    "cord": "p125",
+    "sequence_id": "KH0289:p125:r0",
+    "source": "data/raw/fieldguide/KH0289.xlsx",
+    "source_row": 126,
+    "source_event_ids": [
+      "p125:token1",
+      "p125:token2",
+      "p125:token3",
+      "p125:token4"
+    ],
+    "source_tokens": [
+      "6L(24.5,S),6",
+      "7L(33.5,S),7",
+      "6L(47.0,U),6",
+      "5L(60.5,U),5"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "U",
+      "U"
+    ],
+    "physical_coordinates_cm": [
+      "49/2",
+      "67/2",
+      "47",
+      "121/2"
+    ],
+    "source_values": [
+      "9",
+      "27/2",
+      "27/2"
+    ],
+    "target_values": [
+      "2",
+      "3",
+      "3"
+    ],
+    "mapped_source_values": [
+      "2",
+      "3",
+      "3"
+    ],
+    "global_scale": "2/9",
+    "reading": "forward",
+    "song": "E191b",
+    "part": "violin",
+    "measures": [
+      7,
+      7
+    ],
+    "events": 4,
+    "fraction_of_part": "4/107",
+    "music_event_ids": [
+      "E191b:violin:m7:e3",
+      "E191b:violin:m7:e4",
+      "E191b:violin:m7:e5",
+      "E191b:violin:m7:e6"
+    ],
+    "music_pitches": [
+      "E5",
+      "F#5",
+      "A5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "51/4",
+      "13",
+      "53/4",
+      "55/4"
+    ],
+    "exact": true,
+    "mismatching_value_indices": [],
+    "simple_constant_pattern": false,
+    "uncertain_music_events": [],
+    "status": "Exploratory, selected after searching; no adjusted p value; not decipherment.",
+    "candidate_id": "Tupamaro-32"
+  }
+]

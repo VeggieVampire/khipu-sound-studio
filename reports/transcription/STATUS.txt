@@ -55,3 +55,10 @@ The earlier Remaining work item “measures 9–34” is superseded: E188 has 33
 measures, now all inventoried under data/transcriptions/E188_complete/.
 See reports/transcription/E188_complete/REPORT.txt and validation.json.
 307 events / 319 noteheads; flagged readings remain provisional. E191b is next.
+
+UPDATE — E191b complete inventory and expanded exploratory search
+E191b has26 numbered bars (13/14 partial), 233 principal events,223 principal
+noteheads and4 grace notes. See E191b/REPORT.txt and validation.json.
+Both inventories remain provisional where source readings are flagged.
+Expanded candidates and explicit unsuccessful cords: tupamaro_comparisons/.
+The other18 codex works are still untranscribed in these owned outputs.

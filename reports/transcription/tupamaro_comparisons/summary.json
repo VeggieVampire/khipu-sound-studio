@@ -1,0 +1,51 @@
+{
+  "source_sequences": 7966,
+  "source_khipus": 537,
+  "source_cords": 7957,
+  "tested_event_lengths": [
+    4,
+    13
+  ],
+  "models": {
+    "rhythm": {
+      "source_windows_tested": 1694,
+      "exact_source_target_window_pairs": 5834,
+      "eligible_cords": 380,
+      "eligible_cords_without_exact_match": 347,
+      "cords_with_any_exact_match": 33,
+      "longest_exact_events": 8
+    },
+    "twist_direction": {
+      "source_windows_tested": 1236,
+      "exact_source_target_window_pairs": 3335,
+      "eligible_cords": 319,
+      "eligible_cords_without_exact_match": 258,
+      "cords_with_any_exact_match": 61,
+      "longest_exact_events": 8
+    },
+    "repeat_change": {
+      "source_windows_tested": 1236,
+      "exact_source_target_window_pairs": 10177,
+      "eligible_cords": 319,
+      "eligible_cords_without_exact_match": 258,
+      "cords_with_any_exact_match": 61,
+      "longest_exact_events": 8
+    },
+    "spacing_interval_shape": {
+      "source_windows_tested": 1694,
+      "exact_source_target_window_pairs": 952,
+      "eligible_cords": 380,
+      "eligible_cords_without_exact_match": 351,
+      "cords_with_any_exact_match": 29,
+      "longest_exact_events": 7
+    }
+  },
+  "music_part_note_totals": {
+    "E188:violin": 122,
+    "E188:bass": 103,
+    "E191b:violin": 107,
+    "E191b:bass": 84
+  },
+  "exclusions": "Rests and chord events break windows. E191b ornament bars11/16 excluded. Voice excluded pending clef review. Rhythm requires strict timing; pitch patterns must be invariant across accidental alternatives.",
+  "caveat": "Exact-match counts include overlapping windows and repeated targets. They are descriptive search counts, not independent observations or false-positive estimates. No randomized/held-out controls were rerun here."
+}

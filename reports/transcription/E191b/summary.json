@@ -1,0 +1,17 @@
+{
+  "work_id": "E191b",
+  "measures": 26,
+  "partial_measures": [
+    13,
+    14
+  ],
+  "part_measure_records": 78,
+  "events": 233,
+  "noteheads": 223,
+  "grace_notes": 4,
+  "rests": 10,
+  "blank_voice_measures": 16,
+  "strict_pitch_noteheads": 182,
+  "full_event_coverage": true,
+  "all_readings_certain": false
+}

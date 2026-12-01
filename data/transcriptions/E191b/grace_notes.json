@@ -1,0 +1,134 @@
+[
+  {
+    "grace_id": "E191b:violin:m11:g1",
+    "part": "violin",
+    "measure": 11,
+    "before_event": "E191b:violin:m11:e1",
+    "edition_pitch": "C5",
+    "edition_written_type": "eighth grace",
+    "normalized_duration_quarters": null,
+    "performance_onset": null,
+    "primary_reading_status": "ornament requires independent glyph confirmation",
+    "strict_comparison_eligible": false,
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 11,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      164,
+      475,
+      204
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "grace_id": "E191b:violin:m16:g1",
+    "part": "violin",
+    "measure": 16,
+    "before_event": "E191b:violin:m16:e1",
+    "edition_pitch": "C5",
+    "edition_written_type": "eighth grace",
+    "normalized_duration_quarters": null,
+    "performance_onset": null,
+    "primary_reading_status": "ornament requires independent glyph confirmation",
+    "strict_comparison_eligible": false,
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      307,
+      475,
+      346
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "grace_id": "E191b:voice:m11:g1",
+    "part": "voice",
+    "measure": 11,
+    "before_event": "E191b:voice:m11:e1",
+    "edition_pitch": "C5",
+    "edition_written_type": "eighth grace",
+    "normalized_duration_quarters": null,
+    "performance_onset": null,
+    "primary_reading_status": "ornament requires independent glyph confirmation",
+    "strict_comparison_eligible": false,
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      938,
+      2185,
+      1012
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 11,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      212,
+      475,
+      252
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "grace_id": "E191b:voice:m16:g1",
+    "part": "voice",
+    "measure": 16,
+    "before_event": "E191b:voice:m16:e1",
+    "edition_pitch": "C5",
+    "edition_written_type": "eighth grace",
+    "normalized_duration_quarters": null,
+    "performance_onset": null,
+    "primary_reading_status": "ornament requires independent glyph confirmation",
+    "strict_comparison_eligible": false,
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1230,
+      2185,
+      1307
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      356,
+      475,
+      395
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  }
+]

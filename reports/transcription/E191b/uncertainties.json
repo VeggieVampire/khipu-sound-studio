@@ -1,0 +1,322 @@
+[
+  {
+    "event_id": "E191b:violin:m2:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "event_id": "E191b:violin:m4:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "event_id": "E191b:violin:m6:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "event_id": "E191b:violin:m8:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      164,
+      475,
+      204
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "event_id": "E191b:violin:m17:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D4",
+      "D#4"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      307,
+      475,
+      346
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "event_id": "E191b:violin:m19:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      307,
+      475,
+      346
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "event_id": "E191b:violin:m21:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 10,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      307,
+      475,
+      346
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "event_id": "E191b:violin:m23:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 12,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      446,
+      475,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "event_id": "E191b:violin:m25:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1130,
+      2185,
+      1245
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      446,
+      475,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "event_id": "E191b:voice:m17:e4",
+    "kind": "primary_accidental",
+    "primary_candidates": [
+      "D4",
+      "D#4"
+    ],
+    "action": "Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      1230,
+      2185,
+      1307
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      356,
+      475,
+      395
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "kind": "repeat_and_pickup",
+    "measures": [
+      13,
+      14,
+      26
+    ],
+    "action": "Half bars retained as written; repeat counts and first start not inferred."
+  },
+  {
+    "kind": "primary_vocal_clef",
+    "parts": [
+      "voice"
+    ],
+    "action": "C1 probable; edition G2 pitches retained as normalized candidates pending independent primary clef review."
+  },
+  {
+    "kind": "source_layer",
+    "action": "This is a primary-aligned edition transcription, not an independently adjudicated diplomatic edition. Original pixels and written note values retained; no primary lyric underlay claimed."
+  }
+]

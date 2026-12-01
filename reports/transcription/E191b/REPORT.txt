@@ -1,0 +1,28 @@
+E191b — complete written-order inventory, provisional source readings
+
+26 numbered bars; bars13 and14 are one-quarter partial bars around an internal
+repeat. Three parts, 78 part/bar records, 233 principal events, 223 principal
+noteheads, ten explicit rests and four separately recorded grace notes. Sixteen
+vocal bars are blank in the manuscript; bracketed editorial rests are not treated
+as explicit original rests. Grace-note performed duration/onset remains null.
+
+Primary: Real Biblioteca II/344 E191 lower work, II_0344_0197.jpg. Secondary:
+Palmiero 2011 example2. Both sources remain distinct, unchanged and hashed in
+source_manifest.json. Event records provide primary/edition system and bar order;
+source image boxes span whole part systems and are explicitly labeled as such.
+Notation fields preserve written values, triplets, accidentals, rests and lyric
+syllables from the edition. Primary lyric orthography/underlay is not claimed.
+
+Ten chromatic noteheads retain natural/sharp alternatives. The primary vocal
+clef needs independent confirmation, so all31 vocal noteheads are excluded from
+strict primary-pitch comparisons. Four grace-note glyphs remain provisional.
+Fermatas at voice bar11 and all parts bar16 carry no numeric performance length.
+Repeat counts are unspecified; no sequence is unfolded. Absolute MIDI values are
+indexing conventions rather than historical tuning claims. All event positions
+are inventoried, but an independent second transcriber has not adjudicated the
+uncertain readings. See uncertainties.json for exact locations.
+
+Validation passed: 78 coverage records, unique event IDs, rational sums including
+the two partial bars, continuity, source bounds and hashes, null grace timing,
+no inferred repeat unfolding, and exact source/target arithmetic for32 ranked
+comparisons. Run python -B reports/transcription/validate_E191b.py.
