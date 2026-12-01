@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.4.554">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Khipu Field Guide - KFG Excel File Format Specification</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">KFG Excel File Format Specification</li></ol></nav>
+        <a class="flex-grow-1" role="button" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="https://www.khipufieldguide.com/images/khipu_field_guide_logo.jpg" alt="" class="sidebar-logo py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text"><strong>Home</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Table of Contents</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text"><strong>Sketchbook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Name</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index_imagequilt_by_name.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Image</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index_by_map.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Location</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text"><strong>Guidebook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/Introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KhipuDecipherment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Decipherment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KhipuSigns.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Signs &amp; Schematics</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text"><strong>Notebook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/fieldmarks/browser/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Fieldmark Browser</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/fieldmarks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Ascher Sum Browser</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/khipu_fieldmarks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/statistical_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistical Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relational Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Analytical Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Current Conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/appendix/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Appendices</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text"><strong>TextosBook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/textosbook/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Paper Khipu</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text"><strong>DataBook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/DatabaseBuild.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The KFG Database</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/KFGExcelSpecification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">KFG Excel Specification</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/ReadingKhipu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reading a Khipu</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/KhipuDataVisualization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Data Visualization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/MethodsTools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Methods and Tools</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text"><strong>Learn More</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://khipufieldguide.ghost.io/" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Blog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/bibliography/by_article_bibliography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text"><strong>About the KFG</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/About.html#the-khipu-field-guide-affiliates" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The Field Guide Affiliates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KFG_History.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">History of the KFG</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#importing-your-khipu-to-the-khipu-field-guide" id="toc-importing-your-khipu-to-the-khipu-field-guide" class="nav-link active" data-scroll-target="#importing-your-khipu-to-the-khipu-field-guide">1. Importing Your Khipu to the Khipu Field Guide</a></li>
+  <li><a href="#khipu-sheet-specification" id="toc-khipu-sheet-specification" class="nav-link" data-scroll-target="#khipu-sheet-specification">2. Khipu Sheet Specification</a></li>
+  <li><a href="#primarycord-sheet-specification" id="toc-primarycord-sheet-specification" class="nav-link" data-scroll-target="#primarycord-sheet-specification">3. PrimaryCord Sheet Specification</a></li>
+  <li><a href="#cord-groupsclusters-sheet-specification" id="toc-cord-groupsclusters-sheet-specification" class="nav-link" data-scroll-target="#cord-groupsclusters-sheet-specification">4. Cord Groups/Clusters Sheet Specification</a></li>
+  <li><a href="#cords-sheet-specification" id="toc-cords-sheet-specification" class="nav-link" data-scroll-target="#cords-sheet-specification">5. Cords Sheet Specification</a>
+  <ul class="collapse">
+  <li><a href="#cord-name-specification" id="toc-cord-name-specification" class="nav-link" data-scroll-target="#cord-name-specification">5.1. Cord Name Specification</a></li>
+  <li><a href="#twist-specification" id="toc-twist-specification" class="nav-link" data-scroll-target="#twist-specification">5.2. Twist Specification</a></li>
+  <li><a href="#attachment-specification" id="toc-attachment-specification" class="nav-link" data-scroll-target="#attachment-specification">5.3. Attachment Specification</a></li>
+  <li><a href="#knots-specification" id="toc-knots-specification" class="nav-link" data-scroll-target="#knots-specification">5.4. Knots Specification</a></li>
+  <li><a href="#length-specification" id="toc-length-specification" class="nav-link" data-scroll-target="#length-specification">5.5. Length Specification</a></li>
+  <li><a href="#termination-specification" id="toc-termination-specification" class="nav-link" data-scroll-target="#termination-specification">5.6. Termination Specification</a></li>
+  <li><a href="#thickness-specification" id="toc-thickness-specification" class="nav-link" data-scroll-target="#thickness-specification">5.7. Thickness Specification</a></li>
+  <li><a href="#color-specification" id="toc-color-specification" class="nav-link" data-scroll-target="#color-specification">5.8. Color Specification</a></li>
+  <li><a href="#value-specification" id="toc-value-specification" class="nav-link" data-scroll-target="#value-specification">5.9. Value Specification</a></li>
+  <li><a href="#alt_value-specification" id="toc-alt_value-specification" class="nav-link" data-scroll-target="#alt_value-specification">5.10. Alt_Value Specification</a></li>
+  <li><a href="#position-specification" id="toc-position-specification" class="nav-link" data-scroll-target="#position-specification">5.11. Position Specification</a></li>
+  <li><a href="#notes-specification" id="toc-notes-specification" class="nav-link" data-scroll-target="#notes-specification">5.12. Notes Specification</a></li>
+  </ul></li>
+  <li><a href="#notes-sheet-specification" id="toc-notes-sheet-specification" class="nav-link" data-scroll-target="#notes-sheet-specification">6. Notes Sheet Specification</a>
+  <ul class="collapse">
+  <li><a href="#using-the-notes-sheet-in-excel" id="toc-using-the-notes-sheet-in-excel" class="nav-link" data-scroll-target="#using-the-notes-sheet-in-excel">6.1 - Using the Notes Sheet in Excel</a></li>
+  <li><a href="#using-html-text" id="toc-using-html-text" class="nav-link" data-scroll-target="#using-html-text">6.2 Using Html Text</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">KFG Excel File Format Specification</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><link rel="stylesheet" type="text/css" href="https://www.khipufieldguide.com/css/tufte_fonts.css"> <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source Code Pro"></p>
+<section id="importing-your-khipu-to-the-khipu-field-guide" class="level2">
+<h2 class="anchored" data-anchor-id="importing-your-khipu-to-the-khipu-field-guide">1. Importing Your Khipu to the Khipu Field Guide</h2>
+<p>Thank you so much for offering to add your khipu to the Khipu Field Guide(KFG).</p>
+<p>There is a complementary page to this - <a href="./ReadingKhipu.html">Reading Khipu</a>. The Reading page shows you how to read a khipu for the field guide database. Pointers on how to read knots (answer-make some of your own first), what to include, handling exceptions, etc. are in the Reading page.</p>
+<p>Because formats from individual contributors are so different, I convert all khipus I receive into a standardized Excel spreadsheet which I then import into the Khipu Field Guide database. An Excel Template file for KFG Khipu can be downloaded <a href="https://khipufieldguide.com/databook/KFG_Template.xlsx">here</a>.</p>
+<p>If you have a khipu to add, and you are willing to put it into the KFG format I am twice blessed. However, I will take your data in any form I can, as long as I can make sense of it :-)<br><br> I am grateful for any khipu, in any format.</p>
+<p>The KFG Excel file format is built on the cord and knot specification of the original Harvard Khipu Database, created by Dr.&nbsp;Carrie Brezine, now known as the Open Khipu Repository (OKR).</p>
+<p>The Excel File consists of five Excel worksheets:</p>
+<ol type="1">
+<li><a href="#khipu-sheet-specification"><strong>Khipu</strong></a> - An overall description of the Khipu including museum information, provenance, etc.</li>
+<li><a href="#primarycord-sheet-specification"><strong>PrimaryCord</strong></a> - Colors, material, lengths,etc of the Primary cord</li>
+<li><a href="#cord-group-sheet-specification"><strong>Cord Groups</strong></a> - Information describing each cord group/cluster, location, cords, etc.</li>
+<li><a href="#cords-sheet-specification"><strong>Cords</strong></a> - The key sheet describing each cord, its knots, etc.</li>
+<li><a href="#notes-sheet-specification"><strong>Notes</strong></a> - Textual information to build a <a href="#notes-sheet-specification">notes section</a> for the khipu. This section can be left blank, and notes can be written as a separate html text file. See notes section below:</li>
+</ol>
+<p>Because there are so many possible typos in the creation of these khipu, I have built a checker that looks for malformed sheets, cords, etc and reports. It is written in python, and if you have python installed on your machine I can show you how to run it, or alternatively I can run it for you.</p>
+<p>A common remark, is “I noticed X and there’s no spec for X”. Yes. Please add X in the Note field for the cord, or in the Notes page/txt. If you do it in a regular way, when the day comes that I can update your khipu with an appropriate display, your note will be useful.</p>
+</section>
+<section id="khipu-sheet-specification" class="level2">
+<h2 class="anchored" data-anchor-id="khipu-sheet-specification">2. Khipu Sheet Specification</h2>
+<p>A typical khipu sheet has the following in the first column. Each field name is succeeded by a colon : followed by the value. There is one name:value pair per Excel cell. A value for a field can be empty as shown below for Nickname: and Notes: respectively. Here is a sample for KH0005: <br></p>
+<div style="font-family:Source Code Pro;font-size:.8em;">
+<blockquote class="blockquote">
+<p>Investigator_Num:KH0005<br> Investigator_Name:Marcia &amp; Robert Ascher<br> Museum Description:<br> Museum Name:Museum of the American Indian, Heye Foundation<br> Museum Number:17/8821<br> Nickname:<br> Original Name:KH0005<br> Provenance:Unknown<br> Region:Unknown<br> Notes:<br> Creation_Date:1/4/72<br></p>
+</blockquote>
+</div>
+</section>
+<section id="primarycord-sheet-specification" class="level2">
+<h2 class="anchored" data-anchor-id="primarycord-sheet-specification">3. PrimaryCord Sheet Specification</h2>
+<p>Here is a sample from KH0005, followed by remarks.</p>
+<div style="font-family:Source Code Pro;font-size:.8em;">
+<blockquote class="blockquote">
+<p>!– Primary Cord Data<br> Structure:P<br> Thickness:<br> Length:41.0<br> Color:W(0.0-25.0)/MB(25.0-41.0)<br> Fiber:<br> Beginning:<br> Termination:<br> Twist:<br> Notes:<br></p>
+</blockquote>
+</div>
+<ul>
+<li><p>For the one-column sheets (Khipu, PrimaryCord, Cord Groups/Clusters, and Notes), any line that starts with !– is regarded as a comment line and is ignored.</p></li>
+<li><p>This is again a one column list of name:value pairs with one cell per pair. Note the use of a comment line to start.</p></li>
+<li><p>Structure: Allowed values are:</p>
+<ul>
+<li>P <i>plied cord</i></li>
+<li>B <i>braid</i><br>
+</li>
+<li>W <i>wrapped</i><br>
+<br></li>
+</ul></li>
+<li><p>Thickness: (measured in cm)</p></li>
+<li><p>Length: (measured in cm)</p></li>
+<li><p>Color: A standard Ascher color spec - see <a href="#color-specification"><strong>Color</strong></a> below for how to declare the Ascher color scheme for a cord</p></li>
+<li><p>Fiber: Allowed values are:</p>
+<ul>
+<li>A <i>alpaca</i></li>
+<li>L <i>llama</i></li>
+<li>CN <i>cotton</i></li>
+<li>W <i>wool/sheep’s wool</i></li>
+<li>V <i>vegetal, vegetal fiber, undetermined vegetal</i></li>
+<li>CL <i>camelid: llama or alpaca</i></li>
+<li>CC <i>cotton &amp; camelid</i></li>
+<li>CW <i>cotton &amp; wool</i></li>
+<li>X <i>indeterminable fiber classification cannot be determined</i></li>
+<li>H <i>human hair</i></li>
+<li>AH <i>animal hair as described by Aschers; don’t know what kind of animal</i> <br></li>
+</ul></li>
+<li><p>Beginning: Allowed values are:</p>
+<ul>
+<li>B <i>broken</i></li>
+<li>D <i>doubled</i></li>
+<li>K <i>knotted</i></li>
+<li>NB <i>needlework bundle</i></li>
+<li>WB <i>wooden bar</i></li>
+<li>X <i>affixed to other cord</i></li>
+<li>T <i>twisted</i></li>
+<li>TL <i>tassel/borla</i></li>
+<li>R <i>ravelled, plies are coming apart</i> <br></li>
+</ul></li>
+<li><p>Termination: Allowed values are:</p>
+<ul>
+<li>B <i>broken cord has been broken</i></li>
+<li>C <i>cut cord has been cut (sharper end than broken)</i></li>
+<li>R <i>ravelled plies are coming apart</i></li>
+<li>K <i>knotted cord ends with a knot near the bottom</i></li>
+<li>D <i>doubled end of cord is doubled over</i></li>
+<li>U <i>unfinished not knotted; not broken; not cut… just ends</i></li>
+<li>TT <i>canutito end of cord is wrapped with colored thread</i></li>
+<li>T <i>twisted twisted end</i> <br></li>
+</ul></li>
+<li><p>Twist: Allowed values are: S, Z, and U (unknown)</p></li>
+<li><p>Notes: A plain text description of the primary cord if needed.</p></li>
+</ul>
+</section>
+<section id="cord-groupsclusters-sheet-specification" class="level2">
+<h2 class="anchored" data-anchor-id="cord-groupsclusters-sheet-specification">4. Cord Groups/Clusters Sheet Specification</h2>
+<p>Here is a sample from KH0005, followed by remarks. This is again a one column list with one cell per cord group/cluster description. Cord Groups are listed by their position from the “beginning” of the primary cord, with the number of cords per group, and if needed, the spacing of cords in that group.</p>
+<div style="font-family:Source Code Pro;font-size:.8em;">
+<blockquote class="blockquote">
+<p>!– Pendant Data<br> 10.0cm group of 6 pendants (1-6) space of 0.2cm<br> 11.5cm 1 (7)<br> 14.5cm group of 8 pendants (8-15) space of 0.2cm<br> 32.5cm 1 (16)<br> 34.5cm 1 (17)<br> 36.5cm 1 (18)<br> 40.5cm 1 (19)<br></p>
+</blockquote>
+</div>
+<ul>
+<li>Note the use of a comment line to start.</li>
+<li>Note that top cords are usually given their own cord group, and that they are considered pendant cords (they are attached to the primary cord), but they have a top cord attachment.</li>
+<li>The number (ie. the 16 in <em>32.5cm 1 (16)</em> ) indicates the 16th pendant on the primary cord, whose cord-name is p16</li>
+<li>The scheme has some redundancy, for example the “group of 8 pendants” is unnecessary, but it makes the spreadsheet more readable, ditto for space of, cm, etc.</li>
+</ul>
+</section>
+<section id="cords-sheet-specification" class="level2">
+<h2 class="anchored" data-anchor-id="cords-sheet-specification">5. Cords Sheet Specification</h2>
+<p>The cords sheet has the following columns:</p>
+<ol type="1">
+<li><a href="#cord-name-specification"><strong>Cord_Name</strong></a> - The cord number, prefixed with p for pendant or s for subsidiary (ie. p5s3s1).</li>
+<li><a href="#twist-specification"><strong>Twist</strong></a> - The conventional S/Z ply/twist convention.</li>
+<li><a href="#attachment-specification"><strong>Attachment</strong></a> - Recto, Verso, Top, Unknown, etc.</li>
+<li><a href="#knots-specification"><strong>Knots</strong></a> - The actual knots on the cord ie. “500L(12.0,U);20L(14.0,U);1E(18.5,U)”</li>
+<li><a href="#length-specification"><strong>Length</strong></a> - Cord Length</li>
+<li><a href="#termination-specification"><strong>Termination</strong></a> - Is the cord broken</li>
+<li><a href="#thickness-specification"><strong>Thickness</strong></a> - The cord thickness</li>
+<li><a href="#color-specification"><strong>Color</strong></a> - Its Ascher color (or colors if the cord is made of two or more sections) (i.e.&nbsp;W(0.0-25.0)/MB(25.0-41.0))</li>
+<li><a href="#value-specification"><strong>Value</strong></a> - The cord’s overall decimal value</li>
+<li><a href="#alt_value-specification"><strong>Alt_Value</strong></a> - An alternative reading of that value</li>
+<li><a href="#position-specification"><strong>Position</strong></a> - Subsidiary cord positions</li>
+<li><a href="#notes-specification"><strong>Notes</strong></a> - Notes about this cord.</li>
+</ol>
+<p>Here is the full sheet for KH0005:</p>
+<table class="table_asch" style="width:944px;font-family:Source Code Pro;font-size:.7em;">
+<tbody><tr>
+<th class="th_asch">
+Cord_Name
+</th>
+<th class="th_asch">
+Twist
+</th>
+<th class="th_asch">
+Attachment
+</th>
+<th class="th_asch">
+Knots
+</th>
+<th class="th_asch">
+Length
+</th>
+<th class="th_asch">
+Termination
+</th>
+<th class="th_asch">
+Thickness
+</th>
+<th class="th_asch">
+Color
+</th>
+<th class="th_asch">
+Value
+</th>
+<th class="th_asch">
+Alt_Value
+</th>
+<th class="th_asch">
+Position
+</th>
+<th class="th_asch">
+Notes
+</th>
+</tr>
+<tr>
+<td class="td_asch">
+p1
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+10E(13.0,U)
+</td>
+<td class="td_asch">
+43.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+10
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p2
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+20L(14.0,U)
+</td>
+<td class="td_asch">
+32.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+20
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p3
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+40L(14.5,U)
+</td>
+<td class="td_asch">
+28.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+40
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+(1:11.5)
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p3s1
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+20L(3.5,U)
+</td>
+<td class="td_asch">
+10.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+20
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p4
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+1S(6.0,U);70L(15.0,U);2L(18.0,U)
+</td>
+<td class="td_asch">
+20.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+172
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+(1:12.0)
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p4s1
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+30L(3.0,U)
+</td>
+<td class="td_asch">
+10.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+30
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p5
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+50L(13.5,U)
+</td>
+<td class="td_asch">
+24.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+50
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p6
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+20L(14.5,U)
+</td>
+<td class="td_asch">
+44.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+20
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+(1:4.0)
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p6s1
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+1E(10.0,U)
+</td>
+<td class="td_asch">
+23.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+1
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p7
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+T
+</td>
+<td class="td_asch">
+3S(4.5,U);10E(7.0,U);2L(28.0,U)
+</td>
+<td class="td_asch">
+39.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+312
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p8
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+100E(13.0,U);1E(21.5,U)
+</td>
+<td class="td_asch">
+32.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+101
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p9
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+500L(12.0,U);20L(14.0,U);1E(18.5,U)
+</td>
+<td class="td_asch">
+27.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+521
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p10
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+600L(12.5,U);1E(20.5,U)
+</td>
+<td class="td_asch">
+28.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+601
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p11
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+100E(12.5,U)
+</td>
+<td class="td_asch">
+38.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+100
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p12
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+100E(12.0,U)
+</td>
+<td class="td_asch">
+35.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+100
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p13
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+500L(12.0,U);10E(16.0,U)
+</td>
+<td class="td_asch">
+18.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+510
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p14
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+100E(12.0,U);1E(19.5,U)
+</td>
+<td class="td_asch">
+33.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+101
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p15
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+500L(12.5,U)
+</td>
+<td class="td_asch">
+27.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+500
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p16
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+400L(3.0,U);10E(12.0,U);2L(17.5,U)
+</td>
+<td class="td_asch">
+23.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+MB
+</td>
+<td class="td_asch">
+412
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p17
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+900L(5.5,U);30L(10.0,U);2L(12.0,U)
+</td>
+<td class="td_asch">
+20.5
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+932
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p18
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+100E(4.5,U);1E(13.0,U)
+</td>
+<td class="td_asch">
+15.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+101
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+<tr>
+<td class="td_asch">
+p19
+</td>
+<td class="td_asch">
+U
+</td>
+<td class="td_asch">
+?
+</td>
+<td class="td_asch">
+80L(10.5,U);2L(15.0,U)
+</td>
+<td class="td_asch">
+23.0
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+0.0
+</td>
+<td class="td_asch">
+W:MB
+</td>
+<td class="td_asch">
+82
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+<td class="td_asch">
+</td>
+</tr>
+</tbody></table>
+<section id="cord-name-specification" class="level3">
+<h3 class="anchored" data-anchor-id="cord-name-specification">5.1. Cord Name Specification</h3>
+<ul>
+<li>All cordnames start with the letter p to indicate a pendant. i.e.&nbsp;p1.</li>
+<li>Subsidiary names are appended to the pendant name as s, for example p1s1.</li>
+<li>Subsidiaries of subsidiaries are similarly appended, for example p1s3s6</li>
+<li>Top cords are labeled as p, because they are attached to the primary cord. Their attachment in the cord marks it as a top cord</li>
+</ul>
+</section>
+<section id="twist-specification" class="level3">
+<h3 class="anchored" data-anchor-id="twist-specification">5.2. Twist Specification</h3>
+<p>Allowed values are S, Z, and U</p>
+</section>
+<section id="attachment-specification" class="level3">
+<h3 class="anchored" data-anchor-id="attachment-specification">5.3. Attachment Specification</h3>
+<p>Allowed values are:</p>
+<ul>
+<li>R <i>Recto</i></li>
+<li>V <i>Verso</i></li>
+<li>T <i>Top cord</i></li>
+<li>? <i>Unknown</i></li>
+<li>U <i>Unknown</i></li>
+<li>H <i>Overhand knot attachment; did’t use o because of confusion with zero</i></li>
+</ul>
+</section>
+<section id="knots-specification" class="level3">
+<h3 class="anchored" data-anchor-id="knots-specification">5.4. Knots Specification</h3>
+<p>The description of knots is complex. Let’s start with some simple examples:<br></p>
+<ul>
+<li><p>4L(23,S) - This describes a long knot (type L) with 4 turns, located 23cm along the cord, with an S twist. Allowable Knot types are:</p>
+<ul>
+<li>S <i>Single knot</i></li>
+<li>L <i>Long knot</i></li>
+<li>E <i>Figure-Eight-Knot</i></li>
+<li>EE <i>Double Figure 8 knot</i></li>
+<li>LL <i>Double Long found in Dahlsberg khipu; appears something like a long knot with two axes.</i></li>
+<li>BL <i>Belted Long knot found on KH0083; long knot with an extra wrap around the outside</i></li>
+<li>SP <i>Spiral Knot Value like a long knot</i></li>
+<li>TF <i>Tufted knot</i></li>
+</ul></li>
+<li><p>3S(4.0,Z),300 - A 3 single knot group, located at 4cm, with a Z twist, whose value should be read as 300.</p></li>
+<li><p>4L(23,S),4[D] - This describes a long knot with a D axis orientation (allowable types of axis orientation for long knots are D and U)</p></li>
+</ul>
+<p>All the knot descriptions on one cord are combined using the semicolon operator. For example:<br></p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;3S(4.0,Z),300;3S(11.0,Z),30;2L(19.5,Z),2</p>
+</section>
+<section id="length-specification" class="level3">
+<h3 class="anchored" data-anchor-id="length-specification">5.5. Length Specification</h3>
+<p>In centimeters</p>
+</section>
+<section id="termination-specification" class="level3">
+<h3 class="anchored" data-anchor-id="termination-specification">5.6. Termination Specification</h3>
+<p>Allowed values are:</p>
+<ul>
+<li>B <i>Broken - Cord has been broken</i></li>
+<li>C <i>Cut - cord has been cut (sharper end than broken)</i></li>
+<li>R <i>Ravelled plies are coming apart</i></li>
+<li>K <i>Knotted cord ends with a knot near the bottom</i></li>
+<li>D <i>Doubled end of cord is doubled over</i></li>
+<li>U <i>Unfinished not knotted; not broken; not cut… just ends</i></li>
+<li>TT <i>Canutito end of cord is wrapped with colored thread</i></li>
+<li>T <i>Twisted end</i></li>
+</ul>
+</section>
+<section id="thickness-specification" class="level3">
+<h3 class="anchored" data-anchor-id="thickness-specification">5.7. Thickness Specification</h3>
+<p>In centimeters</p>
+</section>
+<section id="color-specification" class="level3">
+<h3 class="anchored" data-anchor-id="color-specification">5.8. Color Specification</h3>
+<p>The majority of color schemes use the 65 “Brezine”/“Ascher” colors.</p>
+<p><strong>Cord Color</strong> is specified using the <a href="https://khipufieldguide.com/sketchbook/brezine_colors.html">Brezine Color Chart</a>. Pantone colors are suppored as an alternative. The Pantone Color to RGB set has 3458 colors. When encoding Pantone color’s use <b>underscore _</b> to replace spaces such as those preceeding U’s and C’s. For example “Warm_Gray_6_U” not “Warm Gray 6 U”.</p>
+<p><strong>Cord Construction</strong> types are supported using Ascher operators. <br>Supported Ascher operators include:</p>
+<table class="table">
+<caption>Ascher Cord Color Combination Operators</caption>
+<thead>
+<tr class="header">
+<th>Operator</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><b>:</b></td>
+<td>Mottled - Components are spun from more than one color, resulting in an irregular mottled appearance</td>
+</tr>
+<tr class="even">
+<td><b>-</b></td>
+<td>Barberpole - Ascher code for two components of different colors twisted together</td>
+</tr>
+<tr class="odd">
+<td><b>%</b></td>
+<td>Striped cord</td>
+</tr>
+<tr class="even">
+<td><b>^</b></td>
+<td>Tweed cord (See <a href="https://www.khipufieldguide.com/sketchbook/khipu/KH0631_sketch.html">KH0631</a> for an example)</td>
+</tr>
+<tr class="odd">
+<td><b>**</b></td>
+<td>Dahlsberg khipu cprd</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cord Splicing</strong> is supported using ranges and the / separator. For example, a primary cord’s color, which has two sections, white to 25cm and then moderate brown from there to the end, would be encoded as: <code>W(0.0-25.0)/MB(25.0-41.0)</code></p>
+<p><strong>Sample Color Specifications:</strong></p>
+<table class="table">
+<caption>Sample Ascher Color Specs</caption>
+<colgroup>
+<col style="width: 35%">
+<col style="width: 65%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Color Spec</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><b>W</b></td>
+<td>An all white cord</td>
+</tr>
+<tr class="even">
+<td><b>W:MB</b></td>
+<td>A mottled white and medium brown cord</td>
+</tr>
+<tr class="odd">
+<td><b>W-YB</b></td>
+<td>A barberpole cord of white and yellowish brown</td>
+</tr>
+<tr class="even">
+<td><b>W(0.0-25.0)/MB(25.0-41.0)</b></td>
+<td>A spliced cord made of two sections, a white section from 0 to 25 cm and a moderate brown cord from 25 to 41 cm. The section separator is the ‘/’ forward slash sign.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="value-specification" class="level3">
+<h3 class="anchored" data-anchor-id="value-specification">5.9. Value Specification</h3>
+<p>The total value of the cords knots</p>
+</section>
+<section id="alt_value-specification" class="level3">
+<h3 class="anchored" data-anchor-id="alt_value-specification">5.10. Alt_Value Specification</h3>
+<p>An alternate value for the the total value of the cords knots</p>
+</section>
+<section id="position-specification" class="level3">
+<h3 class="anchored" data-anchor-id="position-specification">5.11. Position Specification</h3>
+<p>If there are subsidiaries attached to this cord, what are the positions of the subsidiaries?</p>
+<p>Some sample position specifications:</p>
+<ul>
+<li>(1:0.5) - One subsidiary located .5 cm from the top of this parent cord. Usually the parent cord is a pendant, but it can be a subsidiary. I.e. a subsidiary of a pendant that in turn has subsidiaries.</li>
+<li>(1:8.0)(2:10.0) - One subsidiary located at 8cm, 2 located at 10cm</li>
+</ul>
+</section>
+<section id="notes-specification" class="level3">
+<h3 class="anchored" data-anchor-id="notes-specification">5.12. Notes Specification</h3>
+<p>A plain text description of anything unusual about the cord. If it’s broken, don’t mention that, simply mark the termination as broken, which will then cause a “prepend” of a note that this cord is broken. The description is drawn in the khipu image - it helps to keep it short and to the point.</p>
+</section>
+</section>
+<section id="notes-sheet-specification" class="level2">
+<h2 class="anchored" data-anchor-id="notes-sheet-specification">6. Notes Sheet Specification</h2>
+<p>There are two ways to write notes. You can add notes one at a time per cell in the Notes sheet of the Excel file. The other method is to write it in an independant editor with html tags.</p>
+<section id="using-the-notes-sheet-in-excel" class="level3">
+<h3 class="anchored" data-anchor-id="using-the-notes-sheet-in-excel">6.1 - Using the Notes Sheet in Excel</h3>
+<p>The Notes section allows you to add your own general notes to the khipu.</p>
+<ul>
+<li>The format is one line/cell per note, which ends up as one HTML paragraph.</li>
+<li>The line can be prefixed by !– turning it into an ignored comment line.</li>
+<li>The line can be prefixed by # turning it into a notes section title.</li>
+<li>Some basic html can be embedded inline, for example &lt;br/&gt; and &lt;i&gt;&lt;/i&gt;</li>
+</ul>
+<p>Here is an example from <a href="https://www.khipufieldguide.com/sketchbook/khipu/KH0681_sketch.html">KH0681</a>: I’ve “numbered” each line.</p>
+<div style="font-family:Source Code Pro;font-size:.8em;">
+<blockquote class="blockquote">
+<ol type="1">
+<li>!– Notes for KH0681<br></li>
+<li># Museum Notes<br></li>
+<li>Museum Name: Museum am Rothenbaum, Kulturen und Kunste der Welt (MARKK), Hamburg. Formerly Museum fur Volkerkunde (at time of data recording)<br></li>
+<li>Provenance: Unknown. From MARKK’s offsite external collection, discovered by museum collector after Dr.&nbsp;C. Scott Ananian’s visit to the museum in 2012.<br></li>
+<li>Museum Description: One of three khipus in the museum collections (two of which are on display; MM06 is not on display). Rests on acid-free paper in cardboard container. Kept together with acid-free paper wrapped bundle of loose pendants. Pendants aren’t recorded, just photographed. Did not try to untangle the fragments, given risk of cord disintegration.<br></li>
+<li><br></li>
+<li>The artifact is a khipu fragment with very tightly spaced cotton pendants, many of which are broken near the primary cord. It is very difficult to see the primary cord, with the exception of a small exposed 0.5cm region along the primary cord. Pendant breakage becomes more pronounced moving from left to right.<br></li>
+<li><br></li>
+<li># Cord Notes<br></li>
+<li>3: Foreign clump of material (likely cotton; 1.25cm long) adhered to pendant at 19.5cm<br></li>
+<li><br></li>
+<li>All khipus I have studied are currently designated “MM”, following convention in the field (and until a more suitable replacement convention is agreed upon)&lt;i&gt;(Manuel Medrano)&lt;/i&gt;<br></li>
+</ol>
+</blockquote>
+</div>
+</section>
+<section id="using-html-text" class="level3">
+<h3 class="anchored" data-anchor-id="using-html-text">6.2 Using Html Text</h3>
+<p>An alternative to writing notes in the Excel file, is to write a separate text file containing partial html. This allows inclusion of equations <em>(see example below)</em>, and more sophisticated multiline formatting. For example here is the notes file KH0011.txt for <a href="https://www.khipufieldguide.com/sketchbook/khipu/KH0011_sketch.html">KH0011</a>:</p>
+<div style="font-family:Source Code Pro;font-size:.8em;">
+<p>&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Fieldguide Notes:&lt;/b&gt;&lt;br/&gt;&lt;br/&gt;<br> This khipus has 2 interesting field-marks:&lt;br/&gt;<br> &lt;ol type=“1”&gt;<br> &lt;li&gt;Top cord set 1 equals the sum of cords 9 through 16 which equals 51&lt;/li&gt;<br> &lt;li&gt;Top cord set 2 equals the number of grouped cords (7 groups of 3 cords each)&lt;/li&gt;<br> &lt;/ol&gt;<br> &lt;br/&gt;&lt;br/&gt;&lt;b&gt;Ascher Databook Notes:&lt;/b&gt;&lt;br/&gt;<br> &lt;ol type=“1”&gt;<br> &lt;li&gt;All cords have end knots making this a well-preserved specimen.&lt;/li&gt;<br> &lt;li&gt;Association by color gives one possible grouping while spacing gives another: by color groups of 4,3,7,3,1,2; by spacing groups of 6,3,3,6,3,2.&lt;/li&gt;<br> &lt;li&gt;Top cord P18 has value of 21 equaling the number of grouped cords (7 groups of 3 cords each) - excluding last two set off by main cord knot.&lt;/li&gt;<br> &lt;li&gt;The value of top cord P1 plus the value of its subsidiary P1s1 equals 51. The total value of the first 7 pendants is 51 (&lt;i&gt;I could not replicate this conclusion - &nbsp;Ashok&lt;/i&gt;) and the total value of the next 7 pendants is 51. &nbsp;&nbsp;&nbsp;&lt;i&gt;Ashok added:&lt;/i&gt;&nbsp;&nbsp;&nbsp;That is:&lt;br/&gt;&lt;br/&gt;<br> P&lt;sub&gt;1&lt;/sub&gt; + P&lt;sub&gt;1s1&lt;/sub&gt; = 51 &lt;br/&gt;<br> &lt;div class=“mathjax_left”&gt;[ <em>{i=2}^{8} P</em>{i} = 58; ]&lt;/div&gt; <br> &lt;div class=“mathjax_left”&gt;[ <em>{i=9}^{16} P</em>{i} = 51; ]&lt;/div&gt;<br> &lt;/li&gt;<br> &lt;/ol&gt;&lt;/br&gt;<br></p>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

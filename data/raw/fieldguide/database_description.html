@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.4.554">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Khipu Field Guide - Building The Khipu Field Guide (KFG) Database</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">Building The Khipu Field Guide (KFG) Database</li></ol></nav>
+        <a class="flex-grow-1" role="button" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="https://www.khipufieldguide.com/images/khipu_field_guide_logo.jpg" alt="" class="sidebar-logo py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text"><strong>Home</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Table of Contents</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text"><strong>Sketchbook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Name</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index_imagequilt_by_name.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Image</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/sketchbook/index_by_map.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Search Khipu by Location</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-expanded="true">
+ <span class="menu-text"><strong>Guidebook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/Introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KhipuDecipherment.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Decipherment</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KhipuSigns.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Signs &amp; Schematics</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-expanded="true">
+ <span class="menu-text"><strong>Notebook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/fieldmarks/browser/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Fieldmark Browser</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/fieldmarks/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">🔎︎ Ascher Sum Browser</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/khipu_fieldmarks.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/statistical_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Statistical Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relational Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Analytical Fieldmarks</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/analyses/conclusions.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Current Conclusions</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/notebook/appendix/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Appendices</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-expanded="true">
+ <span class="menu-text"><strong>TextosBook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/textosbook/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Paper Khipu</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-expanded="true">
+ <span class="menu-text"><strong>DataBook</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/DatabaseBuild.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The KFG Database</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/KFGExcelSpecification.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">KFG Excel Specification</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/ReadingKhipu.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Reading a Khipu</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/KhipuDataVisualization.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Khipu Data Visualization</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/databook/MethodsTools.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Methods and Tools</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-expanded="true">
+ <span class="menu-text"><strong>Learn More</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-7" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://khipufieldguide.ghost.io/" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Blog</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/bibliography/by_article_bibliography.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bibliography</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-expanded="true">
+ <span class="menu-text"><strong>About the KFG</strong></span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-8" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/About.html#the-khipu-field-guide-affiliates" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">The Field Guide Affiliates</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://www.khipufieldguide.com/guidebook/KFG_History.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">History of the KFG</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#khipu-sources" id="toc-khipu-sources" class="nav-link active" data-scroll-target="#khipu-sources">1. Khipu Sources</a>
+  <ul class="collapse">
+  <li><a href="#decipherment-morality-and-the-genesis-of-the-harvard-kdb" id="toc-decipherment-morality-and-the-genesis-of-the-harvard-kdb" class="nav-link" data-scroll-target="#decipherment-morality-and-the-genesis-of-the-harvard-kdb">Decipherment, Morality and the Genesis of the Harvard KDB</a></li>
+  <li><a href="#data-sources-for-the-khipu-field-guide-kfg" id="toc-data-sources-for-the-khipu-field-guide-kfg" class="nav-link" data-scroll-target="#data-sources-for-the-khipu-field-guide-kfg">Data Sources for the Khipu Field Guide (KFG)</a></li>
+  </ul></li>
+  <li><a href="#who-are-the-counters-of-the-counters" id="toc-who-are-the-counters-of-the-counters" class="nav-link" data-scroll-target="#who-are-the-counters-of-the-counters">2. Who are the Counters of the Counters?</a></li>
+  <li><a href="#yak-shaving-assembling-the-khipu-database" id="toc-yak-shaving-assembling-the-khipu-database" class="nav-link" data-scroll-target="#yak-shaving-assembling-the-khipu-database">3. Yak-Shaving: Assembling The Khipu Database</a>
+  <ul class="collapse">
+  <li><a href="#the-harvard-khipu-sql-database" id="toc-the-harvard-khipu-sql-database" class="nav-link" data-scroll-target="#the-harvard-khipu-sql-database">3.1 The Harvard Khipu SQL Database</a></li>
+  <li><a href="#excel" id="toc-excel" class="nav-link" data-scroll-target="#excel">3.2 Excel</a></li>
+  <li><a href="#original-historical-sources" id="toc-original-historical-sources" class="nav-link" data-scroll-target="#original-historical-sources">3.3 Original Historical Sources</a></li>
+  </ul></li>
+  <li><a href="#kfg-database-completeness" id="toc-kfg-database-completeness" class="nav-link" data-scroll-target="#kfg-database-completeness">4. KFG Database Completeness</a>
+  <ul class="collapse">
+  <li><a href="#number-of-cords-including-pendants-top-cords-subsidiaries" id="toc-number-of-cords-including-pendants-top-cords-subsidiaries" class="nav-link" data-scroll-target="#number-of-cords-including-pendants-top-cords-subsidiaries">4.1 Number of Cords (including pendants, top cords, subsidiaries)</a></li>
+  <li><a href="#number-of-pendant-cords-not-including-top-cords" id="toc-number-of-pendant-cords-not-including-top-cords" class="nav-link" data-scroll-target="#number-of-pendant-cords-not-including-top-cords">4.2 Number of Pendant Cords (not including top cords)</a></li>
+  <li><a href="#number-of-top-cords" id="toc-number-of-top-cords" class="nav-link" data-scroll-target="#number-of-top-cords">4.3 Number of Top Cords</a></li>
+  <li><a href="#number-of-subsidiaries" id="toc-number-of-subsidiaries" class="nav-link" data-scroll-target="#number-of-subsidiaries">4.4 Number of Subsidiaries</a></li>
+  <li><a href="#khipus-with-no-colors" id="toc-khipus-with-no-colors" class="nav-link" data-scroll-target="#khipus-with-no-colors">4.5 Khipus with No Colors</a></li>
+  <li><a href="#khipus-with-no-known-cord-plyspin" id="toc-khipus-with-no-known-cord-plyspin" class="nav-link" data-scroll-target="#khipus-with-no-known-cord-plyspin">4.6 Khipus with No Known Cord Ply/Spin</a></li>
+  <li><a href="#khipus-with-no-known-cord-attachment" id="toc-khipus-with-no-known-cord-attachment" class="nav-link" data-scroll-target="#khipus-with-no-known-cord-attachment">4.7 Khipus with No Known Cord Attachment</a></li>
+  <li><a href="#number-of-knots" id="toc-number-of-knots" class="nav-link" data-scroll-target="#number-of-knots">4.8 Number of Knots</a></li>
+  <li><a href="#khipus-with-no-knots" id="toc-khipus-with-no-knots" class="nav-link" data-scroll-target="#khipus-with-no-knots">4.9 Khipus with No Knots</a></li>
+  <li><a href="#khipus-with-no-knot-twists" id="toc-khipus-with-no-knot-twists" class="nav-link" data-scroll-target="#khipus-with-no-knot-twists">4.10 Khipus with no Knot Twists</a></li>
+  <li><a href="#khipus-with-long-knots-with-known-axis-orientation" id="toc-khipus-with-long-knots-with-known-axis-orientation" class="nav-link" data-scroll-target="#khipus-with-long-knots-with-known-axis-orientation">4.11 Khipus with Long Knots with Known Axis Orientation</a></li>
+  <li><a href="#khipus-with-broken-cords" id="toc-khipus-with-broken-cords" class="nav-link" data-scroll-target="#khipus-with-broken-cords">4.12 Khipus with Broken Cords</a></li>
+  <li><a href="#canuto-khipus" id="toc-canuto-khipus" class="nav-link" data-scroll-target="#canuto-khipus">4.13 Canuto Khipus</a></li>
+  <li><a href="#non-lockean-cords" id="toc-non-lockean-cords" class="nav-link" data-scroll-target="#non-lockean-cords">4.14 Non-Lockean Cords</a></li>
+  <li><a href="#nether-knot-khipus" id="toc-nether-knot-khipus" class="nav-link" data-scroll-target="#nether-knot-khipus">4.15 Nether Knot Khipus</a></li>
+  <li><a href="#database-incompleteness" id="toc-database-incompleteness" class="nav-link" data-scroll-target="#database-incompleteness">4.16 Database (In)Completeness</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Building The Khipu Field Guide (KFG) Database</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<link rel="stylesheet" type="text/css" href="https://www.khipufieldguide.com/css/tufte_fonts.css"> <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source Code Pro">
+<hr>
+<p><img width="500" src="https://www.khipufieldguide.com/databook/images/khipu_kamayuq.jpg" alt="Khipu Kamayoq by Felipe Guaman Poma de Ayala"></p>
+<p style="color:#5C2E04;font-variant:small-caps;font-size:20pt;font-style:bold;">
+<b>A Counter Counts to a Count:</b>
+</p>
+<p style="color:#5C2E04;">
+</p><p>Between 1600 and 1615 A.D, a native Quechua speaking noble, named Felipe Guaman Poma de Ayala, wrote (and drew) a book-length account of native Inka life. He knew Spanish law allowed him to express his grievances of Spanish iniquities in a letter to the court of King Phillip II of Spain. This drawing, subsequently colorized, presents the scene of a khipu-kamayuq (a Khipu reader/maker) reciting a khipu to the Inka emperor Sapa Inka Tupac Yupanki (<em>topaynqa yupomqui</em>). Tupac Yupanki was the son of emperor Pachakutiq, the great Sapa Inka conqueror who made the larger four-state Inka empire.</p>
+<p>Their names are Quechua - <em>Yupomki</em> might have some association with Quechua yupa<i>y</i>-nki meaning “your <strong>Count</strong><em>er</em>”). Pachacutiq can be broken down as (cutiq aka <em>kutiy-qa</em>, one whose return <em>kutiy</em>, starts a new <em>pacha</em> a new time/universe). Intriguingly, the spelling Guaman Poma uses, with m’s instead of n’s, implies a southern Quechua dialect, not a native Cusco dialect.</p>
+The writing on the above right “<em>administrador suyo-yoq - apu pomachaisa?</em> translates as”An administrator of a suyu (one of the four states of the Inca empire known as tawa-n-tin-suyu)“. Unfortunately, my modern-day Quechua skills leave me unable to translate the last line, but my guess is that here <em>apu pomachaisa</em> refers to the sacred place (<em>apu</em>) Pomacocha. Located close to the great city of Vilcashuaman, Pomacocha was regarded as an apu, likely because Tupac Yupanki was born there.<br><br>It appears, to my eye, that this khipu-kamayuq is likely one of the empire’s four state-level khipu-kamayuqs - a very high official indeed. The title, clipped in the photograph, was likely COLLCA, meaning storehouse (Quechua <i>qollqa</i>), so this is likely a reading of goods stored at a state qollqa (indicated by all the domed buildings in the background and foreground) to the emperor at his birthplace.
+<p></p>
+<section id="khipu-sources" class="level1">
+<h1>1. Khipu Sources</h1>
+<section id="decipherment-morality-and-the-genesis-of-the-harvard-kdb" class="level3">
+<h3 class="anchored" data-anchor-id="decipherment-morality-and-the-genesis-of-the-harvard-kdb">Decipherment, Morality and the Genesis of the Harvard KDB</h3>
+<blockquote class="blockquote">
+<p>
+<span style="line-height:18pt;font-size:14pt;"> In 1989, using the new abilities of the computer, Oxford University Press issued its fully integrated second edition, incorporating all the changes and additions of the supplements in twenty rather more slender volumes. To help boost sales in the late seventies a two-volume set in a much-reduced typeface was issued, a powerful magnifying glass included in every slipcase. Then came a CD-ROM, and not long afterward the great work was further adapted for use on-line. A third edition, with a vast budget, was in the works.<br><br>There is some occasional carping that the work reflects an elitist, male, British, Victorian tone. Yet even in the admission that, like so many achievements of the era, it did reflect a set of attitudes not wholly harmonic with those prevalent at the end of the twentieth century, none seem to suggest that any other dictionary has ever come close, or will ever come close, to the achievement that it offers. It was the heroic creation of a legion of interested and enthusiastic men and women of wide general knowledge and interest; and it lives on today, just as lives the language of which it rightly claims to be a portrait.<br><br><b>Simon Winchester - The Professor and the Madman:<br>&nbsp;&nbsp;&nbsp;&nbsp;A Tale of Murder, Insanity, and the Making of the Oxford English Dictionary</b></span>
+</p>
+</blockquote>
+<p><img style="float: left;margin-right:16px;padding:16px" src="https://www.khipufieldguide.com/images/anthropologists.jpg" height="800" alt="Anthropologists should never be allowed to become famous"></p>
+<p>Like the Oxford dictionary, mentioned above, the Khipu Field Guide database is not the work of one or two people, but a group of enthusiastic khipu researchers. I’d like to call out the many people who measured and created the first digital records of these khipus. However, first, I need to preface with a discussion about “data sources” and morality.</p>
+<p>The field of epigraphy/decipherment has many stories of “esteemed” scholars behaving badly. An example from history involves the decipherment of the Maya script. In the early 20th century, scholars were aware of the existence of the Maya script, but no one had been able to decipher it. In the 1950s, a Russian scholar named Yuri Knorosov began to make progress in deciphering the script, using a combination of linguistic analysis and comparisons to known Maya inscriptions. Knorosov’s work was not immediately recognized by the Western academic establishment, in part because he was a communist and his work was seen as potentially supporting Soviet claims to influence in Central America. Meanwhile, a British scholar named Eric Thompson had been working on the Maya script for years but had made little progress.</p>
+<p>Thompson, who was widely respected in the academic community, was determined to maintain his position as the leading Maya scholar, and he began to systematically undermine Knorosov’s work. Eventually, Knorosov’s decipherment of the Maya script was widely accepted, and Thompson’s prejudices were disposed of. However, Thompson’s actions had delayed the recognition of Knorosov’s work and contributed to a climate of mistrust and fear in the academic community. The pursuit of decipherment seems to breed personal ambition and political considerations that influence the interpretation of historical evidence. For me, Thompson’s lesson is to reemphasize the importance of integrity and accuracy in the pursuit of archaeological knowledge.</p>
+<p>Pride, politics and citizenship are not the only biases. There is also gender. The 20th century architect Michael Ventris, who cracked ‘Linear B’, built his own work on “the unsung heroine Alice Kober.” <a href="https://www.thecrimson.com/article/2020/8/28/gary-urton-odr-complaint-conclusion/">Sadly</a>, the khipu field, has <a href="https://www.thecrimson.com/article/2020/5/29/harvard-anthropology-gender-issues/">recent, similar parallels</a>. In this respect, the external question has been raised, should I be using khipu measurements based on a khipu measurer’s morality? Like the Oxford dictionary, some of the the Khipu Field Guide database comes from a professor who <em>did not reflect a set of attitudes wholly harmonic with those prevalent at the end of the twentieth century</em>. Nonetheless, the khipus exist, as do the <em>legion of interested and enthusiastic women and men of wide general knowledge and interest</em>. In this discussion of data sources and morality, I have been guided by the philosopher/ethicist <a href="https://oxford.universitypressscholarship.com/view/10.1093/oso/9780197537572.001.0001/oso-9780197537572">Erich Hatala Matthes</a>. In his book <i>Drawing the Line: What to Do with the Work of Immoral Artists from Museums to the Movies</i>, Matthes explores the issues of intrinsic and extrinsic values of a creator’s work and shows how ethically nuanced and careful we have to be, should we decide to:<br></p>
+<p>a.) Choose to morally criticize an artefact <br> b.) Choose to consider the artefact maker’s morality, and <br> c.) Choose to prescribe how we should view or not view the artefact.<br></p>
+<p>Each of these choices implies an ethical choice with many Socratic contradictions, and Matthes does his philosopher’s best to question every seemingly simple judgement about the willingness to choose to morally criticize.</p>
+<p>One <a href="https://oxford.universitypressscholarship.com/view/10.1093/oso/9780197537572.001.0001/oso-9780197537572">school of thought</a> is that just as a Jackson Pollock drip painting has no evil intent, in situ, neither do khipu measurements. This school of thought says that canceling the khipu seems like an odd choice. Another school of thought says the artefact’s intent is only morally bad if you know the maker’s intent is morally bad. If you didn’t know what an arrowhead was used for, and only later discover it killed not a deer, but a baby, would you cancel your archaeological research? Another probe questions how morality changes over time. Would you cancel research into Greek pottery because it depicted homoerotic scenes? How about 100 years ago? In the future, will this work be criticized because I was a fossil-fuel climate-change inducing American? Matthes raises many of these Socratic questions.</p>
+<p>In the end, I have chosen the Serenity Prayer - <em>God grant me the serenity to accept the things I cannot change; the courage to change the things I can; and the wisdom to know the difference.</em> In this approach, the prayer’s writer independently arrived at the same conclusion as Matthes - accept there was complicity, but choose a path forward using solidarity, with transparency and the courage to change the things I can:</p>
+<ul>
+<li>Attribution and recognition of the <strong>original</strong> authors/measurers of khipus, in line with scientific convention. This includes the work of Marcia and Robert Ascher, Carrie Brezine, and Kylie Quave.</li>
+<li>Restoration of evanescent khipus (khipus attributed as “being present and accounted for”, when in fact the data was absent), such as the work of Kylie Quave.</li>
+<li>Restoration, typesetting, etc. of Ascher’s, Quave’s, etc. fieldnotes, which are as important as the khipu measurements themselves.</li>
+<li>Reassertion of the importance of the work of Marcia Ascher’s khipu mathematics.</li>
+</ul>
+<p>As for the wisdom to know the difference? I plead human.</p>
+<p>Finally, a cautionary note about decipherment. I mentioned British architect and amateur linguist Michael Ventris and the Linear B script above. After years of study, Ventris became convinced that Linear B was an early form of Greek. This proved to be true, and was a major breakthrough in our understanding of ancient Greek civilization and language. However, the decipherment of Linear B also had unforeseen consequences. Having the language be “Greek” radically overturned a standard picture of the prehistoric Aegean in the second millennium BC — and one standard view of when, where, and how Greek speakers arrived on the scene. The implication of Ventris’s interpretation, in other words, went far beyond anything to do with how many cattle the Minoans had, or jars of olive oil they had collected. Instead it called into question the separateness and identities of the Minoans of Crete and the Mycenaeans of the mainland. Like the decipherment of our DNA to determine our ancestry, it is not surprising that people might be reluctant to face, just on the basis of an ambitious piece of decipherment of some receipts written on clay tablets, that they are not who they thought they were. Decipherment can have profound and unexpected consequences, and it often challenges long-held assumptions and beliefs.</p>
+</section>
+<section id="data-sources-for-the-khipu-field-guide-kfg" class="level3">
+<h3 class="anchored" data-anchor-id="data-sources-for-the-khipu-field-guide-kfg">Data Sources for the Khipu Field Guide (KFG)</h3>
+<p>The acronym <strong>KFG</strong> refers to this Khipu Field Guide database. Some of the KFG database was derived from data in the Harvard Khipu Database, often referred to as the <strong>KDB</strong>, a collection of khipu measurements from various authors, cataloged, and then converted into Excel files and a subsequent SQL database. Consequently, it is important to note this: <strong>The Khipu Field Guide (KFG) database is not a copy of the Harvard KDB</strong>. Although some data in the KFG is extracted from the KDB,and then vetted, cleansed and normalized, the KFG is a <strong>larger collection of khipu measurements <u>and reference information</u>, created from multiple sources</strong>, including:</p>
+<ul>
+<li>The Harvard Khipu Database (KDB) - The Harvard KDB builds about half of its khipus from external sources such as Marcia Ascher’s Databooks, Hugo Pereyra’s publications, etc., The other half comes from the individual measurements, via Excel files and SQL tables, of both Gary Urton and Carrie Brezine. In total, their catalog provides the source material for approximately 490 khipus. This data requires considerable amounts of both programmatic and by-hand data-cleansing to be drawable. Approximately 20% of the khipus in the KDB are so malformed or incomplete, that they are unable to be used for further study - resulting in a loss of over 135 khipus from the original 623 nontrivial khipus in the KDB. As will be seen, many of those lost will be subsequently restored, either from the original author’s source or a combination of sources. Subsequent error-checking and data repair of the 490 resulted in about 50% (~250) of the khipus being hand-edited. At present, ~250 khipus (&lt; 50%) in the KFG database, are structurally sourced from the Harvard KDB.</li>
+<li>Journal articles and publications (Ascher) Marcia Ascher published her khipus in two forms, her databooks, and journal articles. The KFG includes KH0002-009 from <a href="https://www.jstor.org/stable/41133342">the Ascher’s publication</a> and databook notes. From their databooks, I transcribed, and reformatted/typeset approximately 230 of Marcia and Robert Ascher’s detailed notes on their khipus into math-ready equations and text. This added a substantial amounts of contextual information, and guides for further research. Ascher’s khipus contained in the KDB have been assembled from her databooks, published articles, and from the KDB. Much modification had to be done to the KDB entries, based on information in the databooks to create a complete, well-formed set of khipus.</li>
+<li>Researcher’s own Excel spreadsheets:
+<ul>
+<li>2 previously unpublished khipus measured by Urton found by Mack FitzPatrick at Dumbarton Oaks.</li>
+<li>22 previously unpublished khipus measured by <a href="https://medranomanuel.com/bio/">Manuel Medrano</a>.</li>
+<li>25 previously unpublished khipus measured by <a href="https://www.kyliequave.com">Kylie Quave</a>. Although the KDB claims to have entered all of Kylie Quave’s initial 22 khipus, only 3 are actually reasonably correct. 16 are so malformed and truncated that they are useless. 6 are new, and only in the Khipu Field Guide. I am grateful that Kylie Quave’s original Excel files could be obtained, so that her work can be recognized properly.</li>
+<li>19 spreadsheets compiled from various sources, by hand, by Ashok Khosla, to reassemble malformed Pereyra and Urton khipus.</li>
+<li>2 spreadsheets compiled by Sabine Hyland.</li>
+<li>3 spreadsheets compiled by Karen Thompson, Saoirse Byrne, William Scannell, Di Hu &amp; and Ashok Khosla</li>
+<li>1 spreadsheet compiled by Karen Thompson of Bat-Ami Artzi’s notes and recordings of a khipu in the Maiman collection</li>
+<li>1 spreadsheet compiled by Karen Thompson at the Herrett Art and Science Museum, College of Southern Idaho, Twin Falls.</li>
+</ul></li>
+<li>Jon Clindaniel’s Ph.D thesis at Harvard - Excel files used in reassembling ~80 malformed khipus in the KDB. Dr.&nbsp;Clindaniel’s files contain data not available in either the publicly available Harvard KDB, in either SQL or Excel form. While the data doesn’t show all of a khipu’s information, primary cord information, missing groups, notes, etc., it does have enough to allow a reasonable khipu reconstruction, when augmented by other data. All of Dr.&nbsp;Clindaniel’s 23 khipus (KH0608-KH06093) had been malformed in the Harvard SQL KDB, and thus unconstructable.</li>
+<li><a href="https://github.com/khipulab/renaming">The Open Khipu Repository</a>.The OKR, as it’s known, is a database that descended from the Harvard KDB. It has a new decolonial modernization of khipu naming where khipus are named sequentially upon discovery. Where possible, this new OKR name is mentioned in the tables and on individual khipu pages. However, I am used to the information value that hierarchical/set naming schemes bring (ie. Linnean taxonomy, URLs, etc.) the sequential OKR naming scheme has too many issues for me to adopt it as the primary identifier - it’s inflexible (the sequential naming scheme denies insertion), it’s not open (I can’t add new khipus to it), it’s not mnemonic, and it makes reading the history of the last 50 years of khipu harder. Consequently, due to the easier identification and comprehension of the traditional two letter naming scheme, and the fifty years of khipu literature using the old naming scheme, I have kept the old naming scheme as the primary identifier, but added the OKR name as a sidebar, whenever possible.</li>
+</ul>
+<p style="font-weight:bold;font-style:oblique;font-size:1 em;">
+Alas, there is one more complication with this statement.
+</p>
+<p><br> Manuel Medrano, identified (using the museum shoe leather approach) that 15 of the khipus in the Harvard KDB are duplicates. Additionally, Karen Thompson, using pictures, identified that KH0483 is a duplicate of KH0483. At present, this list includes:</p>
+<div style="font-size:0.8em;">
+<table class="table">
+<colgroup>
+<col style="width: 4%">
+<col style="width: 33%">
+<col style="width: 27%">
+<col style="width: 35%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Most Recent Measurement</th>
+<th>Older Measurement</th>
+<th>Merged Modern Name</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>KH0080</td>
+<td>KH0080/MA29</td>
+<td>KH0080</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>KH0058 (<em>Missing from KFG</em>)</td>
+<td>KH0058</td>
+<td>KH0058</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>KH0049</td>
+<td>KH0049</td>
+<td>KH0049</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>KH0057</td>
+<td>KH0057</td>
+<td>KH0057</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>KH0099</td>
+<td>KH0099</td>
+<td>KH0099</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>KH0083</td>
+<td>KH0083</td>
+<td>KH0083</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>KH0032</td>
+<td>KH0032</td>
+<td>KH0032</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>KH0033</td>
+<td>KH0033, KH0033</td>
+<td>KH0033</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>KH0228</td>
+<td>KH0228</td>
+<td>KH0228</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>KH0351</td>
+<td>KH0351</td>
+<td>KH0351</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>KH0268</td>
+<td>KH0268</td>
+<td>KH0267</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>KH0067</td>
+<td>KH0067</td>
+<td>KH0067</td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>KH0001</td>
+<td>LL01</td>
+<td>KH0001</td>
+</tr>
+<tr class="even">
+<td>14</td>
+<td>KH0198</td>
+<td>KH0198</td>
+<td>KH0198</td>
+</tr>
+<tr class="odd">
+<td>15</td>
+<td>KH0483</td>
+<td>KH0483</td>
+<td>KH0198</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>KH0081</td>
+<td>KH0081</td>
+<td>KH0081</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>As you can see many of these are Ascher khipus remeasured by Gary Urton, or Hugo Pereyra. In a few cases they are measurements of khipu by Urton, that were already measured by Urton. Want some similarity match tests? Here you go!</p>
+<p>Textual information (chiefly Ascher notes on Ascher khipus plus measurement notes on Urton khipus) are merged into new khipus using using a modern names as suggested by the OKR, shown above. This new naming scheme does not diminish the original authors contributions, except for Urton whose contributions diminish by 3.</p>
+Again, since no one source is sufficient, the Khipu Field Guide (KFG) has used multiple sources to assemble it’s own database. Some khipus have had to rely on multiple sources such as the Harvard KDB, AND the Ascher databooks, AND the Excel spreadsheets to completely assemble one khipu correctly. From these numerous sources, the KhipuFieldGuide team has scraped, reconciled, cross-referenced, and assembled <strong>703, useful, non-trivial</strong> khipus. <br><br>
+<center>
+<span style="font-size:20pt;"><b><i>Having taken over five years to curate, edit, and assemble,<br>the Khipu Field Guide Database is now the world’s largest <u><i>well-formed</i></u> khipu database.</i></b></span>
+</center>
+<p>
+</p><p>We need to stress the phrase <strong>well-formed</strong>. To draw khipus, first, the khipu data has to hang together. Cord groups have to have the right cords. Cords have to have the right knots, etc. This requirement, that the database have “referential” integrity, so that it can be properly drawn tests the quality of the database data, and immediately makes errors visually apparent (or not visible if it’s that kind of error!). Consequently, much work in the KFG database was in resolving khipus so that they had referential integrity as well as accuracy at a given level such as knots, cords, etc. Secondly, the khipu has to have interesting data - a primary cord is not enough.</p>
+</section>
+</section>
+<section id="who-are-the-counters-of-the-counters" class="level1">
+<h1>2. Who are the Counters of the Counters?</h1>
+<h3 class="anchored" data-anchor-id="who-are-the-counters-of-the-counters">
+This then, is the <strong><em>Current Count of Counters</em></strong> upon whose shoulders the Khipu Field Guide now stands:
+</h3>
+<br> There are, at present, 703 unique, well formed khipus. The original authors of these khipus are: <br>
+<ul>
+<li>
+Gary Urton - (238 khipus) These khipus were assembled from the KDB, Jon Clindaniel’s Excel files. Most of these files required further modifications and corrections to allow them to be analyzed and drawn. An additional two files were obtained by Mack FitzPatrick, who found a series of handwritten looseleaf sheets at Dumbarton Oaks, containg the data for KH0674 and KH0675.
+</li>
+<li>
+Marcia Ascher - (229 khipus) Approximately 80 khipus first studied by the Aschers, were relabeled as Urton khipus by Urton. This action disregards scientific convention. I mention the original author, as a partial remedy, in the drawings.
+</li>
+<li>
+Carrie Brezine - (61 khipus) Although labeled as Urton khipus, according to the Harvard KDB, 61 of the khipus were measured by Carrie Brezine. Again, to remedy this disregard for convention, I have mentioned the original author in the drawings.
+</li>
+<li>
+Hugo Pereyra - (56 khipus) Assembled from a combination of the Harvard KDB, which was assembled from Pereyra’s publication and Jon Clindaniel’s Excel files to fix malformed khipus.
+</li>
+<li>
+Jon Clindaniel - (23 khipus) Assembled from Jon Clindaniel’s Excel files to to obtain cord information and the Harvard KDB to obtain cord group information.
+</li>
+<li>
+Manuel Medrano - (22 khipus) Assembled from Manuel Medrano’s previously unpublished Excel files.
+</li>
+<li>
+Kylie Quave - (25 khipus) Assembled from Kylie Quave’s previously unpublished Excel files.
+</li>
+<li>
+Sabine Hyland - (2 khipus) Assembled from Sabine Hyland’s previously unpublished Excel files.
+</li>
+<li>
+Karen Thompson, Saoirse Byrne, Di Hu &amp; Ashok Khosla - (3 khipus) Assembled from KFG Affliate measurements of three khipus from the Maiman collection.
+</li>
+<li>
+Karen Thompson - (1 khipu) Assembled from Karen Thompson’s visit to the Herrett Art and Science Museum, College of Southern Idaho, Twin Falls.
+</li>
+<li>
+Leland Locke - (1 khipu) Assembled from the Harvard KDB.
+</li>
+<li>
+Carol Mackey - (1 khipu) Reconstructed from her 1970 Doctoral Thesis
+</li>
+</ul>
+</section>
+<section id="yak-shaving-assembling-the-khipu-database" class="level1">
+<h1>3. Yak-Shaving: Assembling The Khipu Database</h1>
+<section id="the-harvard-khipu-sql-database" class="level2">
+<h2 class="anchored" data-anchor-id="the-harvard-khipu-sql-database">3.1 The Harvard Khipu SQL Database</h2>
+<p>Prior to <a href="https://www.science.org/news/2021/06/harvard-bans-former-anthropology-chair-after-finding-persistent-sexual-harassment">Urton’s banishment from Harvard</a>, the Harvard KDB was easily obtained from the Harvard Khipu Database project. The khipu data was in two forms - a limited set of 349 khipus in Excel and a bigger SQL database of about 625+ khipu. I chose the larger database, a territory largely untraveled. So the steps were to:</p>
+<ul>
+<li>Gather the data. In this case I started with the SQL data due to the larger data set size.</li>
+<li>Cleanse/check the data . This is where it always gets hairy. I was unable to find any code that dealt with the SQL database directly. So I got the arrows in the back of virgin territory. The data fails in various ways. It took me a while to discover the many, many issues. From khipus with no cords, to khipus with no knots, to khipus with cords that didn’t exist, or belong to another khipu, to not knot’s that don’t exist, it’s been a fascinating Zen journey in the perils of data integrity. When crossing the bridge from archaeology to computation, I’ve learned it takes <strong>ENORMOUS</strong> amounts of data checking and time.</li>
+</ul>
+<p>Along the journey, one night, tired and frustrated with data integrity checks, I saw a note in the cord database <b>nudo desanudado</b>. Unknotted knot. That’s what this cleansing has been like.<br><br></p>
+<p>In the end, the Harvard Khipu Database, yielded about 490 khipu that could serve as the starting point for a database. By back-filling from the original Harvard Excel files and Jon Clindaniel’s thesis files, I was able to reassemble another approximately 80 malformed khipus. An additional 19 khipus were assembled by hand from several sources and restored, by me, into “whole” khipus. Import of Kylie Quave’s khipus, extracted from her original Excel spreadsheets, completely replaced 16 khipus that were, in fact, empty, restored 3 partial khipus, and added 3 new khipus. Numerous errors in the KDB khipus were repaired - resulting in changes to over 200 Harvard KDB khipus, with errors such as bad cord lengths, reversed cord/cord group order, incorrect cord group sequences, oddly named pendants, malformed subsidiaries, etc. were repaired by hand as a result of an error-checker failing, or the drawing failing.</p>
+<p>The effort to build the initial starting point of Khipu Field Guide’s database from the Harvard KDB was long and gnarly (that’s not an Academic word, but its use in Industry is appropriate here LOL). If you enjoy reading about pain and suffering feel free to read the <a href="../databook/DatabaseSQLBuild.html">documentation</a>.</p>
+</section>
+<section id="excel" class="level2">
+<h2 class="anchored" data-anchor-id="excel">3.2 Excel</h2>
+<p>Before SQL, there was Excel. Many of the original files were collected and documented in Microsoft Excel. When I added the Ascher’s KH0002-KH0010 khipus, I used Excel. Eventually, I used Excel for everything. So, it turns out does almost everyone else. Although SQL scales, it’s monolithic approach makes update and additions difficult, and frankly, intimidating to the nonSQL. Althoug I’ve had a long career in Silicon Valley, including addressing large database scalability issues, I ended up having a <strong>loathing</strong> for SQL as a research vehicle. When I had to invent new khipus to solve a research problem, the process of SQL updates took a looong week instead of a short day to get the prototypes correct. At that point, I realized it was best to give up on SQL and start anew.</p>
+<p>Version 2 of the database, after 4 years of SQL hacking, is built entirely on Excel files. Each Excel file is read by a python program, which then creates a python “pickle” file (a binary representation of the python object) of the object-oriented Python Khipu class. From then on, the database is simply read into memory, as needed. Between the speed of Python object pickles, and the fact that we only have ~700 khipus not 65000, I have given up on SQL, in this second incarnation of the Khipu FieldGuide database. The database is now a set of files in a standardized <a href="./KFGExcelSpecification.html">Excel Format</a>. These datafiles are downloadable on their respective khipu information webpage. The entire database, consumes 26Mbytes of memory, gigantic, at the time the Harvard KDB was created, and PCs had 640kb, but a microscule amount of data in the 21st century.</p>
+<p>Having each khipu have it’s own Excel file allows easy data-checking and rapid iteration on the data. Numerous data recording errors have been subsequently revealed and fixed in this manner.</p>
+<p>As mentioned before, these author’s files were provided in some form of Excel and added to the database via conversion to the standard KFG Excel format.</p>
+<li>
+Marcia &amp; Robert Ascher - (9 khipus) Assembled from their databooks - produced as Excel files.
+</li>
+<li>
+Manuel Medrano - (22 khipus) Assembled from Manuel Medrano’s previously unpublished Excel files.
+</li>
+<li>
+Kylie Quave - (25 khipus) Assembled from Kylie Quave’s previously unpublished Excel files.
+</li>
+<li>
+Ashok Khosla - (3 khipus) Assembled from KFG Affliate measurements of three khipus from the Maiman collection.
+</li>
+<li>
+Sabine Hyland - (2 khipus) Assembled from Sabine Hyland’s previously unpublished files.
+</li>
+<li>
+Karen Thompson - (1 khipu) Assembled from Karen Thompson’s visit to the Herrett Art and Science Museum, College of Southern Idaho, Twin Falls.
+</li>
+<li>
+Carol Mackey - (1 khipu) Reconstructed from her 1970 Doctoral Thesis
+</li>
+</section>
+<section id="original-historical-sources" class="level2">
+<h2 class="anchored" data-anchor-id="original-historical-sources">3.3 Original Historical Sources</h2>
+<p>After deciding, in 2023, that Excel would became the normative form of <em>literate</em> storage, it became easier to enlist others in adding khipus to the database, and for other scholars to mine the original sources and compare them with the present Excel files. This effort, led by <a href="https://findanexpert.unimelb.edu.au/profileprint/866064">Karen Thompson</a> , has resulted in numerous repairs and alterations to the Ascher Khipus, based on data contained in their <em>Databooks</em> and in numerous repairs and alterations to the Hugo Peyrera khipus based on similar original sources.</p>
+</section>
+</section>
+<section id="kfg-database-completeness" class="level1">
+<h1>4. KFG Database Completeness</h1>
+<p>Now that we have a database of khipus, it’s a good time to review how complete the data is. For example, how many khipus have cords with knots, with known colors, etc. The current list of data to inventory includes:</p>
+<ul>
+<li>Number of Cords (including pendants, top cords, subsidiaries)</li>
+<li>Number of Pendant Cords (not including top cords)</li>
+<li>Number of Top Cords</li>
+<li>Number of Subsidiaries</li>
+<li>Cords With Known Colors</li>
+<li>Cords with Known Cord Ply/Spin</li>
+<li>Cords with Known Cord Attachments</li>
+<li>Number of Knots</li>
+<li>Khipus w/at Least 1 Knot (aka Zero Knot Khipus)</li>
+<li>Knots with Known Twists</li>
+<li>Long Knots with Known Axis Orientation (for Long Knots)</li>
+</ul>
+<p>Let’s evaluate each of these in turn. We’ll look only at Pendants for now in interests of making the search easier. Similarly, we’ll only list the number of khipus that have at least some data.</p>
+<section id="number-of-cords-including-pendants-top-cords-subsidiaries" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-cords-including-pendants-top-cords-subsidiaries">4.1 Number of Cords (including pendants, top cords, subsidiaries)</h2>
+<div id="cell-20" class="cell" data-execution_count="7">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1"></a><span class="co"># Setup environment</span></span>
+<span id="cb1-2"><a href="#cb1-2"></a><span class="im">import</span> qollqa_chuspa <span class="im">as</span> qc</span>
+<span id="cb1-3"><a href="#cb1-3"></a><span class="im">import</span> utils_loom <span class="im">as</span> uloom</span>
+<span id="cb1-4"><a href="#cb1-4"></a><span class="im">import</span> utils_khipu <span class="im">as</span> ukhipu</span>
+<span id="cb1-5"><a href="#cb1-5"></a>(khipu_dict, all_khipus) <span class="op">=</span> qc.fetch_khipus()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div id="cell-21" class="cell" data-execution_count="8">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1"></a>num_corded_khipus <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_all_cords() <span class="op">&gt;</span> <span class="dv">0</span> <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb2-2"><a href="#cb2-2"></a>corded_khipus <span class="op">=</span> [aKhipu <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus]</span>
+<span id="cb2-3"><a href="#cb2-3"></a>num_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_all_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb2-4"><a href="#cb2-4"></a>num_pendants <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_pendant_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb2-5"><a href="#cb2-5"></a></span>
+<span id="cb2-6"><a href="#cb2-6"></a><span class="bu">print</span>(<span class="ss">f"Number of khipus with cords = </span><span class="sc">{</span>num_corded_khipus<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb2-7"><a href="#cb2-7"></a><span class="bu">print</span>(<span class="ss">f"Number of all cords (including top cords and subsidiaries) = </span><span class="sc">{</span>num_cords<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb2-8"><a href="#cb2-8"></a><span class="bu">print</span>(<span class="ss">f"Number of pendant cords (including top cords) = </span><span class="sc">{</span>num_pendants<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>Number of khipus with cords = 668
+Number of all cords (including top cords and subsidiaries) = 60858
+Number of pendant cords (including top cords) = 43936</code></pre>
+</div>
+</div>
+</section>
+<section id="number-of-pendant-cords-not-including-top-cords" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-pendant-cords-not-including-top-cords">4.2 Number of Pendant Cords (not including top cords)</h2>
+<div id="cell-23" class="cell" data-execution_count="9">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1"></a>num_top_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_top_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb4-2"><a href="#cb4-2"></a>num_bottom_pendants <span class="op">=</span> num_pendants <span class="op">-</span> num_top_cords</span>
+<span id="cb4-3"><a href="#cb4-3"></a><span class="bu">print</span>(<span class="ss">f"Number of pendant cords which are not top cords = </span><span class="sc">{</span>num_bottom_pendants<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>Number of pendant cords which are not top cords = 43720</code></pre>
+</div>
+</div>
+</section>
+<section id="number-of-top-cords" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-top-cords">4.3 Number of Top Cords</h2>
+<div id="cell-25" class="cell" data-execution_count="10">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1"></a>num_top_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_top_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb6-2"><a href="#cb6-2"></a><span class="bu">print</span>(<span class="ss">f"Number of top cords (total) = </span><span class="sc">{</span>num_top_cords<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>Number of top cords (total) = 216</code></pre>
+</div>
+</div>
+</section>
+<section id="number-of-subsidiaries" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-subsidiaries">4.4 Number of Subsidiaries</h2>
+<div id="cell-27" class="cell" data-execution_count="11">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb8"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1"></a>num_subsidiaries <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_subsidiary_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb8-2"><a href="#cb8-2"></a><span class="bu">print</span>(<span class="ss">f"Number of subsidiary cords (total) = </span><span class="sc">{</span>num_subsidiaries<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>Number of subsidiary cords (total) = 16922</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-no-colors" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-no-colors">4.5 Khipus with No Colors</h2>
+<p>How many khipus have not measured their colors?</p>
+<div id="cell-30" class="cell" data-execution_count="14">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb10"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1"></a>no_color_khipus <span class="op">=</span> []</span>
+<span id="cb10-2"><a href="#cb10-2"></a><span class="kw">def</span> has_no_color(aCord):</span>
+<span id="cb10-3"><a href="#cb10-3"></a>    <span class="cf">return</span> aCord.main_color()<span class="op">==</span><span class="st">"PK"</span> <span class="kw">or</span> aCord.main_color() <span class="op">==</span> <span class="st">""</span></span>
+<span id="cb10-4"><a href="#cb10-4"></a></span>
+<span id="cb10-5"><a href="#cb10-5"></a>no_color_khipus <span class="op">=</span> []</span>
+<span id="cb10-6"><a href="#cb10-6"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb10-7"><a href="#cb10-7"></a>    <span class="cf">if</span> <span class="bu">all</span>([has_no_color(aCord) <span class="cf">for</span> aCord <span class="kw">in</span> aKhipu.all_cords()]):</span>
+<span id="cb10-8"><a href="#cb10-8"></a>        no_color_khipus.append(aKhipu.name())</span>
+<span id="cb10-9"><a href="#cb10-9"></a></span>
+<span id="cb10-10"><a href="#cb10-10"></a>        </span>
+<span id="cb10-11"><a href="#cb10-11"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with No Known Color is  </span><span class="sc">{</span><span class="bu">len</span>(no_color_khipus)<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb10-12"><a href="#cb10-12"></a>khipu_rep <span class="op">=</span> uloom.multiline(no_color_khipus, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb10-13"><a href="#cb10-13"></a><span class="bu">print</span>(<span class="ss">f"No Color Khipus =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with No Known Color is  3
+No Color Khipus =
+['AS072', 'AS073', 'AS187']</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-no-known-cord-plyspin" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-no-known-cord-plyspin">4.6 Khipus with No Known Cord Ply/Spin</h2>
+<div id="cell-32" class="cell" data-execution_count="15">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1"></a>khipus_by_cord_ply <span class="op">=</span> {aKhipu.kfg_name():<span class="dv">0</span> <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus}</span>
+<span id="cb12-2"><a href="#cb12-2"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb12-3"><a href="#cb12-3"></a>    <span class="cf">if</span> num_khipu_cords <span class="op">:=</span> aKhipu.num_all_cords():</span>
+<span id="cb12-4"><a href="#cb12-4"></a>        khipus_by_cord_ply[aKhipu.kfg_name()] <span class="op">=</span> (aKhipu.num_s_cords() <span class="op">+</span> aKhipu.num_z_cords())<span class="op">/</span>num_khipu_cords</span>
+<span id="cb12-5"><a href="#cb12-5"></a>        </span>
+<span id="cb12-6"><a href="#cb12-6"></a>khipus_by_cord_ply <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">sorted</span>(khipus_by_cord_ply.items(), key<span class="op">=</span><span class="kw">lambda</span> x:x[<span class="dv">1</span>]))</span>
+<span id="cb12-7"><a href="#cb12-7"></a>zero_cord_ply_khipus <span class="op">=</span> [key <span class="cf">for</span> key <span class="kw">in</span> khipus_by_cord_ply.keys() <span class="cf">if</span> khipus_by_cord_ply[key]<span class="op">==</span><span class="dv">0</span> ]</span>
+<span id="cb12-8"><a href="#cb12-8"></a>num_zero_cord_ply_khipus <span class="op">=</span> <span class="bu">len</span>(zero_cord_ply_khipus)</span>
+<span id="cb12-9"><a href="#cb12-9"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with No Known Cord Ply/Spin is </span><span class="sc">{</span>num_zero_cord_ply_khipus<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb12-10"><a href="#cb12-10"></a></span>
+<span id="cb12-11"><a href="#cb12-11"></a>khipu_rep <span class="op">=</span> uloom.multiline(zero_cord_ply_khipus, line_length<span class="op">=</span><span class="dv">80</span>, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb12-12"><a href="#cb12-12"></a><span class="bu">print</span>(<span class="ss">f"Zero Cord Ply Khipus =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with No Known Cord Ply/Spin is 140
+Zero Cord Ply Khipus =
+['AS001', 'AS002', 'AS003', 'AS004', 'AS005', 'AS006', 'AS007', 'AS008',
+ 'AS009', 'AS010', 'AS011', 'AS012', 'AS013', 'AS014', 'AS015', 'AS016', 'AS017',
+ 'AS018', 'AS019', 'AS020', 'AS021', 'AS022', 'AS023', 'AS024', 'AS025',
+ 'AS026A', 'AS026B', 'AS027', 'AS028', 'AS029', 'AS35A', 'AS35B', 'AS035C',
+ 'AS035D', 'AS036', 'AS037', 'AS039', 'AS041', 'AS042', 'AS043', 'AS044',
+ 'AS045', 'AS048', 'AS050', 'AS054', 'AS055', 'AS059', 'AS060', 'AS061/MA036',
+ 'AS062', 'AS063', 'AS063B', 'AS064', 'AS065', 'AS065B', 'AS066', 'AS069',
+ 'AS071', 'AS072', 'AS073', 'AS077', 'AS081', 'AS082', 'AS083', 'AS085', 'AS089',
+ 'AS090/N2', 'AS092', 'AS093', 'AS094', 'AS101 - Part 1', 'AS101 - Part 2',
+ 'AS110', 'AS111', 'AS112', 'AS115', 'AS122', 'AS125', 'AS128', 'AS129', 'AS132',
+ 'AS133', 'AS134', 'AS137', 'AS139', 'AS142', 'AS153', 'AS155', 'AS156', 'AS157',
+ 'AS158', 'AS159', 'AS160', 'AS164', 'AS168', 'AS169', 'AS171', 'AS172', 'AS173',
+ 'AS174', 'AS177', 'AS178', 'AS182', 'AS182B', 'AS183', 'AS184', 'AS185',
+ 'AS186', 'AS187', 'AS188', 'AS189', 'AS190', 'AS201', 'AS202', 'AS203', 'AS204',
+ 'AS205', 'AS206', 'AS207A', 'AS207B', 'AS207C', 'AS209', 'AS210', 'AS211',
+ 'AS212', 'AS213', 'AS214', 'AS215', 'AS215F', 'CM009', 'HP052', 'KH0058',
+ 'KH0080', 'QU025', 'UR1033A', 'UR1034', 'UR1040', 'UR1052', 'UR1127', 'UR1141']</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-no-known-cord-attachment" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-no-known-cord-attachment">4.7 Khipus with No Known Cord Attachment</h2>
+<div id="cell-34" class="cell" data-execution_count="16">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb14"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1"></a>khipus_by_cord_attachment <span class="op">=</span> {}</span>
+<span id="cb14-2"><a href="#cb14-2"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb14-3"><a href="#cb14-3"></a>    <span class="cf">if</span> num_khipu_cords <span class="op">:=</span> aKhipu.num_pendant_cords():</span>
+<span id="cb14-4"><a href="#cb14-4"></a>        khipus_by_cord_attachment[aKhipu.name()] <span class="op">=</span> (aKhipu.num_top_cords() <span class="op">+</span> aKhipu.num_recto_cords() <span class="op">+</span> aKhipu.num_verso_cords())<span class="op">/</span>num_khipu_cords</span>
+<span id="cb14-5"><a href="#cb14-5"></a>    <span class="cf">else</span>:</span>
+<span id="cb14-6"><a href="#cb14-6"></a>        khipus_by_cord_attachment[aKhipu.name()] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb14-7"><a href="#cb14-7"></a>        </span>
+<span id="cb14-8"><a href="#cb14-8"></a>khipus_by_cord_attachment <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">sorted</span>(khipus_by_cord_attachment.items(), key<span class="op">=</span><span class="kw">lambda</span> x:x[<span class="dv">1</span>]))</span>
+<span id="cb14-9"><a href="#cb14-9"></a>zero_cord_attachment_khipus <span class="op">=</span> [key <span class="cf">for</span> key <span class="kw">in</span> khipus_by_cord_attachment.keys() <span class="cf">if</span> khipus_by_cord_attachment[key]<span class="op">==</span><span class="dv">0</span> ]</span>
+<span id="cb14-10"><a href="#cb14-10"></a>num_zero_cord_attachment_khipus <span class="op">=</span> <span class="bu">len</span>(zero_cord_attachment_khipus)</span>
+<span id="cb14-11"><a href="#cb14-11"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with No Known Cord Attachment is </span><span class="sc">{</span>num_zero_cord_attachment_khipus<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb14-12"><a href="#cb14-12"></a></span>
+<span id="cb14-13"><a href="#cb14-13"></a>khipu_rep <span class="op">=</span> uloom.multiline(zero_cord_attachment_khipus, line_length<span class="op">=</span><span class="dv">80</span>, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb14-14"><a href="#cb14-14"></a><span class="bu">print</span>(<span class="ss">f"Zero Cord Attachment Khipus =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with No Known Cord Attachment is 189
+Zero Cord Attachment Khipus =
+['AS005', 'AS009', 'AS011', 'AS012', 'AS014', 'AS015', 'AS016', 'AS017',
+ 'AS018', 'AS019', 'AS020', 'AS022', 'AS023', 'AS024', 'AS025', 'AS026A',
+ 'AS026B', 'AS027', 'AS028', 'AS029', 'AS35A', 'AS35B', 'AS035C', 'AS035D',
+ 'AS036', 'AS037', 'AS039', 'AS041', 'AS042', 'AS043', 'AS045', 'AS048', 'AS050',
+ 'AS054', 'AS055', 'AS059', 'AS060', 'AS062', 'AS063', 'AS063B', 'AS064',
+ 'AS065', 'AS065B', 'AS069', 'AS071', 'AS073', 'AS077', 'AS081', 'AS082',
+ 'AS083', 'AS085', 'AS089', 'AS090/N2', 'AS092', 'AS093', 'AS094', 'AS101 - Part
+ 1', 'AS101 - Part 2', 'AS110', 'AS111', 'AS112', 'AS122', 'AS125', 'AS128',
+ 'AS129', 'AS132', 'AS133', 'AS134', 'AS137', 'AS139', 'AS142', 'AS153', 'AS155',
+ 'AS156', 'AS157', 'AS158', 'AS159', 'AS160', 'AS164', 'AS168', 'AS169', 'AS170',
+ 'AS171', 'AS172', 'AS173', 'AS174', 'AS177', 'AS178', 'AS182', 'AS182B',
+ 'AS183', 'AS184', 'AS185', 'AS186', 'AS187', 'AS188', 'AS189', 'AS190', 'AS201',
+ 'AS202', 'AS203', 'AS204', 'AS205', 'AS206', 'AS207B', 'AS207C', 'AS209',
+ 'AS210', 'AS211', 'AS212', 'AS213', 'AS214', 'AS215', 'AS215F', 'CM009',
+ 'KH0058', 'QU025', 'UR040', 'UR041', 'UR042', 'UR050', 'UR051', 'UR052',
+ 'UR054', 'UR055', 'UR084', 'UR110', 'UR112', 'UR127', 'UR129', 'UR132', 'UR144',
+ 'UR215', 'UR1033A', 'UR1034', 'UR1040', 'UR1097', 'UR1098', 'UR1099', 'UR1100',
+ 'UR1102', 'UR1103', 'UR1105', 'UR1106', 'UR1107', 'UR1108', 'UR1109', 'UR1113',
+ 'UR1114', 'UR1116', 'UR1117', 'UR1118', 'UR1119', 'UR1120', 'UR1121', 'UR1123',
+ 'UR1124', 'UR1124 Detail 1', 'UR1126', 'UR1127', 'UR1130', 'UR1131', 'UR1135',
+ 'UR1136', 'UR1138', 'UR1140', 'UR1141', 'UR1143', 'UR1144', 'UR1145', 'UR1146',
+ 'UR1147', 'UR1148', 'UR1149', 'UR1150', 'UR1151', 'UR1152', 'UR1154', 'UR1161',
+ 'UR1162A', 'UR1162B', 'UR1163', 'UR1165', 'UR1166', 'UR1167', 'UR1175',
+ 'UR1176', 'UR1179', 'UR1180']</code></pre>
+</div>
+</div>
+</section>
+<section id="number-of-knots" class="level2">
+<h2 class="anchored" data-anchor-id="number-of-knots">4.8 Number of Knots</h2>
+<div id="cell-36" class="cell" data-execution_count="17">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb16"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1"></a>num_knots <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_knots() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb16-2"><a href="#cb16-2"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="ch">\n</span><span class="ss">Number of knots (total) for all Khipus = </span><span class="sc">{</span>num_knots<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Number of knots (total) for all Khipus = 68444</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-no-knots" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-no-knots">4.9 Khipus with No Knots</h2>
+<p>How many Khipus have no knots?</p>
+<div id="cell-39" class="cell" data-execution_count="18">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1"></a><span class="co">## Zero Knot Khipus</span></span>
+<span id="cb18-2"><a href="#cb18-2"></a><span class="kw">def</span> satisfaction_condition(aCord):</span>
+<span id="cb18-3"><a href="#cb18-3"></a>    <span class="cf">return</span> aCord.knotted_value<span class="op">==</span><span class="dv">0</span></span>
+<span id="cb18-4"><a href="#cb18-4"></a></span>
+<span id="cb18-5"><a href="#cb18-5"></a>zero_knot_khipus <span class="op">=</span> []</span>
+<span id="cb18-6"><a href="#cb18-6"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb18-7"><a href="#cb18-7"></a>    <span class="cf">if</span> <span class="bu">all</span>([satisfaction_condition(aCord) <span class="cf">for</span> aCord <span class="kw">in</span> aKhipu[:,:]]):</span>
+<span id="cb18-8"><a href="#cb18-8"></a>        zero_knot_khipus.append(aKhipu.name())</span>
+<span id="cb18-9"><a href="#cb18-9"></a>        </span>
+<span id="cb18-10"><a href="#cb18-10"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with No Knots is </span><span class="sc">{</span><span class="bu">len</span>(zero_knot_khipus)<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb18-11"><a href="#cb18-11"></a></span>
+<span id="cb18-12"><a href="#cb18-12"></a>khipu_rep <span class="op">=</span> uloom.multiline(zero_knot_khipus, line_length<span class="op">=</span><span class="dv">80</span>, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb18-13"><a href="#cb18-13"></a><span class="bu">print</span>(<span class="ss">f"Zero Knot Khipus =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with No Knots is 13
+Zero Knot Khipus =
+['AS190', 'HP025', 'HP026', 'HP028', 'QU001', 'UR070', 'UR071', 'UR082',
+ 'UR103', 'UR158', 'UR179', 'UR185', 'UR216']</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-no-knot-twists" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-no-knot-twists">4.10 Khipus with no Knot Twists</h2>
+<p>How many Khipus have knots with unrecorded twists?</p>
+<div id="cell-42" class="cell" data-execution_count="19">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb20"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1"></a>khipus_by_knot_twist <span class="op">=</span> {}</span>
+<span id="cb20-2"><a href="#cb20-2"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb20-3"><a href="#cb20-3"></a>    <span class="cf">if</span> num_khipu_knots <span class="op">:=</span> aKhipu.num_knots():</span>
+<span id="cb20-4"><a href="#cb20-4"></a>        khipus_by_knot_twist[aKhipu.kfg_name()] <span class="op">=</span> (aKhipu.num_s_knots() <span class="op">+</span> aKhipu.num_z_knots())<span class="op">/</span>num_khipu_knots</span>
+<span id="cb20-5"><a href="#cb20-5"></a>    <span class="cf">else</span>:</span>
+<span id="cb20-6"><a href="#cb20-6"></a>        khipus_by_knot_twist[aKhipu.kfg_name()] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb20-7"><a href="#cb20-7"></a>        </span>
+<span id="cb20-8"><a href="#cb20-8"></a>khipus_by_knot_twist <span class="op">=</span> <span class="bu">dict</span>(<span class="bu">sorted</span>(khipus_by_knot_twist.items(), key<span class="op">=</span><span class="kw">lambda</span> x:x[<span class="dv">1</span>]))</span>
+<span id="cb20-9"><a href="#cb20-9"></a>zero_knot_twist_khipus <span class="op">=</span> [key <span class="cf">for</span> key <span class="kw">in</span> khipus_by_knot_twist.keys() <span class="cf">if</span> khipus_by_knot_twist[key]<span class="op">==</span><span class="dv">0</span> ]</span>
+<span id="cb20-10"><a href="#cb20-10"></a>num_zero_knot_twist_khipus <span class="op">=</span> <span class="bu">len</span>(zero_knot_twist_khipus)</span>
+<span id="cb20-11"><a href="#cb20-11"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with No Known Knot Twist is </span><span class="sc">{</span>num_zero_knot_twist_khipus<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb20-12"><a href="#cb20-12"></a></span>
+<span id="cb20-13"><a href="#cb20-13"></a>khipu_rep <span class="op">=</span> uloom.multiline(zero_knot_twist_khipus, line_length<span class="op">=</span><span class="dv">80</span>, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb20-14"><a href="#cb20-14"></a><span class="bu">print</span>(<span class="ss">f"No Known Knot Twist Khipus =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with No Known Knot Twist is 192
+No Known Knot Twist Khipus =
+['AS001', 'AS002', 'AS003', 'AS004', 'AS005', 'AS006', 'AS007', 'AS008',
+ 'AS009', 'AS010', 'AS011', 'AS012', 'AS013', 'AS014', 'AS015', 'AS016', 'AS017',
+ 'AS018', 'AS019', 'AS020', 'AS021', 'AS022', 'AS023', 'AS024', 'AS025',
+ 'AS026A', 'AS026B', 'AS027', 'AS028', 'AS029', 'AS35A', 'AS35B', 'AS035C',
+ 'AS035D', 'AS036', 'AS037', 'AS039', 'AS041', 'AS042', 'AS043', 'AS044',
+ 'AS045', 'AS048', 'AS050', 'AS054', 'AS055', 'AS059', 'AS060', 'AS061/MA036',
+ 'AS062', 'AS063', 'AS063B', 'AS064', 'AS065', 'AS065B', 'AS066', 'AS069',
+ 'AS071', 'AS072', 'AS073', 'AS077', 'AS081', 'AS082', 'AS083', 'AS085', 'AS089',
+ 'AS090/N2', 'AS092', 'AS093', 'AS094', 'AS101 - Part 1', 'AS101 - Part 2',
+ 'AS110', 'AS111', 'AS112', 'AS115', 'AS122', 'AS125', 'AS128', 'AS129', 'AS132',
+ 'AS133', 'AS134', 'AS137', 'AS139', 'AS142', 'AS153', 'AS155', 'AS156', 'AS157',
+ 'AS158', 'AS159', 'AS160', 'AS164', 'AS168', 'AS169', 'AS170', 'AS171', 'AS172',
+ 'AS173', 'AS174', 'AS177', 'AS178', 'AS182', 'AS182B', 'AS183', 'AS184',
+ 'AS185', 'AS186', 'AS187', 'AS188', 'AS189', 'AS190', 'AS198', 'AS200', 'AS201',
+ 'AS202', 'AS203', 'AS204', 'AS205', 'AS206', 'AS207A', 'AS207B', 'AS207C',
+ 'AS209', 'AS210', 'AS211', 'AS212', 'AS213', 'AS214', 'AS215', 'AS215F',
+ 'BA001', 'CM009', 'HP025', 'HP026', 'HP028', 'HP039', 'HP044', 'HP047', 'HP048',
+ 'HP049', 'HP052', 'KH0049', 'KH0058', 'KH0080', 'KH0081', 'MM011', 'MM013',
+ 'MM014', 'QU001', 'QU005', 'QU006', 'UR002', 'UR013', 'UR024', 'UR039', 'UR040',
+ 'UR041', 'UR042', 'UR051', 'UR052', 'UR053D', 'UR070', 'UR071', 'UR082',
+ 'UR098', 'UR099', 'UR100', 'UR101', 'UR108', 'UR112', 'UR121', 'UR123',
+ 'UR131A', 'UR131C', 'UR136', 'UR137', 'UR158', 'UR216', 'UR250', 'UR263',
+ 'UR265', 'UR290', 'UR297', 'UR1034', 'UR1040', 'UR1097', 'UR1099', 'UR1105',
+ 'UR1116', 'UR1117']</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-long-knots-with-known-axis-orientation" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-long-knots-with-known-axis-orientation">4.11 Khipus with Long Knots with Known Axis Orientation</h2>
+<p>How many Khipus record axis orientation of long knots?</p>
+<div id="cell-45" class="cell" data-execution_count="20">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb22"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb22-1"><a href="#cb22-1"></a>khipus_with_axis_orientation <span class="op">=</span> []</span>
+<span id="cb22-2"><a href="#cb22-2"></a></span>
+<span id="cb22-3"><a href="#cb22-3"></a><span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus:</span>
+<span id="cb22-4"><a href="#cb22-4"></a>    <span class="cf">if</span> has_axis_declared <span class="op">:=</span> <span class="bu">any</span>([aKnot <span class="cf">for</span> aKnot <span class="kw">in</span> aKhipu.all_knots() <span class="cf">if</span> aKnot.axis_orientation]):</span>
+<span id="cb22-5"><a href="#cb22-5"></a>        khipus_with_axis_orientation.append(aKhipu.kfg_name())</span>
+<span id="cb22-6"><a href="#cb22-6"></a>    </span>
+<span id="cb22-7"><a href="#cb22-7"></a>num_khipus_with_axis_orientation <span class="op">=</span> <span class="bu">len</span>(khipus_with_axis_orientation)</span>
+<span id="cb22-8"><a href="#cb22-8"></a><span class="bu">print</span>(<span class="ss">f"# of Khipus with at least one knot which has axis_orientation declared is </span><span class="sc">{</span>num_khipus_with_axis_orientation<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="cb22-9"><a href="#cb22-9"></a></span>
+<span id="cb22-10"><a href="#cb22-10"></a>khipu_rep <span class="op">=</span> uloom.multiline(khipus_with_axis_orientation, line_length<span class="op">=</span><span class="dv">80</span>, continuation_char<span class="op">=</span><span class="st">"</span><span class="ch">\n</span><span class="st"> "</span>)</span>
+<span id="cb22-11"><a href="#cb22-11"></a><span class="bu">print</span>(<span class="ss">f"Khipus with Knot Axis Orientation Declared =</span><span class="ch">\n</span><span class="sc">{</span>khipu_rep<span class="sc">}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code># of Khipus with at least one knot which has axis_orientation declared is 29
+Khipus with Knot Axis Orientation Declared =
+['AK001', 'AK002', 'AK003', 'MM001', 'MM002', 'MM003', 'MM004', 'MM005',
+ 'MM006/AN001', 'MM007/AN002', 'MM008', 'MM009', 'MM010', 'MM011', 'MM012',
+ 'MM013', 'MM014', 'MM015', 'MM016', 'MM017', 'MM018', 'MM019', 'MM020', 'MM021',
+ 'MM022', 'MM1086', 'UR221', 'UR297', 'UR298']</code></pre>
+</div>
+</div>
+</section>
+<section id="khipus-with-broken-cords" class="level2">
+<h2 class="anchored" data-anchor-id="khipus-with-broken-cords">4.12 Khipus with Broken Cords</h2>
+<div id="cell-47" class="cell" data-execution_count="21">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb24"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb24-1"><a href="#cb24-1"></a><span class="kw">def</span> is_broken_primary_cord(aKhipu):</span>
+<span id="cb24-2"><a href="#cb24-2"></a>    <span class="cf">return</span> aKhipu.primary_cord.is_broken()</span>
+<span id="cb24-3"><a href="#cb24-3"></a></span>
+<span id="cb24-4"><a href="#cb24-4"></a><span class="kw">def</span> num_broken_cords(aKhipu):</span>
+<span id="cb24-5"><a href="#cb24-5"></a>    <span class="cf">return</span> <span class="bu">sum</span>([aCord.is_broken() <span class="cf">for</span> aCord <span class="kw">in</span> aKhipu.all_cords(include_subsidiaries<span class="op">=</span><span class="va">True</span>, include_top_cords<span class="op">=</span><span class="va">True</span>)])</span>
+<span id="cb24-6"><a href="#cb24-6"></a></span>
+<span id="cb24-7"><a href="#cb24-7"></a>khipus_with_broken_primaries <span class="op">=</span> [aKhipu <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus <span class="cf">if</span> is_broken_primary_cord(aKhipu)]</span>
+<span id="cb24-8"><a href="#cb24-8"></a>khipus_with_broken_cords <span class="op">=</span> [(aKhipu.kfg_name(), num_broken_cords(aKhipu)) <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus <span class="cf">if</span> num_broken_cords(aKhipu)<span class="op">&gt;</span><span class="dv">0</span>]</span>
+<span id="cb24-9"><a href="#cb24-9"></a>num_all_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_all_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb24-10"><a href="#cb24-10"></a>num_broken_cords <span class="op">=</span> <span class="bu">sum</span>([the_num_broken_cords <span class="cf">for</span> (_, the_num_broken_cords) <span class="kw">in</span> khipus_with_broken_cords]) </span>
+<span id="cb24-11"><a href="#cb24-11"></a></span>
+<span id="cb24-12"><a href="#cb24-12"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(<span class="bu">len</span>(khipus_with_broken_primaries), <span class="bu">len</span>(all_khipus))<span class="sc">}</span><span class="ss"> of khipus have broken primaries"</span>)</span>
+<span id="cb24-13"><a href="#cb24-13"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(<span class="bu">len</span>(khipus_with_broken_cords), <span class="bu">len</span>(all_khipus))<span class="sc">}</span><span class="ss"> of khipus have broken cords"</span>)</span>
+<span id="cb24-14"><a href="#cb24-14"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(num_broken_cords, num_all_cords)<span class="sc">}</span><span class="ss"> of All cords are Broken"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>25% (166 of 668) of khipus have broken primaries
+80% (534 of 668) of khipus have broken cords
+20% (12412 of 60858) of All cords are Broken</code></pre>
+</div>
+</div>
+</section>
+<section id="canuto-khipus" class="level2">
+<h2 class="anchored" data-anchor-id="canuto-khipus">4.13 Canuto Khipus</h2>
+<p>Canuto khipus are defined as khipus with at least 50% of the cords having 2 or more long knots.</p>
+<div id="cell-49" class="cell" data-execution_count="22">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb26"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb26-1"><a href="#cb26-1"></a>canuto_khipus <span class="op">=</span> [aKhipu <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus <span class="cf">if</span> aKhipu.is_canuto_khipu()]</span>
+<span id="cb26-2"><a href="#cb26-2"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(<span class="bu">len</span>(canuto_khipus), <span class="bu">len</span>(all_khipus))<span class="sc">}</span><span class="ss"> of khipus are Canuto khipus"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>1% (9 of 668) of khipus are Canuto khipus</code></pre>
+</div>
+</div>
+</section>
+<section id="non-lockean-cords" class="level2">
+<h2 class="anchored" data-anchor-id="non-lockean-cords">4.14 Non-Lockean Cords</h2>
+<p>Lockean knot typology is considered the “normal” cord typology. This is a cord which must follow one of the following conditions:</p>
+<ul>
+<li>It has no knots (cord value = 0)</li>
+<li>It has only single knots (cord value = sum of knot values*register)</li>
+<li>It has one long knot (cord value = = 1*number of long knot turns)</li>
+<li>It has all single knots and 1 long knot at the end (cord value = sum of knot values*register)</li>
+</ul>
+<div id="cell-51" class="cell" data-execution_count="23">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb28"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb28-1"><a href="#cb28-1"></a><span class="kw">def</span> not_lockean_knot_typology(aCord):</span>
+<span id="cb28-2"><a href="#cb28-2"></a>    <span class="co">""" A lockean cord contains none, or only S, and L knots and if an L occcurs, it is the last knot and only has one instance """</span></span>
+<span id="cb28-3"><a href="#cb28-3"></a>    all_knots <span class="op">=</span> aCord.all_knots(include_subsidiaries<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb28-4"><a href="#cb28-4"></a>    is_lockean <span class="op">=</span> <span class="bu">len</span>(all_knots) <span class="op">==</span> <span class="dv">0</span> <span class="co"># No knots</span></span>
+<span id="cb28-5"><a href="#cb28-5"></a>    <span class="cf">if</span> <span class="kw">not</span> is_lockean: <span class="co"># All Single Knots</span></span>
+<span id="cb28-6"><a href="#cb28-6"></a>        is_lockean <span class="op">=</span> <span class="bu">all</span>([aKnot.is_single_knot() <span class="cf">for</span> aKnot <span class="kw">in</span> all_knots])</span>
+<span id="cb28-7"><a href="#cb28-7"></a>    <span class="cf">if</span> <span class="kw">not</span> is_lockean: <span class="co"># Last knot is an L knot</span></span>
+<span id="cb28-8"><a href="#cb28-8"></a>        is_lockean <span class="op">=</span> all_knots[<span class="op">-</span><span class="dv">1</span>].is_generalized_long_knot()</span>
+<span id="cb28-9"><a href="#cb28-9"></a>        <span class="cf">if</span> <span class="bu">len</span>(all_knots) <span class="op">&gt;</span> <span class="dv">1</span>:  <span class="co"># Previous knots must be single knots</span></span>
+<span id="cb28-10"><a href="#cb28-10"></a>            is_lockean <span class="op">=</span> is_lockean <span class="kw">and</span> <span class="bu">all</span>(aKnot.is_single_knot() <span class="cf">for</span> aKnot <span class="kw">in</span> all_knots[:<span class="op">-</span><span class="dv">1</span>])</span>
+<span id="cb28-11"><a href="#cb28-11"></a>    </span>
+<span id="cb28-12"><a href="#cb28-12"></a>    <span class="cf">return</span> <span class="kw">not</span> is_lockean</span>
+<span id="cb28-13"><a href="#cb28-13"></a></span>
+<span id="cb28-14"><a href="#cb28-14"></a><span class="kw">def</span> calc_non_lockean_cords():</span>
+<span id="cb28-15"><a href="#cb28-15"></a>    non_lockean_khipus_dict <span class="op">=</span> ukhipu.find_KFG_cords(not_lockean_knot_typology)</span>
+<span id="cb28-16"><a href="#cb28-16"></a>    non_lockean_khipus_dict <span class="op">=</span> {kfg_name:<span class="bu">len</span>(cord_list) <span class="cf">for</span> kfg_name, cord_list <span class="kw">in</span> non_lockean_khipus_dict.items() <span class="cf">if</span> (<span class="bu">len</span>(cord_list) <span class="op">&gt;</span> <span class="dv">0</span>)}</span>
+<span id="cb28-17"><a href="#cb28-17"></a>    <span class="cf">return</span> uloom.sort_dict_by_values(non_lockean_khipus_dict)</span>
+<span id="cb28-18"><a href="#cb28-18"></a></span>
+<span id="cb28-19"><a href="#cb28-19"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(<span class="bu">len</span>(calc_non_lockean_cords()), <span class="bu">len</span>(all_khipus))<span class="sc">}</span><span class="ss"> Khipus have a Cord with a Non-Lockean Knot Typology"</span>)</span>
+<span id="cb28-20"><a href="#cb28-20"></a></span>
+<span id="cb28-21"><a href="#cb28-21"></a>num_all_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_all_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb28-22"><a href="#cb28-22"></a>num_non_lockean_knot_cords <span class="op">=</span> <span class="bu">sum</span>(calc_non_lockean_cords().values())</span>
+<span id="cb28-23"><a href="#cb28-23"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(num_non_lockean_knot_cords, num_all_cords)<span class="sc">}</span><span class="ss"> of All Cords Have a Non-Lockean Knot Typology"</span>)</span>
+<span id="cb28-24"><a href="#cb28-24"></a></span>
+<span id="cb28-25"><a href="#cb28-25"></a><span class="bu">print</span>(<span class="st">"</span><span class="ch">\n</span><span class="st">Top 25 Khipus with Non-Lockean Knot Typology by Number of Non-Lockean Cords:"</span>)</span>
+<span id="cb28-26"><a href="#cb28-26"></a><span class="cf">for</span> index, (khipu_name, num_nether_knot_cords) <span class="kw">in</span> <span class="bu">enumerate</span>(calc_non_lockean_cords().items()):</span>
+<span id="cb28-27"><a href="#cb28-27"></a>    <span class="cf">if</span> index <span class="op">&lt;</span> <span class="dv">25</span>:</span>
+<span id="cb28-28"><a href="#cb28-28"></a>        <span class="bu">print</span>(<span class="ss">f'</span><span class="sc">{</span>index<span class="op">+</span><span class="dv">1</span><span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>khipu_name<span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>num_nether_knot_cords<span class="sc">}</span><span class="ss">'</span>)</span>
+<span id="cb28-29"><a href="#cb28-29"></a></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>80% (535 of 668) Khipus have a Cord with a Non-Lockean Knot Typology
+12% (7306 of 60858) of All Cords Have a Non-Lockean Knot Typology
+
+Top 25 Khipus with Non-Lockean Knot Typology by Number of Non-Lockean Cords:
+1: UR055: 173
+2: UR087: 165
+3: UR050: 164
+4: UR283: 128
+5: UR006: 127
+6: UR054: 113
+7: UR1057: 109
+8: UR004: 102
+9: UR093: 95
+10: UR052: 92
+11: UR1032: 91
+12: UR1095: 90
+13: UR198: 88
+14: UR193: 84
+15: UR211: 83
+16: UR278: 83
+17: UR003: 79
+18: UR203: 77
+19: UR051: 75
+20: UR021: 74
+21: UR001: 72
+22: UR113: 72
+23: KH0001: 69
+24: UR039: 67
+25: QU024: 65</code></pre>
+</div>
+</div>
+</section>
+<section id="nether-knot-khipus" class="level2">
+<h2 class="anchored" data-anchor-id="nether-knot-khipus">4.15 Nether Knot Khipus</h2>
+<p>Sabine Hyland, in her article <u>Knot Anomalies on Inka Khipus: Revising Locke’s Knot Typology</u> - DOI: 10.32873/unl.dc.zea.1617 Published in IX Jornadas Internacionales de Textiles Precolombinos y Amerindianos / 9th International Conference on Pre-Columbian and Amerindian Textiles, Museo delle Culture, Milan, 2022. (Lincoln, Nebraska: Zea Books, 2024) describes an attempt to make unconventional lockean knot sequences such as SSLL with multiple finishing Long Knots or other anomalous end-knot sequences. She refers to these anomalous end knots as “nether knots” and suspects that these should be <strong>Subtracted</strong> rather than added to the cord value - which is the current convention.</p>
+<div id="cell-53" class="cell" data-execution_count="24">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb30"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb30-1"><a href="#cb30-1"></a><span class="co">##################################################################################--</span></span>
+<span id="cb30-2"><a href="#cb30-2"></a><span class="co"># SAMPLE CODE EXTRACTED FROM KFG source </span></span>
+<span id="cb30-3"><a href="#cb30-3"></a><span class="co">##################################################################################--</span></span>
+<span id="cb30-4"><a href="#cb30-4"></a><span class="co"># See Sabine Hyland's article on Nether Knots</span></span>
+<span id="cb30-5"><a href="#cb30-5"></a><span class="co"># Knot Anomalies on Inka Khipus: Revising Locke’s Knot Typology</span></span>
+<span id="cb30-6"><a href="#cb30-6"></a><span class="co"># DOI: 10.32873/unl.dc.zea.1617</span></span>
+<span id="cb30-7"><a href="#cb30-7"></a><span class="co"># Published in IX Jornadas Internacionales de Textiles Precolombinos y Amerindianos </span></span>
+<span id="cb30-8"><a href="#cb30-8"></a><span class="co"># 9th International Conference on Pre-Columbian and Amerindian Textiles, Museo delle Culture, Milan, 2022. (Lincoln, Nebraska: Zea Books, 2024)</span></span>
+<span id="cb30-9"><a href="#cb30-9"></a><span class="kw">def</span> nether_knots(aCord):</span>
+<span id="cb30-10"><a href="#cb30-10"></a>    <span class="co">""" Returns [possibly empty] list of nether knots - knots that are below the first long knot """</span></span>
+<span id="cb30-11"><a href="#cb30-11"></a>    the_nether_knots <span class="op">=</span> []</span>
+<span id="cb30-12"><a href="#cb30-12"></a>    all_knots <span class="op">=</span> aCord.all_knots(include_subsidiaries<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb30-13"><a href="#cb30-13"></a>    long_knot_index <span class="op">=</span> uloom.find_first_index(all_knots, <span class="kw">lambda</span> aKnot: aKnot.is_generalized_long_knot())</span>
+<span id="cb30-14"><a href="#cb30-14"></a>    <span class="cf">if</span> <span class="kw">not</span> (long_knot_index <span class="kw">is</span> <span class="va">None</span>):</span>
+<span id="cb30-15"><a href="#cb30-15"></a>        the_nether_knots <span class="op">=</span> all_knots[long_knot_index<span class="op">+</span><span class="dv">1</span>:]</span>
+<span id="cb30-16"><a href="#cb30-16"></a>        <span class="co"># An example of why this may be useful. Some cords have 1 long, 1 long, 1 long, 1 long knot (total of 4) </span></span>
+<span id="cb30-17"><a href="#cb30-17"></a>        <span class="co"># If the last 3 knots are nether knots, then the subtract value approach shouldn't apply and result should be 4</span></span>
+<span id="cb30-18"><a href="#cb30-18"></a>        <span class="cf">if</span> <span class="bu">all</span>([aKnot.value <span class="op">==</span> <span class="dv">1</span> <span class="cf">for</span> aKnot <span class="kw">in</span> all_knots]): the_nether_knots <span class="op">=</span> []</span>
+<span id="cb30-19"><a href="#cb30-19"></a>    <span class="cf">return</span> the_nether_knots</span>
+<span id="cb30-20"><a href="#cb30-20"></a></span>
+<span id="cb30-21"><a href="#cb30-21"></a><span class="kw">def</span> has_nether_knots(aCord):</span>
+<span id="cb30-22"><a href="#cb30-22"></a>    <span class="cf">return</span> <span class="bu">len</span>(aCord.nether_knots()) <span class="op">&gt;</span> <span class="dv">0</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+</div>
+<div id="cell-54" class="cell" data-execution_count="25">
+<details class="code-fold">
+<summary>Code</summary>
+<div class="sourceCode cell-code" id="cb31"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb31-1"><a href="#cb31-1"></a><span class="kw">def</span> has_nether_knot(aCord):</span>
+<span id="cb31-2"><a href="#cb31-2"></a>    <span class="cf">return</span> aCord.has_nether_knots()</span>
+<span id="cb31-3"><a href="#cb31-3"></a></span>
+<span id="cb31-4"><a href="#cb31-4"></a><span class="kw">def</span> get_nether_knots():</span>
+<span id="cb31-5"><a href="#cb31-5"></a>    all_khipus_dict <span class="op">=</span> ukhipu.find_KFG_cords(has_nether_knot)</span>
+<span id="cb31-6"><a href="#cb31-6"></a>    nether_cords_dict <span class="op">=</span> {kfg_name:<span class="bu">len</span>(cord_list) <span class="cf">for</span> kfg_name, cord_list <span class="kw">in</span> all_khipus_dict.items() <span class="cf">if</span> (<span class="bu">len</span>(cord_list) <span class="op">&gt;</span> <span class="dv">0</span>) <span class="kw">and</span> (<span class="kw">not</span> khipu_dict[kfg_name].is_canuto_khipu())}</span>
+<span id="cb31-7"><a href="#cb31-7"></a>    <span class="cf">return</span> uloom.sort_dict_by_values(nether_cords_dict)</span>
+<span id="cb31-8"><a href="#cb31-8"></a></span>
+<span id="cb31-9"><a href="#cb31-9"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(<span class="bu">len</span>(get_nether_knots()), <span class="bu">len</span>(all_khipus))<span class="sc">}</span><span class="ss"> Khipus have a Nether Knot Cord"</span>)</span>
+<span id="cb31-10"><a href="#cb31-10"></a></span>
+<span id="cb31-11"><a href="#cb31-11"></a>num_all_cords <span class="op">=</span> <span class="bu">sum</span>([aKhipu.num_all_cords() <span class="cf">for</span> aKhipu <span class="kw">in</span> all_khipus])</span>
+<span id="cb31-12"><a href="#cb31-12"></a>num_nether_knot_cords <span class="op">=</span> <span class="bu">sum</span>(get_nether_knots().values())</span>
+<span id="cb31-13"><a href="#cb31-13"></a><span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>uloom<span class="sc">.</span>percent_info(num_nether_knot_cords, num_all_cords)<span class="sc">}</span><span class="ss"> of All Cords Have Nether Knot Cords"</span>)</span>
+<span id="cb31-14"><a href="#cb31-14"></a></span>
+<span id="cb31-15"><a href="#cb31-15"></a><span class="bu">print</span>(<span class="st">"</span><span class="ch">\n</span><span class="st">Top 25 Khipus with Nether Knots by Number of Nether Knots Cords:"</span>)</span>
+<span id="cb31-16"><a href="#cb31-16"></a><span class="cf">for</span> index, (khipu_name, num_nether_knot_cords) <span class="kw">in</span> <span class="bu">enumerate</span>(get_nether_knots().items()):</span>
+<span id="cb31-17"><a href="#cb31-17"></a>    <span class="cf">if</span> index <span class="op">&lt;</span> <span class="dv">25</span>:</span>
+<span id="cb31-18"><a href="#cb31-18"></a>        <span class="bu">print</span>(<span class="ss">f'</span><span class="sc">{</span>index<span class="op">+</span><span class="dv">1</span><span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>khipu_name<span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>num_nether_knot_cords<span class="sc">}</span><span class="ss">'</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>34% (230 of 668) Khipus have a Nether Knot Cord
+2% (1411 of 60858) of All Cords Have Nether Knot Cords
+
+Top 25 Khipus with Nether Knots by Number of Nether Knots Cords:
+1: UR193: 84
+2: KH0001: 69
+3: UR1095: 54
+4: UR203: 52
+5: UR278: 42
+6: UR1087: 42
+7: AS090/N2: 37
+8: UR112: 37
+9: AS014: 31
+10: UR277: 27
+11: MM019: 26
+12: UR283: 25
+13: AS069: 22
+14: AS026B: 21
+15: KT001: 21
+16: UR268: 20
+17: UR270: 20
+18: UR269: 19
+19: UR037: 18
+20: UR177: 17
+21: UR1145: 17
+22: UR272: 16
+23: UR196: 15
+24: UR267B: 15
+25: UR267A: 14</code></pre>
+</div>
+</div>
+</section>
+<section id="database-incompleteness" class="level2">
+<h2 class="anchored" data-anchor-id="database-incompleteness">4.16 Database (In)Completeness</h2>
+<p>Summary of Database (In)Completeness</p>
+<table class="table">
+<thead>
+<tr class="header">
+<th>Feature</th>
+<th>% of All Cords</th>
+<th># of Khipus</th>
+<th>Percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Broken Cords</td>
+<td>20%</td>
+<td>530</td>
+<td>80%</td>
+</tr>
+<tr class="even">
+<td>Non-Lockean Knot Typology Cords</td>
+<td>12%</td>
+<td>531</td>
+<td>80%</td>
+</tr>
+<tr class="odd">
+<td>Nether Knot Cords</td>
+<td>3%</td>
+<td>229</td>
+<td>34%</td>
+</tr>
+<tr class="even">
+<td>No Known Knot Twist</td>
+<td></td>
+<td>188</td>
+<td>28%</td>
+</tr>
+<tr class="odd">
+<td>Broken Primaries</td>
+<td></td>
+<td>163</td>
+<td>25%</td>
+</tr>
+<tr class="even">
+<td>No Known Cord Ply/Spin</td>
+<td></td>
+<td>136</td>
+<td>20%</td>
+</tr>
+<tr class="odd">
+<td>At least 1 knot Axis Orientation Declared</td>
+<td></td>
+<td>24</td>
+<td>3.6%</td>
+</tr>
+<tr class="even">
+<td>Duplicate Khipus (Removed)</td>
+<td></td>
+<td>15</td>
+<td>2.3%</td>
+</tr>
+<tr class="odd">
+<td>No Knots</td>
+<td></td>
+<td>14</td>
+<td>2.1%</td>
+</tr>
+<tr class="even">
+<td>Canuto Khipus</td>
+<td></td>
+<td>8</td>
+<td>1.2%</td>
+</tr>
+<tr class="odd">
+<td>No Known Cord Attachment</td>
+<td></td>
+<td>4</td>
+<td>0.6%</td>
+</tr>
+<tr class="even">
+<td>No Known Color</td>
+<td></td>
+<td>3</td>
+<td>0.5%</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    text: function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,79 @@
+{
+  "seed_scheme": "SHA256(v1:sequence_id:event_count), first 32 bits",
+  "monte_carlo_draws": 199,
+  "workbooks": 677,
+  "errors": [],
+  "tests": 1372,
+  "by_kind": {
+    "group_boundary_proxy": 983,
+    "individual_knot": 389
+  },
+  "by_size": {
+    "32": 43,
+    "16": 147,
+    "8": 302,
+    "4": 880
+  },
+  "rejected_primary": 0,
+  "min_primary_p": 0.005,
+  "min_holm_p": 1.0,
+  "priority": [
+    {
+      "khipu": "KH0323",
+      "alias": "UR087",
+      "cords": 370,
+      "tokens": 364,
+      "unresolved": 13,
+      "max_individual_run": 2
+    },
+    {
+      "khipu": "KH0324",
+      "alias": "UR088",
+      "cords": 102,
+      "tokens": 133,
+      "unresolved": 22,
+      "max_individual_run": 2
+    },
+    {
+      "khipu": "KH0325",
+      "alias": "UR089",
+      "cords": 288,
+      "tokens": 293,
+      "unresolved": 39,
+      "max_individual_run": 2
+    },
+    {
+      "khipu": "KH0326",
+      "alias": "UR090",
+      "cords": 131,
+      "tokens": 181,
+      "unresolved": 23,
+      "max_individual_run": 3
+    },
+    {
+      "khipu": "KH0327",
+      "alias": "UR091",
+      "cords": 125,
+      "tokens": 94,
+      "unresolved": 10,
+      "max_individual_run": 2
+    },
+    {
+      "khipu": "KH0328",
+      "alias": "UR092",
+      "cords": 61,
+      "tokens": 50,
+      "unresolved": 0,
+      "max_individual_run": 0
+    },
+    {
+      "khipu": "KH0329",
+      "alias": "UR093",
+      "cords": 1227,
+      "tokens": 347,
+      "unresolved": 7,
+      "max_individual_run": 2
+    }
+  ],
+  "warning": "Exploratory screen. Three colonial works: complete Hanacpachap rhythm and seven-measure excerpts of two Tupamaro scores; modern editions, single-pass transcriptions. Validation records were screened with a fixed rule but are no longer pristine for future rule fitting. Finite null draws limit power. Proxy tests are not individual-knot tests."
+}

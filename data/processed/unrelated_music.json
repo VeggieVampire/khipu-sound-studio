@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "bach:P1",
+    "song": "J. S. Bach, BWV 269",
+    "voice": "Soprano",
+    "period": "European Baroque, unrelated control",
+    "date": "18th century; exact date not established here",
+    "source": "data/raw/music/bwv269.mxl",
+    "events": [
+      {
+        "onset_beats": 0.0,
+        "duration_beats": 1.0,
+        "measure": "0",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 1.0,
+        "duration_beats": 2.0,
+        "measure": "1",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 4.0,
+        "duration_beats": 1.5,
+        "measure": "2",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 5.5,
+        "duration_beats": 0.5,
+        "measure": "2",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 7.0,
+        "duration_beats": 1.5,
+        "measure": "3",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 8.5,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 9.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": "4",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 12.0,
+        "duration_beats": 1.0,
+        "measure": "4",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 13.0,
+        "duration_beats": 2.0,
+        "measure": "5",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 17.0,
+        "duration_beats": 2.0,
+        "measure": "6",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 19.0,
+        "duration_beats": 2.0,
+        "measure": "7",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 21.0,
+        "duration_beats": 1.0,
+        "measure": "7a",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 22.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 23.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 25.0,
+        "duration_beats": 1.5,
+        "measure": "9",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 26.5,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 27.0,
+        "duration_beats": 1.0,
+        "measure": "9",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 28.0,
+        "duration_beats": 2.0,
+        "measure": "10",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 30.0,
+        "duration_beats": 1.0,
+        "measure": "10",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 31.0,
+        "duration_beats": 2.0,
+        "measure": "11",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 33.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 34.0,
+        "duration_beats": 2.0,
+        "measure": "12",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 36.0,
+        "duration_beats": 1.0,
+        "measure": "12",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 37.0,
+        "duration_beats": 3.0,
+        "measure": "13",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 2.0,
+        "measure": "14",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 42.0,
+        "duration_beats": 1.0,
+        "measure": "14a",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 43.0,
+        "duration_beats": 2.0,
+        "measure": "15",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 46.0,
+        "duration_beats": 2.0,
+        "measure": "16",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 48.0,
+        "duration_beats": 1.0,
+        "measure": "16",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 49.0,
+        "duration_beats": 1.5,
+        "measure": "17",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 50.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 51.0,
+        "duration_beats": 1.0,
+        "measure": "17",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 2.0,
+        "measure": "18",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 54.0,
+        "duration_beats": 1.0,
+        "measure": "18",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 55.0,
+        "duration_beats": 2.0,
+        "measure": "19",
+        "pitch_midi": 74
+      },
+      {
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": "19",
+        "pitch_midi": 72
+      },
+      {
+        "onset_beats": 58.0,
+        "duration_beats": 1.0,
+        "measure": "20",
+        "pitch_midi": 71
+      },
+      {
+        "onset_beats": 59.0,
+        "duration_beats": 2.0,
+        "measure": "20",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 61.0,
+        "duration_beats": 2.0,
+        "measure": "21",
+        "pitch_midi": 67
+      }
+    ]
+  },
+  {
+    "id": "bach:P2",
+    "song": "J. S. Bach, BWV 269",
+    "voice": "Alto",
+    "period": "European Baroque, unrelated control",
+    "date": "18th century; exact date not established here",
+    "source": "data/raw/music/bwv269.mxl",
+    "events": [
+      {
+        "onset_beats": 0.0,
+        "duration_beats": 1.0,
+        "measure": "0",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 1.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 2.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 4.0,
+        "duration_beats": 2.0,
+        "measure": "2",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 7.0,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 7.5,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 8.0,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 8.5,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 9.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": "4",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 12.0,
+        "duration_beats": 1.0,
+        "measure": "4",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 13.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 14.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 16.0,
+        "duration_beats": 2.0,
+        "measure": "6",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 19.0,
+        "duration_beats": 2.0,
+        "measure": "7",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 21.0,
+        "duration_beats": 1.0,
+        "measure": "7a",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 22.0,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 22.5,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 23.0,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 23.5,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.5,
+        "measure": "8",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 26.0,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 26.5,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 27.0,
+        "duration_beats": 1.0,
+        "measure": "9",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 28.0,
+        "duration_beats": 2.0,
+        "measure": "10",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 30.0,
+        "duration_beats": 1.0,
+        "measure": "10",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 31.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 32.0,
+        "duration_beats": 0.5,
+        "measure": "11",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 32.5,
+        "duration_beats": 0.5,
+        "measure": "11",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 33.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 34.0,
+        "duration_beats": 1.0,
+        "measure": "12",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 35.0,
+        "duration_beats": 1.5,
+        "measure": "12",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 36.5,
+        "duration_beats": 0.5,
+        "measure": "12",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 37.0,
+        "duration_beats": 2.0,
+        "measure": "13",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 39.0,
+        "duration_beats": 1.0,
+        "measure": "13",
+        "pitch_midi": 65
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 2.0,
+        "measure": "14",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 42.0,
+        "duration_beats": 1.0,
+        "measure": "14a",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 43.0,
+        "duration_beats": 1.5,
+        "measure": "15",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 44.5,
+        "duration_beats": 0.5,
+        "measure": "15",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 46.0,
+        "duration_beats": 2.0,
+        "measure": "16",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 48.0,
+        "duration_beats": 1.0,
+        "measure": "16",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 49.0,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 49.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 50.0,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 50.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 51.0,
+        "duration_beats": 1.0,
+        "measure": "17",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 2.0,
+        "measure": "18",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 54.0,
+        "duration_beats": 1.0,
+        "measure": "18",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 55.0,
+        "duration_beats": 2.0,
+        "measure": "19",
+        "pitch_midi": 69
+      },
+      {
+        "onset_beats": 57.0,
+        "duration_beats": 0.5,
+        "measure": "19",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 57.5,
+        "duration_beats": 0.5,
+        "measure": "19",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 58.0,
+        "duration_beats": 2.0,
+        "measure": "20",
+        "pitch_midi": 67
+      },
+      {
+        "onset_beats": 60.0,
+        "duration_beats": 1.0,
+        "measure": "20",
+        "pitch_midi": 66
+      },
+      {
+        "onset_beats": 61.0,
+        "duration_beats": 2.0,
+        "measure": "21",
+        "pitch_midi": 62
+      }
+    ]
+  },
+  {
+    "id": "bach:P3",
+    "song": "J. S. Bach, BWV 269",
+    "voice": "Tenor",
+    "period": "European Baroque, unrelated control",
+    "date": "18th century; exact date not established here",
+    "source": "data/raw/music/bwv269.mxl",
+    "events": [
+      {
+        "onset_beats": 0.0,
+        "duration_beats": 1.0,
+        "measure": "0",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 1.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 2.0,
+        "duration_beats": 0.5,
+        "measure": "1",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 2.5,
+        "duration_beats": 0.5,
+        "measure": "1",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 57
+      },
+      {
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 54
+      },
+      {
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 7.0,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 7.5,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 8.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 9.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": "4",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 12.0,
+        "duration_beats": 1.0,
+        "measure": "4",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 13.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 57
+      },
+      {
+        "onset_beats": 14.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 18.0,
+        "duration_beats": 0.5,
+        "measure": "6",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 18.5,
+        "duration_beats": 0.5,
+        "measure": "6",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 19.0,
+        "duration_beats": 2.0,
+        "measure": "7",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 21.0,
+        "duration_beats": 1.0,
+        "measure": "7a",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 22.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 23.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 24.5,
+        "duration_beats": 0.5,
+        "measure": "8",
+        "pitch_midi": 57
+      },
+      {
+        "onset_beats": 25.0,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 26.0,
+        "duration_beats": 1.0,
+        "measure": "9",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 27.0,
+        "duration_beats": 1.0,
+        "measure": "9",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 28.0,
+        "duration_beats": 2.0,
+        "measure": "10",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 30.0,
+        "duration_beats": 1.0,
+        "measure": "10",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 31.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 32.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 33.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 34.0,
+        "duration_beats": 2.0,
+        "measure": "12",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 36.0,
+        "duration_beats": 1.0,
+        "measure": "12",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 37.0,
+        "duration_beats": 3.0,
+        "measure": "13",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 2.0,
+        "measure": "14",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 42.0,
+        "duration_beats": 1.0,
+        "measure": "14a",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 43.0,
+        "duration_beats": 0.5,
+        "measure": "15",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 43.5,
+        "duration_beats": 0.5,
+        "measure": "15",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 44.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 46.0,
+        "duration_beats": 2.0,
+        "measure": "16",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 48.0,
+        "duration_beats": 0.5,
+        "measure": "16",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 48.5,
+        "duration_beats": 0.5,
+        "measure": "16",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 49.0,
+        "duration_beats": 1.0,
+        "measure": "17",
+        "pitch_midi": 59
+      },
+      {
+        "onset_beats": 50.0,
+        "duration_beats": 1.0,
+        "measure": "17",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 51.0,
+        "duration_beats": 1.0,
+        "measure": "17",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 2.0,
+        "measure": "18",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 54.0,
+        "duration_beats": 1.0,
+        "measure": "18",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 55.0,
+        "duration_beats": 2.0,
+        "measure": "19",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": "19",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 58.0,
+        "duration_beats": 2.0,
+        "measure": "20",
+        "pitch_midi": 64
+      },
+      {
+        "onset_beats": 60.0,
+        "duration_beats": 0.5,
+        "measure": "20",
+        "pitch_midi": 62
+      },
+      {
+        "onset_beats": 60.5,
+        "duration_beats": 0.5,
+        "measure": "20",
+        "pitch_midi": 60
+      },
+      {
+        "onset_beats": 61.0,
+        "duration_beats": 2.0,
+        "measure": "21",
+        "pitch_midi": 59
+      }
+    ]
+  },
+  {
+    "id": "bach:P4",
+    "song": "J. S. Bach, BWV 269",
+    "voice": "Bass",
+    "period": "European Baroque, unrelated control",
+    "date": "18th century; exact date not established here",
+    "source": "data/raw/music/bwv269.mxl",
+    "events": [
+      {
+        "onset_beats": 0.0,
+        "duration_beats": 1.0,
+        "measure": "0",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 1.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 2.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 52
+      },
+      {
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": "1",
+        "pitch_midi": 54
+      },
+      {
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": "2",
+        "pitch_midi": 52
+      },
+      {
+        "onset_beats": 7.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 8.0,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 8.5,
+        "duration_beats": 0.5,
+        "measure": "3",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 9.0,
+        "duration_beats": 1.0,
+        "measure": "3",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": "4",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 12.0,
+        "duration_beats": 1.0,
+        "measure": "4",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 13.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 42
+      },
+      {
+        "onset_beats": 14.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": "5",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": "6",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 19.0,
+        "duration_beats": 2.0,
+        "measure": "7",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 21.0,
+        "duration_beats": 1.0,
+        "measure": "7a",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 22.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 23.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": "8",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 25.0,
+        "duration_beats": 1.5,
+        "measure": "9",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 26.5,
+        "duration_beats": 0.5,
+        "measure": "9",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 27.0,
+        "duration_beats": 1.0,
+        "measure": "9",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 28.0,
+        "duration_beats": 2.0,
+        "measure": "10",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 30.0,
+        "duration_beats": 2.0,
+        "measure": "10",
+        "pitch_midi": 52
+      },
+      {
+        "onset_beats": 32.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 33.0,
+        "duration_beats": 1.0,
+        "measure": "11",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 34.0,
+        "duration_beats": 1.5,
+        "measure": "12",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 35.5,
+        "duration_beats": 0.5,
+        "measure": "12",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 36.0,
+        "duration_beats": 1.0,
+        "measure": "12",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 37.0,
+        "duration_beats": 0.5,
+        "measure": "13",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 37.5,
+        "duration_beats": 0.5,
+        "measure": "13",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 38.0,
+        "duration_beats": 1.0,
+        "measure": "13",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 39.0,
+        "duration_beats": 1.0,
+        "measure": "13",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 2.0,
+        "measure": "14",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 42.0,
+        "duration_beats": 1.0,
+        "measure": "14a",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 43.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 42
+      },
+      {
+        "onset_beats": 44.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": "15",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 46.0,
+        "duration_beats": 1.0,
+        "measure": "16",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 47.0,
+        "duration_beats": 1.0,
+        "measure": "16",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 48.0,
+        "duration_beats": 1.0,
+        "measure": "16",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 49.0,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 52
+      },
+      {
+        "onset_beats": 49.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 50.0,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 50.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 47
+      },
+      {
+        "onset_beats": 51.0,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 45
+      },
+      {
+        "onset_beats": 51.5,
+        "duration_beats": 0.5,
+        "measure": "17",
+        "pitch_midi": 43
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 2.0,
+        "measure": "18",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 54.0,
+        "duration_beats": 2.0,
+        "measure": "18",
+        "pitch_midi": 55
+      },
+      {
+        "onset_beats": 56.0,
+        "duration_beats": 1.0,
+        "measure": "19",
+        "pitch_midi": 54
+      },
+      {
+        "onset_beats": 57.0,
+        "duration_beats": 1.5,
+        "measure": "19",
+        "pitch_midi": 52
+      },
+      {
+        "onset_beats": 58.5,
+        "duration_beats": 0.5,
+        "measure": "20",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 59.0,
+        "duration_beats": 1.0,
+        "measure": "20",
+        "pitch_midi": 48
+      },
+      {
+        "onset_beats": 60.0,
+        "duration_beats": 1.0,
+        "measure": "20",
+        "pitch_midi": 50
+      },
+      {
+        "onset_beats": 61.0,
+        "duration_beats": 2.0,
+        "measure": "21",
+        "pitch_midi": 43
+      }
+    ]
+  }
+]

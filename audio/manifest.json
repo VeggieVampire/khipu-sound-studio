@@ -1,0 +1,4411 @@
+[
+  {
+    "name": "KH0323_rhythm_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "rhythm",
+    "wav": "audio/KH0323_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "pentatonic",
+    "wav": "audio/KH0323_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 67,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_reverse_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "reverse",
+    "wav": "audio/KH0323_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 1.7249999999999999,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "simultaneous",
+    "wav": "audio/KH0323_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 2.55,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 15.5,
+        "onset_seconds": 1.3499999999999999,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 16.5,
+        "onset_seconds": 1.65,
+        "note": 62,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 14.5,
+        "onset_seconds": 1.5,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.275,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.425,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.425,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 14.0,
+        "onset_seconds": 1.275,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.05,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 1.05,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 1.2,
+        "note": 64,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_horizontal_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "horizontal",
+    "wav": "audio/KH0323_horizontal_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_horizontal_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 28.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 30.0,
+        "onset_seconds": 0.3,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 31.5,
+        "onset_seconds": 0.525,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 32.5,
+        "onset_seconds": 0.6749999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 33.0,
+        "onset_seconds": 0.75,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 34.5,
+        "onset_seconds": 0.975,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 35.5,
+        "onset_seconds": 1.125,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 37.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 38.5,
+        "onset_seconds": 1.575,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 39.5,
+        "onset_seconds": 1.7249999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 41.5,
+        "onset_seconds": 2.025,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 43.5,
+        "onset_seconds": 2.3249999999999997,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 47.0,
+        "onset_seconds": 2.85,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 49.0,
+        "onset_seconds": 3.15,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 50.5,
+        "onset_seconds": 3.375,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 53.0,
+        "onset_seconds": 3.75,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 55.0,
+        "onset_seconds": 4.05,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 57.5,
+        "onset_seconds": 4.425,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 60.0,
+        "onset_seconds": 4.8,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 61.5,
+        "onset_seconds": 5.0249999999999995,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 62.9,
+        "onset_seconds": 5.234999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 63.0,
+        "onset_seconds": 5.25,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 64.5,
+        "onset_seconds": 5.475,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 66.0,
+        "onset_seconds": 5.7,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 68.5,
+        "onset_seconds": 6.075,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0323:groups:4102",
+        "coordinate_cm": 69.5,
+        "onset_seconds": 6.225,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_alternating_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "alternating",
+    "wav": "audio/KH0323_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.5,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 2.0,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 1.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 3.55,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 1.5,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 15.5,
+        "onset_seconds": 2.8499999999999996,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 2.0,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 3.5,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 2.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 4.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 3.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 4.5,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 3.5,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 16.5,
+        "onset_seconds": 5.15,
+        "note": 62,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 4.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 14.5,
+        "onset_seconds": 5.5,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 4.5,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 5.775,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 5.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 6.425,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 5.5,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 6.925,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 6.0,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 14.0,
+        "onset_seconds": 7.275,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 6.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 7.55,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 7.0,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 8.05,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 7.5,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 8.7,
+        "note": 64,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_combined_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "combined",
+    "wav": "audio/KH0323_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p10:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p21:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 2.55,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p24:r0",
+        "coordinate_cm": 15.5,
+        "onset_seconds": 1.3499999999999999,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p37:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p44:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p47:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p51:r0",
+        "coordinate_cm": 16.5,
+        "onset_seconds": 1.65,
+        "note": 62,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p58:r0",
+        "coordinate_cm": 14.5,
+        "onset_seconds": 1.5,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p65:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.275,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p72:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.425,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 4.2,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p79:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 5.625,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 4.5,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p85:r0",
+        "coordinate_cm": 14.0,
+        "onset_seconds": 5.775,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 5.0,
+        "onset_seconds": 4.875,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p92:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 5.925,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 5.175,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p99:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 6.225,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 5.55,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0323:p106:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 6.75,
+        "note": 64,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0323_color_EXPERIMENTAL",
+    "khipu": "KH0323",
+    "mode": "color",
+    "wav": "audio/KH0323_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0323_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0323:p7:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 62,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_rhythm_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "rhythm",
+    "wav": "audio/KH0324_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "pentatonic",
+    "wav": "audio/KH0324_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_reverse_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "reverse",
+    "wav": "audio/KH0324_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 1.65,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "simultaneous",
+    "wav": "audio/KH0324_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 1.575,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.425,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.7999999999999998,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.7249999999999999,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 1.575,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.6749999999999999,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 1.2,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.8999999999999999,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 18.5,
+        "onset_seconds": 0.8999999999999999,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 0.8999999999999999,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.65,
+        "note": 62,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_alternating_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "alternating",
+    "wav": "audio/KH0324_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.5,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 2.075,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 1.0,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 2.125,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.5,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 2.8499999999999996,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 2.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 3.425,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 2.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 4.3,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 3.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 4.725,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 3.5,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 5.075,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 4.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 4.675,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 4.5,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 5.7,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 5.0,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 5.9,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 5.5,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 18.5,
+        "onset_seconds": 6.4,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 6.0,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 6.9,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 6.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 7.625,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 7.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 8.125,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 7.5,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 9.15,
+        "note": 62,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_combined_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "combined",
+    "wav": "audio/KH0324_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 1.575,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p9s1:r0",
+        "coordinate_cm": 13.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p12:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.425,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p15:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.7999999999999998,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p17:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.7249999999999999,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p18:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 1.575,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p22s1:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.6749999999999999,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p23:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 1.2,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.8999999999999999,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p30:r0",
+        "coordinate_cm": 18.5,
+        "onset_seconds": 0.8999999999999999,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p33s1:r0",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 0.8999999999999999,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p35:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p36:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0324:p37:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.65,
+        "note": 62,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0324_color_EXPERIMENTAL",
+    "khipu": "KH0324",
+    "mode": "color",
+    "wav": "audio/KH0324_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0324_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 11.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0324:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_rhythm_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "rhythm",
+    "wav": "audio/KH0325_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.75,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "pentatonic",
+    "wav": "audio/KH0325_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.75,
+        "note": 62,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_reverse_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "reverse",
+    "wav": "audio/KH0325_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.75,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "simultaneous",
+    "wav": "audio/KH0325_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.75,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 0.975,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 0.975,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.75,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.8999999999999999,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 1.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.8999999999999999,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 19.5,
+        "onset_seconds": 1.3499999999999999,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 1.275,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 2.175,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 2.025,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 24.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 1.875,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 1.275,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 1.7999999999999998,
+        "note": 69,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_horizontal_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "horizontal",
+    "wav": "audio/KH0325_horizontal_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_horizontal_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 2.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.3,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.525,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.75,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.975,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 17.9,
+        "onset_seconds": 2.385,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.4,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 33.9,
+        "onset_seconds": 4.784999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0325:groups:last",
+        "coordinate_cm": 34.0,
+        "onset_seconds": 4.8,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_alternating_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "alternating",
+    "wav": "audio/KH0325_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.75,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.5,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 1.475,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 1.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 1.975,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 1.5,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 2.25,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 2.0,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 2.9,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 2.5,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 4.0,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 3.0,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 3.9,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 3.5,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 4.85,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 4.0,
+        "note": 60,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 19.5,
+        "onset_seconds": 5.35,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 4.5,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 5.775,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 5.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 7.175,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 5.5,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 7.525,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 6.0,
+        "note": 67,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 24.0,
+        "onset_seconds": 8.325,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 6.5,
+        "note": 69,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 8.375,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 7.0,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 8.275,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 7.5,
+        "note": 64,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 9.3,
+        "note": 69,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_combined_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "combined",
+    "wav": "audio/KH0325_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.3,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 1.05,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.6,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p9s1:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 1.575,
+        "note": 69,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.825,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p15s2:r0",
+        "coordinate_cm": 9.5,
+        "onset_seconds": 1.7999999999999998,
+        "note": 69,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 1.05,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p21s2:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 1.8,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 1.275,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p27s1:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 2.175,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 10.0,
+        "onset_seconds": 1.275,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.775,
+        "note": 60,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 1.275,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p33s2:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 2.175,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 1.275,
+        "note": 69,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p38:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.625,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 1.275,
+        "note": 60,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p44:r0",
+        "coordinate_cm": 19.5,
+        "onset_seconds": 2.625,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 1.275,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p58:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 2.55,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 2.6999999999999997,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p93:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 4.875,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 2.6999999999999997,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p99:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 4.725,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 2.6999999999999997,
+        "note": 67,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p105:r0",
+        "coordinate_cm": 24.0,
+        "onset_seconds": 5.0249999999999995,
+        "note": 69,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 9.0,
+        "onset_seconds": 2.6999999999999997,
+        "note": 69,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p111:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 4.574999999999999,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 2.6999999999999997,
+        "note": 62,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p117:r0",
+        "coordinate_cm": 15.0,
+        "onset_seconds": 3.9749999999999996,
+        "note": 60,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 2.6999999999999997,
+        "note": 64,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0325:p123:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 4.5,
+        "note": 69,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0325_color_EXPERIMENTAL",
+    "khipu": "KH0325",
+    "mode": "color",
+    "wav": "audio/KH0325_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0325_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 1.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0325:p3s2:r0",
+        "coordinate_cm": 6.0,
+        "onset_seconds": 0.75,
+        "note": 69,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_rhythm_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "rhythm",
+    "wav": "audio/KH0326_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 2.5,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.44999999999999996,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "pentatonic",
+    "wav": "audio/KH0326_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 2.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.44999999999999996,
+        "note": 60,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 67,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_reverse_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "reverse",
+    "wav": "audio/KH0326_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 1.875,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 2.5,
+        "onset_seconds": 2.3249999999999997,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "simultaneous",
+    "wav": "audio/KH0326_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 16.0,
+        "onset_seconds": 1.2,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.425,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.425,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 1.575,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 1.575,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 1.7999999999999998,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 1.875,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 2.25,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.175,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 2.25,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 2.4,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.0,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.025,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 2.1,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 2.175,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 60,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_horizontal_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "horizontal",
+    "wav": "audio/KH0326_horizontal_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_horizontal_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:groups:last",
+        "coordinate_cm": 2.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:groups:last",
+        "coordinate_cm": 4.0,
+        "onset_seconds": 0.3,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:groups:last",
+        "coordinate_cm": 12.5,
+        "onset_seconds": 1.575,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0326:groups:last",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.6999999999999997,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_alternating_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "alternating",
+    "wav": "audio/KH0326_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 16.0,
+        "onset_seconds": 1.2,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.5,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.8499999999999999,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 1.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.425,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 1.5,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.925,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 2.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 3.575,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 2.5,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 4.075,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 3.0,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 4.8,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 3.5,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 5.375,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 4.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 6.25,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 4.5,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 6.675,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 5.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 7.25,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 5.5,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 7.9,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 6.0,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 8.025,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 6.5,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 8.6,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 7.0,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 9.175,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 7.5,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 9.225,
+        "note": 60,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_combined_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "combined",
+    "wav": "audio/KH0326_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.3,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p2:r0",
+        "coordinate_cm": 16.0,
+        "onset_seconds": 1.5,
+        "note": 62,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 3.0,
+        "onset_seconds": 0.3,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p3s1:r0",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.65,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.3,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p4:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.725,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.3,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p6:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 1.725,
+        "note": 67,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.6,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p10:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 2.175,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.6,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p11:r0",
+        "coordinate_cm": 17.5,
+        "onset_seconds": 2.175,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.6,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p24:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 2.4,
+        "note": 69,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.6,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p29:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 2.475,
+        "note": 60,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.6,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p30:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 2.85,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.6,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p36:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.775,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.6,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p43:r0",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 2.85,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 1.875,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p54:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 4.275,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 1.875,
+        "note": 62,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p55:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 3.9,
+        "note": 60,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 1.875,
+        "note": 64,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p56:r0",
+        "coordinate_cm": 21.5,
+        "onset_seconds": 3.975,
+        "note": 62,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 3.0,
+        "note": 67,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p78:r0",
+        "coordinate_cm": 22.5,
+        "onset_seconds": 5.175,
+        "note": 64,
+        "channel": 6
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 3.0,
+        "note": 67,
+        "channel": 7
+      },
+      {
+        "sequence": "KH0326:p80:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 4.725,
+        "note": 60,
+        "channel": 7
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0326_color_EXPERIMENTAL",
+    "khipu": "KH0326",
+    "mode": "color",
+    "wav": "audio/KH0326_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0326_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 2.5,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.44999999999999996,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0326:p100:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 69,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_rhythm_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "rhythm",
+    "wav": "audio/KH0327_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.1,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "pentatonic",
+    "wav": "audio/KH0327_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.1,
+        "note": 64,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_reverse_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "reverse",
+    "wav": "audio/KH0327_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 2.1,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "simultaneous",
+    "wav": "audio/KH0327_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.1,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 2.025,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 1.875,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 1.95,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.175,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 1.7999999999999998,
+        "note": 60,
+        "channel": 5
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_horizontal_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "horizontal",
+    "wav": "audio/KH0327_horizontal_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_horizontal_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:groups:last",
+        "coordinate_cm": 2.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0327:groups:last",
+        "coordinate_cm": 4.5,
+        "onset_seconds": 0.375,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0327:groups:last",
+        "coordinate_cm": 19.5,
+        "onset_seconds": 2.625,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_alternating_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "alternating",
+    "wav": "audio/KH0327_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.1,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.5,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 2.525,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 1.0,
+        "note": 64,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.875,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 1.5,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 3.45,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 2.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 4.175,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 2.5,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 4.3,
+        "note": 60,
+        "channel": 5
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_combined_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "combined",
+    "wav": "audio/KH0327_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.3,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.4,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.3,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p11:r0",
+        "coordinate_cm": 21.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 62,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.6749999999999999,
+        "note": 64,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p32:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.55,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 7.0,
+        "onset_seconds": 0.6749999999999999,
+        "note": 64,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p38:r0",
+        "coordinate_cm": 20.0,
+        "onset_seconds": 2.625,
+        "note": 60,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 7.5,
+        "onset_seconds": 0.6749999999999999,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p44:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.8499999999999996,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 8.5,
+        "onset_seconds": 0.6749999999999999,
+        "note": 67,
+        "channel": 5
+      },
+      {
+        "sequence": "KH0327:p47:r0",
+        "coordinate_cm": 20.5,
+        "onset_seconds": 2.4749999999999996,
+        "note": 60,
+        "channel": 5
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0327_color_EXPERIMENTAL",
+    "khipu": "KH0327",
+    "mode": "color",
+    "wav": "audio/KH0327_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0327_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 8.0,
+        "onset_seconds": 0.0,
+        "note": 60,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0327:p6:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 2.1,
+        "note": 60,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_rhythm_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "rhythm",
+    "wav": "audio/KH0329_rhythm_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_rhythm_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 1.125,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_pentatonic_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "pentatonic",
+    "wav": "audio/KH0329_pentatonic_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_pentatonic_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 1.125,
+        "note": 69,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_reverse_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "reverse",
+    "wav": "audio/KH0329_reverse_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_reverse_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 1.125,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_simultaneous_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "simultaneous",
+    "wav": "audio/KH0329_simultaneous_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_simultaneous_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 1.125,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 27.0,
+        "onset_seconds": 1.3499999999999999,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 1.05,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 0.0,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 26.0,
+        "onset_seconds": 1.05,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 1.2,
+        "note": 60,
+        "channel": 4
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_horizontal_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "horizontal",
+    "wav": "audio/KH0329_horizontal_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_horizontal_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 0.5,
+        "onset_seconds": 0.0,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 5.5,
+        "onset_seconds": 0.75,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 6.5,
+        "onset_seconds": 0.8999999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 12.0,
+        "onset_seconds": 1.7249999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 16.0,
+        "onset_seconds": 2.3249999999999997,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 23.0,
+        "onset_seconds": 3.375,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 34.5,
+        "onset_seconds": 5.1,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 38.5,
+        "onset_seconds": 5.7,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 43.0,
+        "onset_seconds": 6.375,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 48.5,
+        "onset_seconds": 7.199999999999999,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 53.0,
+        "onset_seconds": 7.875,
+        "note": 36,
+        "channel": 9
+      },
+      {
+        "sequence": "KH0329:groups:last",
+        "coordinate_cm": 58.0,
+        "onset_seconds": 8.625,
+        "note": 36,
+        "channel": 9
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_alternating_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "alternating",
+    "wav": "audio/KH0329_alternating_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_alternating_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 1.125,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 0.5,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 27.0,
+        "onset_seconds": 1.8499999999999999,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 1.0,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 2.05,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 1.5,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 26.0,
+        "onset_seconds": 2.55,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 2.0,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 3.2,
+        "note": 60,
+        "channel": 4
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_combined_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "combined",
+    "wav": "audio/KH0329_combined_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_combined_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.975,
+        "note": 64,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 2.1,
+        "note": 69,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 18.0,
+        "onset_seconds": 5.7749999999999995,
+        "note": 67,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p136:r0",
+        "coordinate_cm": 27.0,
+        "onset_seconds": 7.124999999999999,
+        "note": 64,
+        "channel": 1
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 3.5,
+        "onset_seconds": 6.45,
+        "note": 67,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p151s3:r0",
+        "coordinate_cm": 10.5,
+        "onset_seconds": 7.5,
+        "note": 60,
+        "channel": 2
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 19.0,
+        "onset_seconds": 7.2749999999999995,
+        "note": 69,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p178:r0",
+        "coordinate_cm": 26.0,
+        "onset_seconds": 8.325,
+        "note": 62,
+        "channel": 3
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 17.0,
+        "onset_seconds": 8.7,
+        "note": 64,
+        "channel": 4
+      },
+      {
+        "sequence": "KH0329:p221:r0",
+        "coordinate_cm": 25.0,
+        "onset_seconds": 9.899999999999999,
+        "note": 60,
+        "channel": 4
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  },
+  {
+    "name": "KH0329_color_EXPERIMENTAL",
+    "khipu": "KH0329",
+    "mode": "color",
+    "wav": "audio/KH0329_color_EXPERIMENTAL.wav",
+    "midi": "audio/KH0329_color_EXPERIMENTAL.mid",
+    "events": [
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 22.0,
+        "onset_seconds": 0.0,
+        "note": 67,
+        "channel": 0
+      },
+      {
+        "sequence": "KH0329:p27:r0",
+        "coordinate_cm": 29.5,
+        "onset_seconds": 1.125,
+        "note": 67,
+        "channel": 0
+      }
+    ],
+    "rule": "v1: 0.15 seconds per cm; subtract each run origin; 0.16s notes; GM percussion note 36; C pentatonic indexed by floor(cm) mod 5, or SHA256 color mod 5; simultaneous/alternating/combined use first 16 eligible source runs in source order; alternating offsets 0.5s per run; combined offsets by recorded pendant-group start, never interpolated individual attachments; MIDI zero-based programs by channels 0-7: 73,12,75,53,11,68,70,10; WAV timbres vary second/third harmonics deterministically by channel",
+    "label": "Experimental sonification, not authentic reconstructed Inca music"
+  }
+]

@@ -1,0 +1,3200 @@
+[
+  {
+    "id": "hanac:soprano",
+    "song": "Hanacpachap cussicuinin",
+    "voice": "soprano",
+    "date": 1631,
+    "period": "colonial",
+    "edition": "Paco Marmol & Manolo Casaus / CPDL 1999",
+    "source": "data/raw/music/Hanacpachap.pdf",
+    "status": "manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "hanac:soprano:0",
+        "onset_beats": 0,
+        "duration_beats": 3.0,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:1",
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": 1,
+        "beat": 4.0,
+        "end_measure": 1,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:2",
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:3",
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:4",
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 3.0,
+        "end_measure": 2,
+        "pitch_midi": 67,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:5",
+        "onset_beats": 7.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 4.0,
+        "end_measure": 2,
+        "pitch_midi": 67,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:6",
+        "onset_beats": 8.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": 69,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:7",
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 3.0,
+        "end_measure": 3,
+        "pitch_midi": 69,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:8",
+        "onset_beats": 12.0,
+        "duration_beats": 3.0,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": 74,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:9",
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": 4,
+        "beat": 4.0,
+        "end_measure": 4,
+        "pitch_midi": 74,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:10",
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": 72,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:11",
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": 72,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:12",
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 3.0,
+        "end_measure": 5,
+        "pitch_midi": 70,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:13",
+        "onset_beats": 19.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 4.0,
+        "end_measure": 5,
+        "pitch_midi": 70,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:14",
+        "onset_beats": 20.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": 69,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:15",
+        "onset_beats": 22.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 3.0,
+        "end_measure": 6,
+        "pitch_midi": 69,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:16",
+        "onset_beats": 25.0,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:17",
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:18",
+        "onset_beats": 26.0,
+        "duration_beats": 3.0,
+        "measure": 7,
+        "beat": 3.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:19",
+        "onset_beats": 29.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 2.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:20",
+        "onset_beats": 30.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 3.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:21",
+        "onset_beats": 31.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 4.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:22",
+        "onset_beats": 32.0,
+        "duration_beats": 4.0,
+        "measure": 9,
+        "beat": 1,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:23",
+        "onset_beats": 36.0,
+        "duration_beats": 4.0,
+        "measure": 10,
+        "beat": 1,
+        "end_measure": 10,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:soprano:24",
+        "onset_beats": 41.0,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.0,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:25",
+        "onset_beats": 41.5,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.5,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:26",
+        "onset_beats": 42.0,
+        "duration_beats": 3.0,
+        "measure": 11,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:27",
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 2.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:28",
+        "onset_beats": 46.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:29",
+        "onset_beats": 47.0,
+        "duration_beats": 2.0,
+        "measure": 12,
+        "beat": 4.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:30",
+        "onset_beats": 49.0,
+        "duration_beats": 1.0,
+        "measure": 13,
+        "beat": 2.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:31",
+        "onset_beats": 50.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 3.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:32",
+        "onset_beats": 53.0,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.0,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:33",
+        "onset_beats": 53.5,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.5,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:34",
+        "onset_beats": 54.0,
+        "duration_beats": 3.0,
+        "measure": 14,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:35",
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 2.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:36",
+        "onset_beats": 58.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:37",
+        "onset_beats": 59.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 4.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:38",
+        "onset_beats": 60.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 1,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:39",
+        "onset_beats": 62.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 3.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:40",
+        "onset_beats": 66.0,
+        "duration_beats": 3.0,
+        "measure": 17,
+        "beat": 3.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:41",
+        "onset_beats": 69.0,
+        "duration_beats": 1.0,
+        "measure": 18,
+        "beat": 2.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:42",
+        "onset_beats": 70.0,
+        "duration_beats": 4.0,
+        "measure": 18,
+        "beat": 3.0,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:43",
+        "onset_beats": 74.0,
+        "duration_beats": 1.0,
+        "measure": 19,
+        "beat": 3.0,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:44",
+        "onset_beats": 75.0,
+        "duration_beats": 1.0,
+        "measure": 19,
+        "beat": 4.0,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:soprano:45",
+        "onset_beats": 76.0,
+        "duration_beats": 4.0,
+        "measure": 20,
+        "beat": 1,
+        "end_measure": 20,
+        "pitch_midi": null,
+        "page": 2
+      }
+    ],
+    "rests": [
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": 7
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 1.0,
+        "measure": 11
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 1.0,
+        "measure": 14
+      },
+      {
+        "onset_beats": 64.0,
+        "duration_beats": 2.0,
+        "measure": 17
+      }
+    ],
+    "bar_codes": [
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "4",
+      "4",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "t1 1 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "2 2",
+      "r2 2",
+      "t1 1 2",
+      "t2 1 1",
+      "4"
+    ]
+  },
+  {
+    "id": "hanac:alto",
+    "song": "Hanacpachap cussicuinin",
+    "voice": "alto",
+    "date": 1631,
+    "period": "colonial",
+    "edition": "Paco Marmol & Manolo Casaus / CPDL 1999",
+    "source": "data/raw/music/Hanacpachap.pdf",
+    "status": "manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "hanac:alto:0",
+        "onset_beats": 0,
+        "duration_beats": 3.0,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:1",
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": 1,
+        "beat": 4.0,
+        "end_measure": 1,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:2",
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:3",
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:4",
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 3.0,
+        "end_measure": 2,
+        "pitch_midi": 60,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:5",
+        "onset_beats": 7.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 4.0,
+        "end_measure": 2,
+        "pitch_midi": 60,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:6",
+        "onset_beats": 8.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:7",
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 3.0,
+        "end_measure": 3,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:8",
+        "onset_beats": 12.0,
+        "duration_beats": 3.0,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:9",
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": 4,
+        "beat": 4.0,
+        "end_measure": 4,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:10",
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:11",
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:12",
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 3.0,
+        "end_measure": 5,
+        "pitch_midi": 67,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:13",
+        "onset_beats": 19.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 4.0,
+        "end_measure": 5,
+        "pitch_midi": 67,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:14",
+        "onset_beats": 20.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:15",
+        "onset_beats": 22.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 3.0,
+        "end_measure": 6,
+        "pitch_midi": 65,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:16",
+        "onset_beats": 25.0,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:17",
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:18",
+        "onset_beats": 26.0,
+        "duration_beats": 3.0,
+        "measure": 7,
+        "beat": 3.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:19",
+        "onset_beats": 29.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 2.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:20",
+        "onset_beats": 30.0,
+        "duration_beats": 3.0,
+        "measure": 8,
+        "beat": 3.0,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:21",
+        "onset_beats": 33.0,
+        "duration_beats": 0.5,
+        "measure": 9,
+        "beat": 2.0,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:22",
+        "onset_beats": 33.5,
+        "duration_beats": 0.5,
+        "measure": 9,
+        "beat": 2.5,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:23",
+        "onset_beats": 34.0,
+        "duration_beats": 2.0,
+        "measure": 9,
+        "beat": 3.0,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:24",
+        "onset_beats": 36.0,
+        "duration_beats": 4.0,
+        "measure": 10,
+        "beat": 1,
+        "end_measure": 10,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:alto:25",
+        "onset_beats": 41.0,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.0,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:26",
+        "onset_beats": 41.5,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.5,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:27",
+        "onset_beats": 42.0,
+        "duration_beats": 3.0,
+        "measure": 11,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:28",
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 2.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:29",
+        "onset_beats": 46.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:30",
+        "onset_beats": 47.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 4.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:31",
+        "onset_beats": 48.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 1,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:32",
+        "onset_beats": 50.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 3.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:33",
+        "onset_beats": 53.0,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.0,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:34",
+        "onset_beats": 53.5,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.5,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:35",
+        "onset_beats": 54.0,
+        "duration_beats": 3.0,
+        "measure": 14,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:36",
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 2.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:37",
+        "onset_beats": 58.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:38",
+        "onset_beats": 59.0,
+        "duration_beats": 2.0,
+        "measure": 15,
+        "beat": 4.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:39",
+        "onset_beats": 61.0,
+        "duration_beats": 1.0,
+        "measure": 16,
+        "beat": 2.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:40",
+        "onset_beats": 62.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 3.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:41",
+        "onset_beats": 66.0,
+        "duration_beats": 2.0,
+        "measure": 17,
+        "beat": 3.0,
+        "end_measure": 17,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:42",
+        "onset_beats": 68.0,
+        "duration_beats": 4.0,
+        "measure": 18,
+        "beat": 1,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:43",
+        "onset_beats": 72.0,
+        "duration_beats": 4.0,
+        "measure": 19,
+        "beat": 1,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:alto:44",
+        "onset_beats": 76.0,
+        "duration_beats": 4.0,
+        "measure": 20,
+        "beat": 1,
+        "end_measure": 20,
+        "pitch_midi": null,
+        "page": 2
+      }
+    ],
+    "rests": [
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": 7
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 1.0,
+        "measure": 11
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 1.0,
+        "measure": 14
+      },
+      {
+        "onset_beats": 64.0,
+        "duration_beats": 2.0,
+        "measure": 17
+      }
+    ],
+    "bar_codes": [
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "r1 .5 .5 2",
+      "t1 1 2",
+      "t1 .5 .5 2",
+      "4",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "2 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "t1 1 2",
+      "r2 2",
+      "4",
+      "4",
+      "4"
+    ]
+  },
+  {
+    "id": "hanac:tenor",
+    "song": "Hanacpachap cussicuinin",
+    "voice": "tenor",
+    "date": 1631,
+    "period": "colonial",
+    "edition": "Paco Marmol & Manolo Casaus / CPDL 1999",
+    "source": "data/raw/music/Hanacpachap.pdf",
+    "status": "manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "hanac:tenor:0",
+        "onset_beats": 0,
+        "duration_beats": 3.0,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": 57,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:1",
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": 1,
+        "beat": 4.0,
+        "end_measure": 1,
+        "pitch_midi": 58,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:2",
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": 57,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:3",
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": 57,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:4",
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 3.0,
+        "end_measure": 2,
+        "pitch_midi": 55,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:5",
+        "onset_beats": 7.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 4.0,
+        "end_measure": 2,
+        "pitch_midi": 55,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:6",
+        "onset_beats": 8.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": 60,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:7",
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 3.0,
+        "end_measure": 3,
+        "pitch_midi": 60,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:8",
+        "onset_beats": 12.0,
+        "duration_beats": 3.0,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": 58,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:9",
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": 4,
+        "beat": 4.0,
+        "end_measure": 4,
+        "pitch_midi": 58,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:10",
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": 53,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:11",
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": 53,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:12",
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 3.0,
+        "end_measure": 5,
+        "pitch_midi": 58,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:13",
+        "onset_beats": 19.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 4.0,
+        "end_measure": 5,
+        "pitch_midi": 58,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:14",
+        "onset_beats": 20.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:15",
+        "onset_beats": 22.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 3.0,
+        "end_measure": 6,
+        "pitch_midi": 62,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:16",
+        "onset_beats": 25.0,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:17",
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:18",
+        "onset_beats": 26.0,
+        "duration_beats": 1.0,
+        "measure": 7,
+        "beat": 3.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:19",
+        "onset_beats": 27.0,
+        "duration_beats": 1.0,
+        "measure": 7,
+        "beat": 4.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:20",
+        "onset_beats": 28.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 1,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:21",
+        "onset_beats": 29.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 2.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:22",
+        "onset_beats": 30.0,
+        "duration_beats": 4.0,
+        "measure": 8,
+        "beat": 3.0,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:23",
+        "onset_beats": 34.0,
+        "duration_beats": 2.0,
+        "measure": 9,
+        "beat": 3.0,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:24",
+        "onset_beats": 36.0,
+        "duration_beats": 4.0,
+        "measure": 10,
+        "beat": 1,
+        "end_measure": 10,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:tenor:25",
+        "onset_beats": 41.0,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.0,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:26",
+        "onset_beats": 41.5,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.5,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:27",
+        "onset_beats": 42.0,
+        "duration_beats": 3.0,
+        "measure": 11,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:28",
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 2.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:29",
+        "onset_beats": 46.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:30",
+        "onset_beats": 47.0,
+        "duration_beats": 2.0,
+        "measure": 12,
+        "beat": 4.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:31",
+        "onset_beats": 49.0,
+        "duration_beats": 1.0,
+        "measure": 13,
+        "beat": 2.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:32",
+        "onset_beats": 50.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 3.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:33",
+        "onset_beats": 53.0,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.0,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:34",
+        "onset_beats": 53.5,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.5,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:35",
+        "onset_beats": 54.0,
+        "duration_beats": 3.0,
+        "measure": 14,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:36",
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 2.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:37",
+        "onset_beats": 58.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:38",
+        "onset_beats": 59.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 4.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:39",
+        "onset_beats": 60.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 1,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:40",
+        "onset_beats": 62.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 3.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:41",
+        "onset_beats": 66.0,
+        "duration_beats": 2.0,
+        "measure": 17,
+        "beat": 3.0,
+        "end_measure": 17,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:42",
+        "onset_beats": 68.0,
+        "duration_beats": 3.0,
+        "measure": 18,
+        "beat": 1,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:43",
+        "onset_beats": 71.0,
+        "duration_beats": 1.0,
+        "measure": 18,
+        "beat": 4.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:44",
+        "onset_beats": 72.0,
+        "duration_beats": 2.0,
+        "measure": 19,
+        "beat": 1,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:45",
+        "onset_beats": 74.0,
+        "duration_beats": 1.0,
+        "measure": 19,
+        "beat": 3.0,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:46",
+        "onset_beats": 75.0,
+        "duration_beats": 1.0,
+        "measure": 19,
+        "beat": 4.0,
+        "end_measure": 19,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:tenor:47",
+        "onset_beats": 76.0,
+        "duration_beats": 4.0,
+        "measure": 20,
+        "beat": 1,
+        "end_measure": 20,
+        "pitch_midi": null,
+        "page": 2
+      }
+    ],
+    "rests": [
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": 7
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 1.0,
+        "measure": 11
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 1.0,
+        "measure": 14
+      },
+      {
+        "onset_beats": 64.0,
+        "duration_beats": 2.0,
+        "measure": 17
+      }
+    ],
+    "bar_codes": [
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "r1 .5 .5 1 1",
+      "1 1 2",
+      "t2 2",
+      "4",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "t1 1 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "2 2",
+      "r2 2",
+      "3 1",
+      "2 1 1",
+      "4"
+    ]
+  },
+  {
+    "id": "hanac:bass",
+    "song": "Hanacpachap cussicuinin",
+    "voice": "bass",
+    "date": 1631,
+    "period": "colonial",
+    "edition": "Paco Marmol & Manolo Casaus / CPDL 1999",
+    "source": "data/raw/music/Hanacpachap.pdf",
+    "status": "manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "hanac:bass:0",
+        "onset_beats": 0,
+        "duration_beats": 3.0,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": 50,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:1",
+        "onset_beats": 3.0,
+        "duration_beats": 1.0,
+        "measure": 1,
+        "beat": 4.0,
+        "end_measure": 1,
+        "pitch_midi": 43,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:2",
+        "onset_beats": 4.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": 50,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:3",
+        "onset_beats": 5.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": 50,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:4",
+        "onset_beats": 6.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 3.0,
+        "end_measure": 2,
+        "pitch_midi": 52,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:5",
+        "onset_beats": 7.0,
+        "duration_beats": 1.0,
+        "measure": 2,
+        "beat": 4.0,
+        "end_measure": 2,
+        "pitch_midi": 52,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:6",
+        "onset_beats": 8.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": 53,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:7",
+        "onset_beats": 10.0,
+        "duration_beats": 2.0,
+        "measure": 3,
+        "beat": 3.0,
+        "end_measure": 3,
+        "pitch_midi": 53,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:8",
+        "onset_beats": 12.0,
+        "duration_beats": 3.0,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": 46,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:9",
+        "onset_beats": 15.0,
+        "duration_beats": 1.0,
+        "measure": 4,
+        "beat": 4.0,
+        "end_measure": 4,
+        "pitch_midi": 46,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:10",
+        "onset_beats": 16.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": 45,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:11",
+        "onset_beats": 17.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": 45,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:12",
+        "onset_beats": 18.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 3.0,
+        "end_measure": 5,
+        "pitch_midi": 43,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:13",
+        "onset_beats": 19.0,
+        "duration_beats": 1.0,
+        "measure": 5,
+        "beat": 4.0,
+        "end_measure": 5,
+        "pitch_midi": 43,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:14",
+        "onset_beats": 20.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": 50,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:15",
+        "onset_beats": 22.0,
+        "duration_beats": 2.0,
+        "measure": 6,
+        "beat": 3.0,
+        "end_measure": 6,
+        "pitch_midi": 50,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:16",
+        "onset_beats": 25.0,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:17",
+        "onset_beats": 25.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:18",
+        "onset_beats": 26.0,
+        "duration_beats": 3.0,
+        "measure": 7,
+        "beat": 3.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:19",
+        "onset_beats": 29.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 2.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:20",
+        "onset_beats": 30.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 3.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:21",
+        "onset_beats": 31.0,
+        "duration_beats": 1.0,
+        "measure": 8,
+        "beat": 4.0,
+        "end_measure": 8,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:22",
+        "onset_beats": 32.0,
+        "duration_beats": 4.0,
+        "measure": 9,
+        "beat": 1,
+        "end_measure": 9,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:23",
+        "onset_beats": 36.0,
+        "duration_beats": 4.0,
+        "measure": 10,
+        "beat": 1,
+        "end_measure": 10,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "hanac:bass:24",
+        "onset_beats": 41.0,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.0,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:25",
+        "onset_beats": 41.5,
+        "duration_beats": 0.5,
+        "measure": 11,
+        "beat": 2.5,
+        "end_measure": 11,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:26",
+        "onset_beats": 42.0,
+        "duration_beats": 3.0,
+        "measure": 11,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:27",
+        "onset_beats": 45.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 2.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:28",
+        "onset_beats": 46.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 3.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:29",
+        "onset_beats": 47.0,
+        "duration_beats": 1.0,
+        "measure": 12,
+        "beat": 4.0,
+        "end_measure": 12,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:30",
+        "onset_beats": 48.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 1,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:31",
+        "onset_beats": 50.0,
+        "duration_beats": 2.0,
+        "measure": 13,
+        "beat": 3.0,
+        "end_measure": 13,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:32",
+        "onset_beats": 53.0,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.0,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:33",
+        "onset_beats": 53.5,
+        "duration_beats": 0.5,
+        "measure": 14,
+        "beat": 2.5,
+        "end_measure": 14,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:34",
+        "onset_beats": 54.0,
+        "duration_beats": 3.0,
+        "measure": 14,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:35",
+        "onset_beats": 57.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 2.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:36",
+        "onset_beats": 58.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 3.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:37",
+        "onset_beats": 59.0,
+        "duration_beats": 1.0,
+        "measure": 15,
+        "beat": 4.0,
+        "end_measure": 15,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:38",
+        "onset_beats": 60.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 1,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:39",
+        "onset_beats": 62.0,
+        "duration_beats": 2.0,
+        "measure": 16,
+        "beat": 3.0,
+        "end_measure": 16,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:40",
+        "onset_beats": 66.0,
+        "duration_beats": 3.0,
+        "measure": 17,
+        "beat": 3.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:41",
+        "onset_beats": 69.0,
+        "duration_beats": 1.0,
+        "measure": 18,
+        "beat": 2.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:42",
+        "onset_beats": 70.0,
+        "duration_beats": 1.0,
+        "measure": 18,
+        "beat": 3.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:43",
+        "onset_beats": 71.0,
+        "duration_beats": 1.0,
+        "measure": 18,
+        "beat": 4.0,
+        "end_measure": 18,
+        "pitch_midi": null,
+        "page": 2
+      },
+      {
+        "id": "hanac:bass:44",
+        "onset_beats": 72.0,
+        "duration_beats": 8.0,
+        "measure": 19,
+        "beat": 1,
+        "end_measure": 20,
+        "pitch_midi": null,
+        "page": 2
+      }
+    ],
+    "rests": [
+      {
+        "onset_beats": 24.0,
+        "duration_beats": 1.0,
+        "measure": 7
+      },
+      {
+        "onset_beats": 40.0,
+        "duration_beats": 1.0,
+        "measure": 11
+      },
+      {
+        "onset_beats": 52.0,
+        "duration_beats": 1.0,
+        "measure": 14
+      },
+      {
+        "onset_beats": 64.0,
+        "duration_beats": 2.0,
+        "measure": 17
+      }
+    ],
+    "bar_codes": [
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "3 1",
+      "1 1 1 1",
+      "2 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "4",
+      "4",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "2 2",
+      "r1 .5 .5 2",
+      "t1 1 1 1",
+      "2 2",
+      "r2 2",
+      "t1 1 1 1",
+      "4",
+      "t4"
+    ]
+  },
+  {
+    "id": "tupamaro_E188:violin",
+    "song": "El Tupamaro",
+    "voice": "violin",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "folio": "E188",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "tupamaro_E188:violin:0",
+        "onset_beats": 0,
+        "duration_beats": 0.25,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:1",
+        "onset_beats": 0.25,
+        "duration_beats": 0.75,
+        "measure": 1,
+        "beat": 1.25,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:2",
+        "onset_beats": 1.0,
+        "duration_beats": 0.25,
+        "measure": 1,
+        "beat": 2.0,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:3",
+        "onset_beats": 1.25,
+        "duration_beats": 0.75,
+        "measure": 1,
+        "beat": 2.25,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:4",
+        "onset_beats": 2,
+        "duration_beats": 0.25,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:5",
+        "onset_beats": 2.25,
+        "duration_beats": 0.25,
+        "measure": 2,
+        "beat": 1.25,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:6",
+        "onset_beats": 2.5,
+        "duration_beats": 0.25,
+        "measure": 2,
+        "beat": 1.5,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:7",
+        "onset_beats": 2.75,
+        "duration_beats": 0.25,
+        "measure": 2,
+        "beat": 1.75,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:8",
+        "onset_beats": 3.0,
+        "duration_beats": 1,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:9",
+        "onset_beats": 4,
+        "duration_beats": 0.25,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:10",
+        "onset_beats": 4.25,
+        "duration_beats": 0.75,
+        "measure": 3,
+        "beat": 1.25,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:11",
+        "onset_beats": 5.0,
+        "duration_beats": 0.25,
+        "measure": 3,
+        "beat": 2.0,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:12",
+        "onset_beats": 5.25,
+        "duration_beats": 0.75,
+        "measure": 3,
+        "beat": 2.25,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:13",
+        "onset_beats": 6,
+        "duration_beats": 0.25,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:14",
+        "onset_beats": 6.25,
+        "duration_beats": 0.25,
+        "measure": 4,
+        "beat": 1.25,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:15",
+        "onset_beats": 6.5,
+        "duration_beats": 0.25,
+        "measure": 4,
+        "beat": 1.5,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:16",
+        "onset_beats": 6.75,
+        "duration_beats": 0.25,
+        "measure": 4,
+        "beat": 1.75,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:17",
+        "onset_beats": 7.0,
+        "duration_beats": 1,
+        "measure": 4,
+        "beat": 2.0,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:18",
+        "onset_beats": 8,
+        "duration_beats": 0.25,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:19",
+        "onset_beats": 8.25,
+        "duration_beats": 0.75,
+        "measure": 5,
+        "beat": 1.25,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:20",
+        "onset_beats": 9.0,
+        "duration_beats": 0.25,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:21",
+        "onset_beats": 9.25,
+        "duration_beats": 0.75,
+        "measure": 5,
+        "beat": 2.25,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:22",
+        "onset_beats": 10,
+        "duration_beats": 0.25,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:23",
+        "onset_beats": 10.25,
+        "duration_beats": 0.25,
+        "measure": 6,
+        "beat": 1.25,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:24",
+        "onset_beats": 10.5,
+        "duration_beats": 0.25,
+        "measure": 6,
+        "beat": 1.5,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:25",
+        "onset_beats": 10.75,
+        "duration_beats": 0.25,
+        "measure": 6,
+        "beat": 1.75,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:26",
+        "onset_beats": 11.0,
+        "duration_beats": 1,
+        "measure": 6,
+        "beat": 2.0,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:27",
+        "onset_beats": 12,
+        "duration_beats": 0.25,
+        "measure": 7,
+        "beat": 1,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:28",
+        "onset_beats": 12.25,
+        "duration_beats": 0.75,
+        "measure": 7,
+        "beat": 1.25,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:29",
+        "onset_beats": 13.0,
+        "duration_beats": 0.25,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:violin:30",
+        "onset_beats": 13.25,
+        "duration_beats": 0.75,
+        "measure": 7,
+        "beat": 2.25,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      }
+    ],
+    "rests": []
+  },
+  {
+    "id": "tupamaro_E188:bass",
+    "song": "El Tupamaro",
+    "voice": "bass",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "folio": "E188",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "tupamaro_E188:bass:0",
+        "onset_beats": 0,
+        "duration_beats": 1,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:1",
+        "onset_beats": 1,
+        "duration_beats": 1,
+        "measure": 1,
+        "beat": 2,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:2",
+        "onset_beats": 2,
+        "duration_beats": 1,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:3",
+        "onset_beats": 3,
+        "duration_beats": 1,
+        "measure": 2,
+        "beat": 2,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:4",
+        "onset_beats": 4,
+        "duration_beats": 1,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:5",
+        "onset_beats": 5,
+        "duration_beats": 1,
+        "measure": 3,
+        "beat": 2,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:6",
+        "onset_beats": 6,
+        "duration_beats": 1,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:7",
+        "onset_beats": 7,
+        "duration_beats": 1,
+        "measure": 4,
+        "beat": 2,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:8",
+        "onset_beats": 8,
+        "duration_beats": 1,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:9",
+        "onset_beats": 9,
+        "duration_beats": 1,
+        "measure": 5,
+        "beat": 2,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:10",
+        "onset_beats": 10,
+        "duration_beats": 1,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:11",
+        "onset_beats": 11,
+        "duration_beats": 1,
+        "measure": 6,
+        "beat": 2,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:12",
+        "onset_beats": 12,
+        "duration_beats": 1,
+        "measure": 7,
+        "beat": 1,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tupamaro_E188:bass:13",
+        "onset_beats": 13,
+        "duration_beats": 1,
+        "measure": 7,
+        "beat": 2,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      }
+    ],
+    "rests": []
+  },
+  {
+    "id": "tupamaro_E188:voice",
+    "song": "El Tupamaro",
+    "voice": "voice",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "folio": "E188",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [],
+    "rests": [
+      {
+        "onset_beats": 0,
+        "duration_beats": 14,
+        "measure": 1
+      }
+    ]
+  },
+  {
+    "id": "tuppamaro_E191b:violin",
+    "song": "El Tuppamaro",
+    "voice": "violin",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "folio": "E191(b)",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "tuppamaro_E191b:violin:0",
+        "onset_beats": 0,
+        "duration_beats": 0.75,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:1",
+        "onset_beats": 0.75,
+        "duration_beats": 0.25,
+        "measure": 1,
+        "beat": 1.75,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:2",
+        "onset_beats": 1.0,
+        "duration_beats": 0.3333333333333333,
+        "measure": 1,
+        "beat": 2.0,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:3",
+        "onset_beats": 1.3333333333333333,
+        "duration_beats": 0.3333333333333333,
+        "measure": 1,
+        "beat": 2.333333333333333,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:4",
+        "onset_beats": 1.6666666666666665,
+        "duration_beats": 0.3333333333333333,
+        "measure": 1,
+        "beat": 2.6666666666666665,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:5",
+        "onset_beats": 2,
+        "duration_beats": 0.75,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:6",
+        "onset_beats": 2.75,
+        "duration_beats": 0.25,
+        "measure": 2,
+        "beat": 1.75,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:7",
+        "onset_beats": 3.0,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:8",
+        "onset_beats": 3.5,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 2.5,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:9",
+        "onset_beats": 4,
+        "duration_beats": 0.75,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:10",
+        "onset_beats": 4.75,
+        "duration_beats": 0.25,
+        "measure": 3,
+        "beat": 1.75,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:11",
+        "onset_beats": 5.0,
+        "duration_beats": 0.3333333333333333,
+        "measure": 3,
+        "beat": 2.0,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:12",
+        "onset_beats": 5.333333333333333,
+        "duration_beats": 0.3333333333333333,
+        "measure": 3,
+        "beat": 2.333333333333333,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:13",
+        "onset_beats": 5.666666666666666,
+        "duration_beats": 0.3333333333333333,
+        "measure": 3,
+        "beat": 2.6666666666666665,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:14",
+        "onset_beats": 6,
+        "duration_beats": 0.75,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:15",
+        "onset_beats": 6.75,
+        "duration_beats": 0.25,
+        "measure": 4,
+        "beat": 1.75,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:16",
+        "onset_beats": 7.0,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 2.0,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:17",
+        "onset_beats": 7.5,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 2.5,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:18",
+        "onset_beats": 8,
+        "duration_beats": 0.75,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:19",
+        "onset_beats": 8.75,
+        "duration_beats": 0.25,
+        "measure": 5,
+        "beat": 1.75,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:20",
+        "onset_beats": 9.0,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:21",
+        "onset_beats": 9.5,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 2.5,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:22",
+        "onset_beats": 10,
+        "duration_beats": 0.75,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:23",
+        "onset_beats": 10.75,
+        "duration_beats": 0.25,
+        "measure": 6,
+        "beat": 1.75,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:24",
+        "onset_beats": 11.0,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 2.0,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:25",
+        "onset_beats": 11.5,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 2.5,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:26",
+        "onset_beats": 12,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 1,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:27",
+        "onset_beats": 12.5,
+        "duration_beats": 0.25,
+        "measure": 7,
+        "beat": 1.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:28",
+        "onset_beats": 12.75,
+        "duration_beats": 0.25,
+        "measure": 7,
+        "beat": 1.75,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:29",
+        "onset_beats": 13.0,
+        "duration_beats": 0.75,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:violin:30",
+        "onset_beats": 13.75,
+        "duration_beats": 0.25,
+        "measure": 7,
+        "beat": 2.75,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      }
+    ],
+    "rests": []
+  },
+  {
+    "id": "tuppamaro_E191b:bass",
+    "song": "El Tuppamaro",
+    "voice": "bass",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "folio": "E191(b)",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [
+      {
+        "id": "tuppamaro_E191b:bass:0",
+        "onset_beats": 0,
+        "duration_beats": 0.5,
+        "measure": 1,
+        "beat": 1,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:1",
+        "onset_beats": 0.5,
+        "duration_beats": 0.5,
+        "measure": 1,
+        "beat": 1.5,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:2",
+        "onset_beats": 1.0,
+        "duration_beats": 0.5,
+        "measure": 1,
+        "beat": 2.0,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:3",
+        "onset_beats": 1.5,
+        "duration_beats": 0.5,
+        "measure": 1,
+        "beat": 2.5,
+        "end_measure": 1,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:4",
+        "onset_beats": 2,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 1,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:5",
+        "onset_beats": 2.5,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 1.5,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:6",
+        "onset_beats": 3.0,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 2.0,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:7",
+        "onset_beats": 3.5,
+        "duration_beats": 0.5,
+        "measure": 2,
+        "beat": 2.5,
+        "end_measure": 2,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:8",
+        "onset_beats": 4,
+        "duration_beats": 0.5,
+        "measure": 3,
+        "beat": 1,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:9",
+        "onset_beats": 4.5,
+        "duration_beats": 0.5,
+        "measure": 3,
+        "beat": 1.5,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:10",
+        "onset_beats": 5.0,
+        "duration_beats": 0.5,
+        "measure": 3,
+        "beat": 2.0,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:11",
+        "onset_beats": 5.5,
+        "duration_beats": 0.5,
+        "measure": 3,
+        "beat": 2.5,
+        "end_measure": 3,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:12",
+        "onset_beats": 6,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 1,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:13",
+        "onset_beats": 6.5,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 1.5,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:14",
+        "onset_beats": 7.0,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 2.0,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:15",
+        "onset_beats": 7.5,
+        "duration_beats": 0.5,
+        "measure": 4,
+        "beat": 2.5,
+        "end_measure": 4,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:16",
+        "onset_beats": 8,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 1,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:17",
+        "onset_beats": 8.5,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 1.5,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:18",
+        "onset_beats": 9.0,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 2.0,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:19",
+        "onset_beats": 9.5,
+        "duration_beats": 0.5,
+        "measure": 5,
+        "beat": 2.5,
+        "end_measure": 5,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:20",
+        "onset_beats": 10,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 1,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:21",
+        "onset_beats": 10.5,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 1.5,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:22",
+        "onset_beats": 11.0,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 2.0,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:23",
+        "onset_beats": 11.5,
+        "duration_beats": 0.5,
+        "measure": 6,
+        "beat": 2.5,
+        "end_measure": 6,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:24",
+        "onset_beats": 12,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 1,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:25",
+        "onset_beats": 12.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 1.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:26",
+        "onset_beats": 13.0,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.0,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      },
+      {
+        "id": "tuppamaro_E191b:bass:27",
+        "onset_beats": 13.5,
+        "duration_beats": 0.5,
+        "measure": 7,
+        "beat": 2.5,
+        "end_measure": 7,
+        "pitch_midi": null,
+        "page": 1
+      }
+    ],
+    "rests": []
+  },
+  {
+    "id": "tuppamaro_E191b:voice",
+    "song": "El Tuppamaro",
+    "voice": "voice",
+    "date": "1782\u20131785",
+    "period": "colonial",
+    "edition": "Tiziana Palmiero, Revista Musical Chilena 65(216), 2011, example 1 or 2",
+    "source": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "folio": "E191(b)",
+    "status": "opening_measures_1_to_7_only; manual_visual_transcription_single_pass_requires_independent_review",
+    "events": [],
+    "rests": [
+      {
+        "onset_beats": 0,
+        "duration_beats": 14,
+        "measure": 1
+      }
+    ]
+  }
+]

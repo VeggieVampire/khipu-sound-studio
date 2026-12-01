@@ -1,0 +1,674 @@
+
+<!DOCTYPE html>
+<html lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="quarto-1.0.38" name="generator"/>
+  <meta content="width=device-width, initial-scale=1.0, user-scalable=yes" name="viewport"/>
+  <script async="" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+  <script>
+   MathJax = {
+    tex: {
+      inlineMath: [
+        ['$', '$'],
+        ['\\(', '\\)']
+      ]
+    }
+  };
+  </script>
+	<title>
+   KH0323
+  </title>
+  <style>
+   code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+
+    .section_title {
+        font-family:  'et-book', 'Gill Sans', 'Tahoma', 'Verdana', 'Lucida Grande', 'Helvetica', 'Arial', sans-serif;
+        font-size: 16pt;
+        font-style:bold;
+        text-align:left;
+        margin-top:20px;
+        margin-bottom:10px;
+        padding-left:40px;
+        border-top:1px solid black;
+        border-right:1px solid black;
+        border-left:1px solid black;
+        border-bottom:4px solid black;
+        font-variant:small-caps;
+        background-color: #FFFFE0;
+        }
+
+    .info_block {
+        border-top:1px solid #999999;
+        border-bottom:4px solid black;
+    }
+
+    #info_block_table td {
+        /* Reset all borders */
+        border: none;
+        /* Set only top and bottom borders */
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+    }
+        
+    #khipu_notes {
+        font-family: 'et-book', 'Tahoma', 'Verdana', 'Lucida Grande', 'Helvetica', 'Arial',  'et-book', 'Gill Sans',  sans-serif;
+        font-size: 11pt;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f2f2f2;
+    }
+    .td_asch, .th_asch {
+        text-align:left;
+        padding-left:10px;
+        padding-top:5px;
+        padding-bottom:5px;
+        padding-right:5px;
+    border: 1px solid black;
+    }
+
+    .table_asch {
+        margin-left:30px;
+        margin-top:5px;
+        margin-bottom:5px;
+        width: 950px;
+        border-collapse: collapse;
+        border: 1px solid black;
+    }
+
+    .khipu {
+        width:17122px;
+        height:3837px;
+    }
+    .tall_gigantic_image_column {
+        float: left;
+        display: block; 
+        width: 17122px;
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+    }
+    .tall_gigantic_image_row {
+        float: left;
+        display: block; 
+        margin: 0px;
+        padding: 0px;
+        border: 0px;
+    }
+    .tall_gigantic_image_column::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+    .wide_gigantic_image_column {
+        float: left;
+        padding: 0px;
+    }
+    .wide_gigantic_image_row {
+        float: left;
+        width: 17122px;
+        height:3837px; 
+    }
+    .wide_gigantic_image_row::after {
+        content: "";
+        clear: both;
+        display: table;
+    }
+  </style>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-nav/quarto-nav.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-nav/headroom.min.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/clipboard/clipboard.min.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-search/autocomplete.umd.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-search/fuse.min.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-search/quarto-search.js">
+  </script>
+  <meta content="../../" name="quarto:offset"/>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-html/quarto.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-html/popper.min.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-html/tippy.umd.min.js">
+  </script>
+  <script src="https://www.khipufieldguide.com/site_libs/quarto-html/anchor.min.js">
+  </script>
+  <link href="https://www.khipufieldguide.com/site_libs/quarto-html/tippy.css" rel="stylesheet"/>
+  <link href="https://www.khipufieldguide.com/site_libs/quarto-html/quarto-syntax-highlighting.css" id="quarto-text-highlighting-styles" rel="stylesheet"/>
+  <script src="https://www.khipufieldguide.com/site_libs/bootstrap/bootstrap.min.js">
+  </script>
+  <link href="https://www.khipufieldguide.com/site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet"/>
+  <link data-mode="light" href="https://www.khipufieldguide.com/site_libs/bootstrap/bootstrap.min.css" id="quarto-bootstrap" rel="stylesheet"/>
+  <script id="quarto-search-options" type="application/json">
+   {
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 20,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit"
+  }
+}
+  </script>
+  <link href="https://www.khipufieldguide.com/styles.css" rel="stylesheet"/>
+ </head>
+ <body class="nav-sidebar docked fullcontent">
+  <div id="quarto-search-results">
+  </div>
+  <header class="headroom fixed-top" id="quarto-header">
+   <nav aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" class="quarto-secondary-nav" data-bs-target="#quarto-sidebar" data-bs-toggle="collapse" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+    <div class="container-fluid d-flex justify-content-between">
+     <h1 class="quarto-secondary-nav-title">
+      <strong>
+       <b>KH0323</b><span style="font-size:.75em;"> <b>(UR087)</b></span>
+      </strong>
+     </h1>
+     <button aria-label="Show secondary navigation" class="quarto-btn-toggle btn" type="button">
+      <i class="bi bi-chevron-right">
+      </i>
+     </button>
+    </div>
+   </nav>
+  </header>
+  <!-- content -->
+  <div class="quarto-container page-columns page-rows-contents page-layout-article" id="quarto-content">
+   <!-- sidebar -->
+   <nav class="sidebar collapse sidebar-navigation docked overflow-auto" id="quarto-sidebar">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+     <a class="sidebar-logo-link" href="../../../../">
+      <img alt="" class="sidebar-logo py-0 d-lg-inline d-none" src="https://www.khipufieldguide.com/images/khipu_field_guide_logo.jpg" width="96"/>
+     </a>
+    </div>
+    <div class="sidebar-menu-container">
+     <ul class="list-unstyled mt-1">
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-1" data-bs-toggle="collapse">
+         <strong>
+          Home
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-1" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-1">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/index.html">
+           Table of Contents
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-1" data-bs-toggle="collapse">
+         <strong>
+          Sketchbook Search
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-1" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-1">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/sketchbook/index.html">
+           🔎︎  Search Khipu by Name
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/sketchbook/index_imagequilt_by_name.html">
+           🔎︎ Search Khipu by Image
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+          <div class="sidebar-item-container"> 
+          <a href="https://www.khipufieldguide.com/sketchbook/index_by_map.html" class="sidebar-item-text sidebar-link">
+         <span class="menu-text">🔎︎ Search Khipu by Location</span></a>
+          </div>
+        </li>           
+      </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-2" data-bs-toggle="collapse">
+         <strong>
+          Introduction
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-2" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-2">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/Introduction.html">
+           Introduction
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/KhipuDecipherment.html">
+           Khipu Decipherment
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/KhipuSigns.html">
+           Khipu Signs &amp; Schematics
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-3" data-bs-toggle="collapse">
+         <strong>
+          NoteBook
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-3" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-3">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/fieldmarks/browser/index.html">
+           🔎︎ Fieldmark Browser
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/fieldmarks/index.html">
+           🔎︎ Ascher Sum Browser
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/analyses/khipu_fieldmarks.html">
+           Khipu Fieldmarks
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/analyses/statistical_overview.html">
+           Statistical Fieldmarks
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html">
+           Relational Fieldmarks
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html">
+           Analytical Fieldmarks
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/analyses/conclusions.html">
+           Current Conclusions
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/notebook/appendix/index.html">
+           Appendices
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-4" data-bs-toggle="collapse">
+         <strong>
+          TextosBook
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-4" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-4">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/textosbook/index.html">
+           Paper Khipu
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-5" data-bs-toggle="collapse">
+         <strong>
+          Databook
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-5" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-5">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/databook/DatabaseBuild.html">
+           The KFG Database
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/databook/KFGExcelSpecification.html">
+           KFG Excel Specification
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/databook/ReadingKhipu.html">
+           Reading a Khipu
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/databook/KhipuDataVisualization.html">
+           Khipu Data Visualization
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/databook/MethodsTools.html">
+           Methods &amp; Tools
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-7" data-bs-toggle="collapse">
+         <strong>
+          Learn More
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-7" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-6">
+        <li class="sidebar-item">
+          <div class="sidebar-item-container">
+           <a class="sidebar-item-text sidebar-link" href="https://khipufieldguide.ghost.io/">
+            The KhipuFieldGuide Blog
+           </a>
+          </div>
+         </li>
+         <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/bibliography/by_article_bibliography.html">
+           Bibliography
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+      <li class="sidebar-item sidebar-item-section">
+       <div class="sidebar-item-container">
+        <a aria-expanded="true" class="sidebar-item-text sidebar-link text-start" data-bs-target="#quarto-sidebar-section-6" data-bs-toggle="collapse">
+         <strong>
+          About the KFG
+         </strong>
+        </a>
+        <a aria-expanded="true" class="sidebar-item-toggle text-start" data-bs-target="#quarto-sidebar-section-6" data-bs-toggle="collapse">
+         <i class="bi bi-chevron-right ms-2">
+         </i>
+        </a>
+       </div>
+       <ul class="collapse list-unstyled sidebar-section depth1 show" id="quarto-sidebar-section-5">
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/About.html#the-khipu-field-guide-team">
+           The FieldGuide Affiliates
+          </a>
+         </div>
+        </li>
+        <li class="sidebar-item">
+         <div class="sidebar-item-container">
+          <a class="sidebar-item-text sidebar-link" href="https://www.khipufieldguide.com/guidebook/KFG_History.html">
+           Project Phases
+          </a>
+         </div>
+        </li>
+       </ul>
+      </li>
+     </ul>
+    </div>
+   </nav>
+   <!-- margin-sidebar -->
+ <!-- main -->
+   <main class="content page-columns page-full" id="quarto-document-content">
+    <header class="quarto-title-block default" id="title-block-header">
+     <div class="quarto-title">
+      <h1 class="title d-none d-lg-block">
+       <strong>
+        <b>KH0323</b><span style="font-size:.75em;"> <b>(UR087)</b></span>
+       </strong>
+      </h1>
+     </div>
+     <div class="quarto-title-meta">
+     </div>
+    </header>
+    <link href="https://www.khipufieldguide.com/css/tufte_fonts.css" rel="stylesheet" type="text/css"/>
+    <p>
+     <table id="info_block_table" class="info_block" width="100%">
+      <tr>
+       <td style="vertical-align:top;padding-top:20px;padding-bottom:20px;font-size:.8em;" width="40%">
+        <span style="color:#999;">Aliases:</span> UR087 <br/>
+        <span style="color:#999;">
+         Contributors:
+        </span>
+        Carrie Brezine
+        <br/>
+        <span style="color:#999;">
+         Museum:
+        </span>
+        Museo Temple Radicati, Lima, Peru
+        <br/>
+        <span style="color:#999;">
+         Museum Number:
+        </span>
+        6
+        <br/>
+        <span style="color:#999;">
+         Provenance:
+        </span>
+        Santa
+        <br/>
+        <span style="color:#999;">
+         Region:
+        </span>
+        Unknown
+       </td>
+       <td style="vertical-align:top;padding-top:20px;padding-bottom:20px;font-size:.8em;">
+        <span style="color:#999;"># of Groups & Cords:</span> 56 Groups, 370 Cords -  (293p, 13t, 64s)<br/><span style="color:#999;"># of Ascher Cord Colors:</span> 23<br/><span style="color:#999;">Similar Khipu:</span>&nbsp;&nbsp;<a href="https://www.khipufieldguide.com/sketchbook/khipus/KH0060/html/KH0060_sketch.html">Previous (KH0060)</a>&nbsp;&nbsp;<a href="https://www.khipufieldguide.com/sketchbook/khipus/KH0447/html/KH0447_sketch.html">Next (KH0447)</a><br/><span style="color:#999;">Catalog:</span> <a href="https://www.khipufieldguide.com/catalog/KH0323.html">KH0323</a><br/><span style="color:#999;">Khipu Notes:</span> <a href="#khipu_notes"><b>Khipu Notes</b></a><br/>
+       </td>
+      </tr>
+     </table>
+    </p>
+    <div class="column-screen-right">
+     Use ⌘ + or ⌘ – to Zoom In or Out
+     <br/>
+     <div class=khipu><div class="wide_gigantic_image_row">
+<div class="wide_gigantic_image_column"><img src="../images/khipu/KH0323_00.jpg" style="width:4498px; height:3837px; "></div>
+<div class="wide_gigantic_image_column"><img src="../images/khipu/KH0323_01.jpg" style="width:4498px; height:3837px; "></div>
+<div class="wide_gigantic_image_column"><img src="../images/khipu/KH0323_02.jpg" style="width:4498px; height:3837px; "></div>
+<div class="wide_gigantic_image_column"><img src="../images/khipu/KH0323_03.jpg" style="width:3633px; height:3837px; "></div>
+</div>
+    </div>
+    <p class="section_title">
+     Khipu Notes
+    </p>
+    <p id="khipu_notes">
+     <div style="line-height:20pt;font-size:14pt;">  
+This khipu is part of a set (<a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0323/html/KH0323_sketch.html">KH0323</a>, <a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0324/html/KH0324_sketch.html">KH0324</a>, <a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0325/html/KH0325_sketch.html">KH0325</a>, <a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0326/html/KH0326_sketch.html">KH0326</a>, <a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0327/html/KH0327_sketch.html">KH0327</a>, <a target="_blank" href="https://www.khipufieldguide.com/sketchbook/khipus/KH0328/html/KH0328_sketch.html">KH0328</a>) that were analyzed by Manual Medrano in his article <a href="https://read.dukeupress.edu/ethnohistory/article-abstract/65/1/1/133085/Toward-the-Decipherment-of-a-Set-of-Mid-Colonial?redirectedFrom=fulltext">Toward the Decipherment of a Set of Mid-Colonial Khipus from the Santa Valley, Coastal Peru</a>.<br/><br/>
+
+1. Top cords.  Top cords are fastened through the pendant attachments (diagram on field notes).  The doubled end of the top cord is passed through the half-hitches of the pendants; the free end of the top cord is then passed through its doubled end.  In the final configuration, the doubled end of the top cord may be pointing towards the left  (dbld end went through from L to R) or right (dbld end went through from R to L).  These are designated, respectively, R and L, the R to be distinguished from the R meaning recto. <br/>
+2.  Markers.  Markers on this khipu are short lengths of cotton cord, same construction as pendants, attached the same way as pendants, but pointing upwards in the same direction as the top cords.</br></div>
+    </p>
+   </main>
+   <!-- /main -->
+     <script id="quarto-html-after-body" type="application/javascript">
+    window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const clipboard = new window.ClipboardJS('.code-copy-button', {
+    target: function(trigger) {
+      return trigger.previousElementSibling;
+    }
+  });
+  clipboard.on('success', function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    setTimeout(function() {
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  });
+  function tippyHover(el, contentFn) {
+    const config = {
+      allowHTML: true,
+      content: contentFn,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start'
+    };
+    window.tippy(el, config);
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      let href = ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      return note.innerHTML;
+    });
+  }
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const cites = ref.parentNode.getAttribute('data-cites').split(' ');
+    tippyHover(ref, function() {
+      var popup = window.document.createElement('div');
+      cites.forEach(function(cite) {
+        var citeDiv = window.document.createElement('div');
+        citeDiv.classList.add('hanging-indent');
+        citeDiv.classList.add('csl-entry');
+        var biblioDiv = window.document.getElementById('ref-' + cite);
+        if (biblioDiv) {
+          citeDiv.innerHTML = biblioDiv.innerHTML;
+        }
+        popup.appendChild(citeDiv);
+      });
+      return popup.innerHTML;
+    });
+  }
+});
+   </script>
+  </div>
+  <!-- /content -->
+ </body>
+</html>
