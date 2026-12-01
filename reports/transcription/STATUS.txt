@@ -62,3 +62,9 @@ noteheads and4 grace notes. See E191b/REPORT.txt and validation.json.
 Both inventories remain provisional where source readings are flagged.
 Expanded candidates and explicit unsuccessful cords: tupamaro_comparisons/.
 The other18 codex works are still untranscribed in these owned outputs.
+
+UPDATE — strict E188 search v1
+Read E188_search_v1/REPORT.txt before consuming inventory candidates.
+Strict export: data/transcriptions/search_v1/E188/. Seven joint runs>=4 contain
+59 events. Primary source mapping corrected;156 durations and17 accidentals remain
+unresolved. No previous uncertain reading was promoted without evidence.

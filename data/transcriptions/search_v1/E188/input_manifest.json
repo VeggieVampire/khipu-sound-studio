@@ -1,0 +1,53 @@
+[
+  {
+    "path": "data/transcriptions/E188_complete/events.json",
+    "sha256": "a111d463856a4a34a63e02ecfc0c1ec25ae82c0845be896844a04ee3891fdb8b",
+    "bytes": 737332,
+    "sha256_lf_normalized": "44e3fb8c73063d2107ce860997d0904b40acbc8b2ebd53cbf7399f9fa53576ed",
+    "text_hash_policy": "Exact snapshot byte hash plus LF-canonical hash for Git checkout line-ending portability."
+  },
+  {
+    "path": "data/transcriptions/source_manifest.json",
+    "sha256": "e825afc06ad6be80305bf96d5db94d3a94e14d6543f61bb74ac5f0e860182394",
+    "bytes": 2604,
+    "sha256_lf_normalized": "f300f408cb11dd5d7785d2fbe8e300ac62315ae594fd3d67e41eea2a55597b94",
+    "text_hash_policy": "Exact snapshot byte hash plus LF-canonical hash for Git checkout line-ending portability."
+  },
+  {
+    "path": "data/transcriptions/export_E188_search.py",
+    "sha256": "f3df454f48b5dac7b280149d768cd3fd7adc07589d0354a9daf75a548c5896c8",
+    "bytes": 9528,
+    "sha256_lf_normalized": "f3df454f48b5dac7b280149d768cd3fd7adc07589d0354a9daf75a548c5896c8",
+    "text_hash_policy": "Exact snapshot byte hash plus LF-canonical hash for Git checkout line-ending portability."
+  },
+  {
+    "path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "sha256": "7b5247bc5d8a2df3bd671ce1cd6a3bbafc6ae7123182a124db49e0861bbff446",
+    "bytes": 226447
+  },
+  {
+    "path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "sha256": "9afdd3659db3e2cad9af7c1cddb7cdb4dbb89a324dc2314302d996c757ab6e3e",
+    "bytes": 139535
+  },
+  {
+    "path": "reports/transcription/source_regions/E188_primary_later_system1_review.png",
+    "sha256": "23e848fc118fbfee1d26629384e83a15952982bb900fd0385dbaeca239abc45e",
+    "bytes": 509002
+  },
+  {
+    "path": "reports/transcription/source_regions/E188_primary_early_system2_review.png",
+    "sha256": "8f4752b1a243540b84c95c4430067101a491d97ecf8f71da3c7d0aa7c5af3c85",
+    "bytes": 450127
+  },
+  {
+    "path": "reports/transcription/source_regions/E188_primary_m13_16.png",
+    "sha256": "e365b4bfd17e80497bd27de5680fb57dc13a44f66a1ae6410c737f377404f749",
+    "bytes": 680994
+  },
+  {
+    "path": "reports/transcription/source_regions/E188_primary_final_bars.png",
+    "sha256": "493db0660ecfe8dbeb21cf112e9c4977f6fa3f69ee00fb57f5afda7b7c3e449d",
+    "bytes": 864944
+  }
+]

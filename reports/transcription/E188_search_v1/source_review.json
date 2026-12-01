@@ -1,0 +1,69 @@
+{
+  "review_pass": "E188 bounded primary-image review, 2026-12-01",
+  "source_system_boundary_correction": {
+    "previous": [
+      [
+        1,
+        16
+      ],
+      [
+        17,
+        25
+      ],
+      [
+        26,
+        33
+      ]
+    ],
+    "reviewed": [
+      [
+        1,
+        15
+      ],
+      [
+        16,
+        24
+      ],
+      [
+        25,
+        33
+      ]
+    ],
+    "evidence": "Primary first system ends at modern m15; second starts with E5-D#5-C#5-D#5 (m16). Third starts E5-D5-E5-F#5 (m25). Barline count 15+9+9=33.",
+    "affected": "Primary system/order fields for m16,m17\u201325,m26\u201333 corrected; pitches and candidate durations unchanged."
+  },
+  "triplet_review": {
+    "primary_explicit_violin_bars": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      19
+    ],
+    "primary_explicit_bass_bars": [
+      10
+    ],
+    "changed_from_c805e76": [
+      "E188:violin:m18:e2",
+      "E188:violin:m18:e3",
+      "E188:violin:m18:e4"
+    ],
+    "decision": "Edition numeral evidence does not establish an independently visible primary numeral at m18. Downgraded its three eighth notes to candidate timing. Original153 unresolved duration events remain unresolved; total156.",
+    "resolved_prior_flagged_events": 0
+  },
+  "accidental_review": {
+    "unresolved_noteheads": 17,
+    "resolved_noteheads": 0,
+    "decision": "Primary sharp/natural glyph forms remain insufficiently secure at available resolution. Secondary sharps retained only in alternatives. No guessed promotion."
+  },
+  "scope": "Single-transcriber bounded image review; not independent expert adjudication. No changes to decoding or khipu data.",
+  "inspection_images": [
+    "reports/transcription/source_regions/E188_primary_later_system1_review.png",
+    "reports/transcription/source_regions/E188_primary_early_system2_review.png",
+    "reports/transcription/source_regions/E188_primary_m13_16.png",
+    "reports/transcription/source_regions/E188_primary_final_bars.png"
+  ]
+}

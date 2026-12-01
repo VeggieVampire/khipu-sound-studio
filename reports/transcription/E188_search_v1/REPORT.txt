@@ -1,0 +1,36 @@
+Strict E188 search checkpoint — 2026-12-01
+
+Export: data/transcriptions/search_v1/E188/ (schema khipu-music-search/1.0).
+Complete source-linked inventory remains separate from strict search fields.
+17 accidental alternatives and156 unverified primary triplet durations remain
+excluded where applicable. Candidate values are in a separate alternatives file.
+
+Source-review corrections relative to c805e76:
+- Primary system spans are1–15,16–24,25–33, with corrected event source orders.
+- Violin m18 eighth notes e2/e3/e4 lose strict timing eligibility because the
+  primary tuplet numeral is not independently visible; edition evidence remains.
+- None of the earlier153 flagged durations or17 accidental readings was resolved.
+- Written pitches and normalized candidate durations are unchanged.
+
+For search windows of at least4 events, strict usable coverage is:
+  pitch only:17 runs,238 events (272 events including shorter runs; longest29).
+  timing only:7 runs,92 events (143 sounded events in all runs; longest36).
+  joint pitch/timing:7 runs,59 events (128 in all runs; longest17).
+All307 event locations remain addressable; unsupported strict values are null.
+Chords are atomic timing events and cannot become melodic note sequences.
+Rest/ineligible events break runs. Repeat unfolding and sounding time are absent.
+
+Validation passed: strict-value nullness, alternative exclusion, eligible-event
+run coverage, source contiguity, source-system mapping and nine input hashes.
+Text hashes include LF-canonical values for Git checkout portability; source
+image hashes remain byte-exact. Input manifest and README define the contract.
+No raw source, shared dataset or decoding rule was changed.
+
+Git audit before this pass found no tracked line-ending changes. Two untracked
+owned E179a/Fernandez source-inspection crops were preserved outside this commit;
+they are next-piece research assets, not hidden export dependencies.
+
+E191b already has a complete provisional inventory in commit9699754; its vocal
+clef, grace readings and ten accidental alternatives remain flagged. E188/E191b
+inventory completion does not mean every reading has independent verification.
+The other18 codex works remain outside completed inventories at this checkpoint.

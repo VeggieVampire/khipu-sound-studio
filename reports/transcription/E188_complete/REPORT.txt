@@ -33,3 +33,10 @@ source bounds/hashes, eligibility flags and agreement with all 52 checkpoint
 notes. This establishes structural consistency, not certainty of every reading.
 Exploratory khipu comparisons remain in candidate_comparisons.{csv,json,html};
 no new significance result is claimed for the full piece.
+
+SOURCE-REVIEW UPDATE — strict search v1
+The original153 rhythm exclusions are now156: violin m18 e2/e3/e4 are
+conservatively excluded without a securely visible primary tuplet numeral.
+Primary system spans corrected to1–15,16–24,25–33. See
+reports/transcription/E188_search_v1/source_review.json. Pitches and candidate
+durations did not change. Strict consumer export is data/transcriptions/search_v1/E188/.

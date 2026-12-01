@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "schema": "khipu-music-search/1.0",
+  "events": 307,
+  "run_records": 149,
+  "input_hashes_checked": 9,
+  "checks": [
+    "null unsupported values",
+    "no alternatives in strict runs",
+    "complete nonoverlapping eligible-event coverage",
+    "consecutive source events",
+    "correct primary system/bar order",
+    "explicit accidental and duration exclusions",
+    "exact binary source hashes and exact-or-LF-canonical text hashes"
+  ],
+  "limitation": "Source-supported single-transcriber reading; no independent expert adjudication or statistical significance assertion."
+}

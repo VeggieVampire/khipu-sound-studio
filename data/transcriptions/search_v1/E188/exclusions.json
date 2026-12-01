@@ -1,0 +1,1406 @@
+[
+  {
+    "event_id": "E188:violin:m2:e2",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e2",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e2",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m13:e2",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m14:e2",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m14:e3",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m14:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m15:e2",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m16:e2",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m16:e3",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m16:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m18:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m18:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m18:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m20:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m20:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m20:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m17:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m17:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m17:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e4",
+    "reasons": [
+      "primary_accidental_unresolved",
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": false,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m11:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m11:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m11:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m18:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m18:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m18:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m26:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m26:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m26:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e2",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e3",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e4",
+    "reasons": [
+      "primary_tuplet_numeral_not_verified",
+      "earlier_duration_in_same_bar_unresolved"
+    ],
+    "strict_pitch_eligible": true,
+    "strict_timing_eligible": false
+  }
+]

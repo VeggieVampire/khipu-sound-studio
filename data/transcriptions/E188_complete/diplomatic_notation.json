@@ -1232,6 +1232,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1270,6 +1271,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1308,6 +1310,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1379,6 +1382,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1417,6 +1421,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1455,6 +1460,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1526,6 +1532,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1564,6 +1571,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1602,6 +1610,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1673,6 +1682,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1711,6 +1721,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1749,6 +1760,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1820,6 +1832,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1858,6 +1871,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1896,6 +1910,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -1967,6 +1982,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2005,6 +2021,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2043,6 +2060,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2114,6 +2132,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2152,6 +2171,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2190,6 +2210,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2230,14 +2251,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      255,
+      550,
       2140,
-      350
+      640
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2261,6 +2282,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2268,14 +2290,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      255,
+      550,
       2140,
-      350
+      640
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2299,6 +2321,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2306,14 +2329,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      255,
+      550,
       2140,
-      350
+      640
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2337,6 +2360,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2344,14 +2368,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      255,
+      550,
       2140,
-      350
+      640
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2384,7 +2408,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2408,6 +2432,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2422,7 +2447,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2446,6 +2471,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2460,7 +2486,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2484,6 +2510,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2498,7 +2525,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2531,7 +2558,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2555,7 +2582,8 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
-        "continuation_interpretation": false
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
       }
     },
     "source_layer": "primary-aligned, modern edition spelling retained with flags",
@@ -2569,7 +2597,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2593,7 +2621,8 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
-        "continuation_interpretation": false
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
       }
     },
     "source_layer": "primary-aligned, modern edition spelling retained with flags",
@@ -2607,7 +2636,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2631,7 +2660,8 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
-        "continuation_interpretation": false
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
       }
     },
     "source_layer": "primary-aligned, modern edition spelling retained with flags",
@@ -2645,7 +2675,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2678,7 +2708,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2702,6 +2732,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2716,7 +2747,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2740,6 +2771,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2754,7 +2786,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2778,6 +2810,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -2792,7 +2825,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2825,7 +2858,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2849,6 +2882,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2863,7 +2897,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2887,6 +2921,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2901,7 +2936,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2925,6 +2960,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -2939,7 +2975,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2972,7 +3008,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -2996,6 +3032,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3010,7 +3047,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3034,6 +3071,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3048,7 +3086,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3072,6 +3110,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3086,7 +3125,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3119,7 +3158,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3143,6 +3182,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3157,7 +3197,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3181,6 +3221,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3195,7 +3236,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3219,6 +3260,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3233,7 +3275,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3266,7 +3308,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3290,6 +3332,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3304,7 +3347,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3328,6 +3371,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3342,7 +3386,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3366,6 +3410,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3380,7 +3425,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3413,7 +3458,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3437,6 +3482,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3451,7 +3497,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3475,6 +3521,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3489,7 +3536,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3513,6 +3560,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3527,7 +3575,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3553,14 +3601,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      550,
+      860,
       2140,
-      640
+      945
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3584,6 +3632,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3591,14 +3640,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      550,
+      860,
       2140,
-      640
+      945
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3622,6 +3671,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3629,14 +3679,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      550,
+      860,
       2140,
-      640
+      945
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3660,6 +3710,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3667,14 +3718,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      550,
+      860,
       2140,
-      640
+      945
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3707,7 +3758,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3731,6 +3782,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3745,7 +3797,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3769,6 +3821,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3783,7 +3836,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3807,6 +3860,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3821,7 +3875,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3854,7 +3908,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3878,6 +3932,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3892,7 +3947,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3916,6 +3971,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3930,7 +3986,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -3954,6 +4010,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -3968,7 +4025,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4001,7 +4058,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4025,6 +4082,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4039,7 +4097,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4063,6 +4121,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4077,7 +4136,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4101,6 +4160,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4115,7 +4175,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4148,7 +4208,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4172,6 +4232,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4186,7 +4247,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4210,6 +4271,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4224,7 +4286,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4248,6 +4310,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4262,7 +4325,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4295,7 +4358,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4319,6 +4382,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4333,7 +4397,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4357,6 +4421,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4371,7 +4436,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4395,6 +4460,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4409,7 +4475,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4442,7 +4508,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4466,6 +4532,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4480,7 +4547,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4504,6 +4571,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4518,7 +4586,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4542,6 +4610,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4556,7 +4625,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4589,7 +4658,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4613,6 +4682,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4627,7 +4697,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4651,6 +4721,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4665,7 +4736,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4689,6 +4760,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -4703,7 +4775,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4736,7 +4808,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -4769,7 +4841,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5178,14 +5250,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      375,
+      650,
       2140,
-      450
+      755
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5218,7 +5290,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5242,6 +5314,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5256,7 +5329,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5280,6 +5353,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5294,7 +5368,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5318,6 +5392,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5332,7 +5407,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5365,7 +5440,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5389,6 +5464,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5403,7 +5479,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5427,6 +5503,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5441,7 +5518,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5465,6 +5542,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5479,7 +5557,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5512,7 +5590,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5536,6 +5614,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5550,7 +5629,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5574,6 +5653,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5588,7 +5668,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5612,6 +5692,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5626,7 +5707,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5659,7 +5740,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5683,6 +5764,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5697,7 +5779,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5721,6 +5803,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5735,7 +5818,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5759,6 +5842,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5773,7 +5857,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5806,7 +5890,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5830,6 +5914,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5844,7 +5929,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5868,6 +5953,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5882,7 +5968,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5906,6 +5992,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5920,7 +6007,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5953,7 +6040,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -5977,6 +6064,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -5991,7 +6079,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6015,6 +6103,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6029,7 +6118,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6053,6 +6142,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6067,7 +6157,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6100,7 +6190,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6124,6 +6214,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6138,7 +6229,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6162,6 +6253,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6176,7 +6268,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6200,6 +6292,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6214,7 +6307,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6247,7 +6340,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6271,6 +6364,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6285,7 +6379,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6309,6 +6403,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6323,7 +6418,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6347,6 +6442,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6361,7 +6457,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6387,14 +6483,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      650,
+      955,
       2140,
-      755
+      1065
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6418,6 +6514,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6425,14 +6522,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      650,
+      955,
       2140,
-      755
+      1065
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6456,6 +6553,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6463,14 +6561,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      650,
+      955,
       2140,
-      755
+      1065
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6494,6 +6592,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6501,14 +6600,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      650,
+      955,
       2140,
-      755
+      1065
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6541,7 +6640,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6565,6 +6664,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6579,7 +6679,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6603,6 +6703,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6617,7 +6718,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6641,6 +6742,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6655,7 +6757,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6688,7 +6790,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6712,6 +6814,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6726,7 +6829,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6750,6 +6853,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6764,7 +6868,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6788,6 +6892,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6802,7 +6907,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6835,7 +6940,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6859,6 +6964,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6873,7 +6979,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6897,6 +7003,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6911,7 +7018,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6935,6 +7042,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -6949,7 +7057,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -6982,7 +7090,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7006,6 +7114,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7020,7 +7129,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7044,6 +7153,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7058,7 +7168,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7082,6 +7192,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7096,7 +7207,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7129,7 +7240,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7153,6 +7264,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7167,7 +7279,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7191,6 +7303,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7205,7 +7318,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7229,6 +7342,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7243,7 +7357,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7276,7 +7390,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7300,6 +7414,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7314,7 +7429,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7338,6 +7453,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7352,7 +7468,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7376,6 +7492,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7390,7 +7507,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7423,7 +7540,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7447,6 +7564,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7461,7 +7579,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7485,6 +7603,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7499,7 +7618,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7523,6 +7642,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -7537,7 +7657,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7570,7 +7690,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -7603,7 +7723,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -8221,6 +8341,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -8259,6 +8380,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -8297,6 +8419,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
         "continuation_interpretation": false
       }
     },
@@ -8368,6 +8491,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8406,6 +8530,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8444,6 +8569,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8515,6 +8641,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8553,6 +8680,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8591,6 +8719,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8662,6 +8791,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8700,6 +8830,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8738,6 +8869,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8809,6 +8941,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8847,6 +8980,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8885,6 +9019,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8956,6 +9091,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -8994,6 +9130,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9032,6 +9169,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9072,14 +9210,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      455,
+      775,
       2140,
-      545
+      855
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9103,6 +9241,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9110,14 +9249,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      455,
+      775,
       2140,
-      545
+      855
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9141,6 +9280,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9148,14 +9288,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      455,
+      775,
       2140,
-      545
+      855
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9179,6 +9319,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9186,14 +9327,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      455,
+      775,
       2140,
-      545
+      855
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 1,
-    "source_measure_order_in_system": 16,
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9226,7 +9367,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9259,7 +9400,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9292,7 +9433,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9316,6 +9457,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9330,7 +9472,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9354,6 +9496,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9368,7 +9511,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9392,6 +9535,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9406,7 +9550,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9439,7 +9583,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9463,6 +9607,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9477,7 +9622,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9501,6 +9646,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9515,7 +9661,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9539,6 +9685,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9553,7 +9700,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9586,7 +9733,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9610,6 +9757,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9624,7 +9772,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9648,6 +9796,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9662,7 +9811,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9686,6 +9835,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9700,7 +9850,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9733,7 +9883,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9757,6 +9907,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9771,7 +9922,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9795,6 +9946,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9809,7 +9961,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9833,6 +9985,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9847,7 +10000,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9880,7 +10033,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9904,6 +10057,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9918,7 +10072,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9942,6 +10096,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9956,7 +10111,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -9980,6 +10135,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -9994,7 +10150,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10027,7 +10183,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10051,6 +10207,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10065,7 +10222,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10089,6 +10246,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10103,7 +10261,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10127,6 +10285,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10141,7 +10300,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10174,7 +10333,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10198,6 +10357,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10212,7 +10372,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10236,6 +10396,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10250,7 +10411,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10274,6 +10435,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10288,7 +10450,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 2,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10314,14 +10476,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      775,
+      1070,
       2140,
-      855
+      1155
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10347,14 +10509,14 @@
     "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
     "primary_bbox": [
       225,
-      775,
+      1070,
       2140,
-      855
+      1155
     ],
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
-    "source_system": 2,
-    "source_measure_order_in_system": 9,
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10387,7 +10549,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10411,6 +10573,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10425,7 +10588,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10449,6 +10612,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10463,7 +10627,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10487,6 +10651,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10501,7 +10666,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 1,
+    "source_measure_order_in_system": 2,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10534,7 +10699,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10558,6 +10723,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10572,7 +10738,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10596,6 +10762,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10610,7 +10777,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10634,6 +10801,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10648,7 +10816,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 2,
+    "source_measure_order_in_system": 3,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10681,7 +10849,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10705,6 +10873,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10719,7 +10888,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10743,6 +10912,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10757,7 +10927,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10781,6 +10951,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10795,7 +10966,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 3,
+    "source_measure_order_in_system": 4,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10828,7 +10999,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10852,6 +11023,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10866,7 +11038,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10890,6 +11062,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10904,7 +11077,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10928,6 +11101,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -10942,7 +11116,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 4,
+    "source_measure_order_in_system": 5,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10975,7 +11149,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -10999,6 +11173,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11013,7 +11188,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11037,6 +11212,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11051,7 +11227,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11075,6 +11251,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11089,7 +11266,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 5,
+    "source_measure_order_in_system": 6,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11122,7 +11299,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11146,6 +11323,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11160,7 +11338,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11184,6 +11362,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11198,7 +11377,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11222,6 +11401,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11236,7 +11416,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 6,
+    "source_measure_order_in_system": 7,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11269,7 +11449,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11293,6 +11473,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11307,7 +11488,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11331,6 +11512,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11345,7 +11527,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11369,6 +11551,7 @@
         "actual": 3,
         "normal": 2,
         "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
         "continuation_interpretation": true
       }
     },
@@ -11383,7 +11566,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 7,
+    "source_measure_order_in_system": 8,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11416,7 +11599,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,
@@ -11449,7 +11632,7 @@
     "primary_bbox_scope": "whole_part_system",
     "source_folio": "E188",
     "source_system": 3,
-    "source_measure_order_in_system": 8,
+    "source_measure_order_in_system": 9,
     "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
     "edition_bbox": [
       40,

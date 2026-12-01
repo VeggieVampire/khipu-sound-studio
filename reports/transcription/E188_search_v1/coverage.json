@@ -1,0 +1,34 @@
+{
+  "principal_events": 307,
+  "noteheads": 319,
+  "strict_pitch_events": 282,
+  "strict_pitch_noteheads": 302,
+  "strict_duration_events": 151,
+  "strict_timing_events": 151,
+  "strict_joint_monophonic_events": 128,
+  "unresolved_accidental_events": 17,
+  "unresolved_duration_events": 156,
+  "run_coverage": {
+    "pitch_direction": {
+      "runs": 29,
+      "events": 272,
+      "events_in_runs_at_least_four": 238,
+      "runs_at_least_four": 17,
+      "longest_run": 29
+    },
+    "relative_timing": {
+      "runs": 58,
+      "events": 143,
+      "events_in_runs_at_least_four": 92,
+      "runs_at_least_four": 7,
+      "longest_run": 36
+    },
+    "joint_pitch_timing": {
+      "runs": 62,
+      "events": 128,
+      "events_in_runs_at_least_four": 59,
+      "runs_at_least_four": 7,
+      "longest_run": 17
+    }
+  }
+}

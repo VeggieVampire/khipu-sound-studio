@@ -39,7 +39,7 @@ MODERN_Y={'violin':[(18,64),(149,191),(275,313),(407,446),(530,571)],'voice':[(6
 PRIMARY_Y={'violin':[(255,350),(550,640),(860,945)],'voice':[(375,450),(650,755),(955,1065)],'bass':[(455,545),(775,855),(1070,1155)]}
 
 def location(part,bar):
-    si=0 if bar<=16 else (1 if bar<=25 else 2);source_start=[1,17,26][si]
+    si=0 if bar<=15 else (1 if bar<=24 else 2);source_start=[1,16,25][si]
     mi=next(i for i,(a,b) in enumerate(MODERN_SYSTEMS) if a<=bar<=b)
     py=PRIMARY_Y[part][si];my=MODERN_Y[part][mi]
     return dict(primary_path=PRIMARY,primary_bbox=early_primary_box(part,bar) if bar<=8 else [225,py[0],2140,py[1]],
@@ -60,9 +60,10 @@ def main():
             for slot,(token,dur) in enumerate(zip(pitches,durations),1):
                 rest=token=='r';chord='+' in token;pp=[] if rest else token.split('+');uid=f'E188:{part}:m{bar}:e{slot}'
                 triple=dur=='1/3';explicit_tuplet=triple and ((part=='violin' and bar in [9,10,11,12,13,15,17,18,19]) or (part=='bass' and bar==10))
-                implicit_tuplet=triple and not explicit_tuplet
+                primary_explicit_tuplet=triple and ((part=='violin' and bar in [9,10,11,12,13,15,17,19]) or (part=='bass' and bar==10))
+                implicit_tuplet=triple and not primary_explicit_tuplet
                 written=dict(type='eighth' if triple or dur=='3/4' else ('16th' if dur=='1/4' else ('measure_rest' if rest and dur=='2' else 'quarter')),
-                             dots=1 if dur=='3/4' else 0,tuplet={'actual':3,'normal':2,'numeral_explicit_in_edition':explicit_tuplet,'continuation_interpretation':implicit_tuplet} if triple else None)
+                             dots=1 if dur=='3/4' else 0,tuplet={'actual':3,'normal':2,'numeral_explicit_in_edition':explicit_tuplet,'numeral_explicit_in_primary_review':primary_explicit_tuplet,'continuation_interpretation':implicit_tuplet} if triple else None)
                 reading=[];strict_pitch=True
                 for p in pp:
                     chromatic=('#' in p and not p.startswith('F'));letter=p[0]+p[-1]
@@ -87,7 +88,7 @@ def main():
                            tie_start=False,tie_stop=False,**loc)
                 events.append(event);offset+=F(dur)
                 if implicit_tuplet:uncertainties.append(dict(id=f'U-E188-{part}-m{bar}-tuplet',event_id=uid,kind='implicit_tuplet_continuation',
-                                                           written_value='eighth note without repeated numeral in edition',normalized_candidate_quarters='1/3',
+                                                           written_value='eighth note without securely verified primary tuplet numeral',normalized_candidate_quarters='1/3',
                                                            alternative_unmodified_eighth_quarters='1/2',action='Strict timing excluded; original note value retained separately.',**loc))
                 diplomatic.append(dict(event_id=uid,part=part,measure=bar,token=token,written=written,source_layer='primary-aligned, modern edition spelling retained with flags',**loc))
             assert offset==2,(part,bar,offset)
@@ -97,7 +98,7 @@ def main():
                               comment='Large written leap retained as read; no octave correction or historical sounding register inferred. Independent review requested.'))
     metadata=dict(work_id='E188',title='Tonada el tupamaro. Caxamarca.',meter='2/4',key_signature={'F':1},written_measures=33,
                   full_piece_event_coverage_complete=True,all_readings_certain=False,independent_second_transcriber_review=False,
-                  source_system_measure_ranges=[[1,16],[17,25],[26,33]],edition_system_measure_ranges=MODERN_SYSTEMS,
+                  source_system_measure_ranges=[[1,15],[16,24],[25,33]],edition_system_measure_ranges=MODERN_SYSTEMS,
                   tempo_marks=[dict(measure=1,original='Aleg.°',normalized_text='Allegro'),dict(measure=9,original='Grave',normalized_text='Grave')],
                   dynamics=[dict(measure=13,original='p.°',interpretation='piano probable; no numeric velocity assigned')],
                   repeats=[dict(measure=33,kind='end_repeat',start_measure=None,times=None,unfolded=False)],

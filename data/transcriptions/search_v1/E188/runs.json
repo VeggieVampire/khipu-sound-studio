@@ -1,0 +1,2482 @@
+[
+  {
+    "run_id": "E188:pitch_direction:violin:r1",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m1:e1",
+      "E188:violin:m1:e2",
+      "E188:violin:m1:e3",
+      "E188:violin:m1:e4",
+      "E188:violin:m2:e1"
+    ],
+    "events": 5,
+    "measures": [
+      1,
+      2
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r2",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m2:e3",
+      "E188:violin:m2:e4",
+      "E188:violin:m2:e5",
+      "E188:violin:m3:e1",
+      "E188:violin:m3:e2",
+      "E188:violin:m3:e3",
+      "E188:violin:m3:e4",
+      "E188:violin:m4:e1"
+    ],
+    "events": 8,
+    "measures": [
+      2,
+      4
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r3",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m4:e3",
+      "E188:violin:m4:e4",
+      "E188:violin:m4:e5",
+      "E188:violin:m5:e1",
+      "E188:violin:m5:e2",
+      "E188:violin:m5:e3",
+      "E188:violin:m5:e4",
+      "E188:violin:m6:e1",
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5",
+      "E188:violin:m7:e1",
+      "E188:violin:m7:e2",
+      "E188:violin:m7:e3",
+      "E188:violin:m7:e4",
+      "E188:violin:m8:e1"
+    ],
+    "events": 17,
+    "measures": [
+      4,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r4",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m8:e3",
+      "E188:violin:m8:e4",
+      "E188:violin:m8:e5"
+    ],
+    "events": 3,
+    "measures": [
+      8,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r5",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m9:e2",
+      "E188:violin:m9:e3",
+      "E188:violin:m9:e4"
+    ],
+    "events": 3,
+    "measures": [
+      9,
+      9
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r6",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m10:e2",
+      "E188:violin:m10:e3",
+      "E188:violin:m10:e4"
+    ],
+    "events": 3,
+    "measures": [
+      10,
+      10
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r7",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m11:e2",
+      "E188:violin:m11:e3",
+      "E188:violin:m11:e4"
+    ],
+    "events": 3,
+    "measures": [
+      11,
+      11
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r8",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m12:e2",
+      "E188:violin:m12:e3",
+      "E188:violin:m12:e4"
+    ],
+    "events": 3,
+    "measures": [
+      12,
+      12
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r9",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m13:e3",
+      "E188:violin:m13:e4",
+      "E188:violin:m14:e1"
+    ],
+    "events": 3,
+    "measures": [
+      13,
+      14
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r10",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m15:e1"
+    ],
+    "events": 1,
+    "measures": [
+      15,
+      15
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r11",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m15:e3",
+      "E188:violin:m15:e4",
+      "E188:violin:m16:e1"
+    ],
+    "events": 3,
+    "measures": [
+      15,
+      16
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r12",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m17:e1",
+      "E188:violin:m17:e2",
+      "E188:violin:m17:e3",
+      "E188:violin:m17:e4"
+    ],
+    "events": 4,
+    "measures": [
+      17,
+      17
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r13",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m18:e2",
+      "E188:violin:m18:e3",
+      "E188:violin:m18:e4"
+    ],
+    "events": 3,
+    "measures": [
+      18,
+      18
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r14",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m19:e2",
+      "E188:violin:m19:e3",
+      "E188:violin:m19:e4",
+      "E188:violin:m20:e1",
+      "E188:violin:m20:e2",
+      "E188:violin:m20:e3",
+      "E188:violin:m20:e4",
+      "E188:violin:m21:e1",
+      "E188:violin:m21:e2",
+      "E188:violin:m21:e3",
+      "E188:violin:m21:e4",
+      "E188:violin:m22:e1",
+      "E188:violin:m22:e2",
+      "E188:violin:m22:e3"
+    ],
+    "events": 14,
+    "measures": [
+      19,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r15",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m23:e1",
+      "E188:violin:m23:e2",
+      "E188:violin:m23:e3",
+      "E188:violin:m23:e4",
+      "E188:violin:m24:e1",
+      "E188:violin:m24:e2",
+      "E188:violin:m24:e3"
+    ],
+    "events": 7,
+    "measures": [
+      23,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r16",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m25:e1",
+      "E188:violin:m25:e2",
+      "E188:violin:m25:e3",
+      "E188:violin:m25:e4"
+    ],
+    "events": 4,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r17",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m26:e2",
+      "E188:violin:m26:e3",
+      "E188:violin:m26:e4"
+    ],
+    "events": 3,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r18",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m27:e2",
+      "E188:violin:m27:e3",
+      "E188:violin:m27:e4"
+    ],
+    "events": 3,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r19",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m28:e2",
+      "E188:violin:m28:e3",
+      "E188:violin:m28:e4"
+    ],
+    "events": 3,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r20",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m29:e2",
+      "E188:violin:m29:e3",
+      "E188:violin:m29:e4",
+      "E188:violin:m30:e1",
+      "E188:violin:m30:e2",
+      "E188:violin:m30:e3"
+    ],
+    "events": 6,
+    "measures": [
+      29,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:violin:r21",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m31:e1",
+      "E188:violin:m31:e2",
+      "E188:violin:m31:e3",
+      "E188:violin:m31:e4",
+      "E188:violin:m32:e1",
+      "E188:violin:m32:e2",
+      "E188:violin:m32:e3",
+      "E188:violin:m32:e4",
+      "E188:violin:m33:e1"
+    ],
+    "events": 9,
+    "measures": [
+      31,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:voice:r1",
+    "policy": "pitch_direction",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m17:e2",
+      "E188:voice:m17:e3",
+      "E188:voice:m17:e4",
+      "E188:voice:m18:e1",
+      "E188:voice:m18:e2",
+      "E188:voice:m18:e3",
+      "E188:voice:m18:e4",
+      "E188:voice:m19:e1",
+      "E188:voice:m19:e2",
+      "E188:voice:m19:e3",
+      "E188:voice:m19:e4",
+      "E188:voice:m20:e1",
+      "E188:voice:m20:e2",
+      "E188:voice:m20:e3",
+      "E188:voice:m20:e4",
+      "E188:voice:m21:e1",
+      "E188:voice:m21:e2",
+      "E188:voice:m21:e3",
+      "E188:voice:m21:e4",
+      "E188:voice:m22:e1",
+      "E188:voice:m22:e2",
+      "E188:voice:m22:e3"
+    ],
+    "events": 22,
+    "measures": [
+      17,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:voice:r2",
+    "policy": "pitch_direction",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m23:e1",
+      "E188:voice:m23:e2",
+      "E188:voice:m23:e3",
+      "E188:voice:m23:e4",
+      "E188:voice:m24:e1",
+      "E188:voice:m24:e2",
+      "E188:voice:m24:e3"
+    ],
+    "events": 7,
+    "measures": [
+      23,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:voice:r3",
+    "policy": "pitch_direction",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m25:e1",
+      "E188:voice:m25:e2",
+      "E188:voice:m25:e3",
+      "E188:voice:m25:e4",
+      "E188:voice:m26:e1",
+      "E188:voice:m26:e2",
+      "E188:voice:m26:e3",
+      "E188:voice:m26:e4",
+      "E188:voice:m27:e1",
+      "E188:voice:m27:e2",
+      "E188:voice:m27:e3",
+      "E188:voice:m27:e4",
+      "E188:voice:m28:e1",
+      "E188:voice:m28:e2",
+      "E188:voice:m28:e3",
+      "E188:voice:m28:e4",
+      "E188:voice:m29:e1",
+      "E188:voice:m29:e2",
+      "E188:voice:m29:e3",
+      "E188:voice:m29:e4",
+      "E188:voice:m30:e1",
+      "E188:voice:m30:e2",
+      "E188:voice:m30:e3"
+    ],
+    "events": 23,
+    "measures": [
+      25,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:voice:r4",
+    "policy": "pitch_direction",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m31:e1",
+      "E188:voice:m31:e2",
+      "E188:voice:m31:e3",
+      "E188:voice:m31:e4",
+      "E188:voice:m32:e1",
+      "E188:voice:m32:e2",
+      "E188:voice:m32:e3",
+      "E188:voice:m32:e4",
+      "E188:voice:m33:e1"
+    ],
+    "events": 9,
+    "measures": [
+      31,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:bass:r1",
+    "policy": "pitch_direction",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2",
+      "E188:bass:m4:e1",
+      "E188:bass:m4:e2",
+      "E188:bass:m5:e1",
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1",
+      "E188:bass:m7:e2",
+      "E188:bass:m8:e1",
+      "E188:bass:m8:e2"
+    ],
+    "events": 16,
+    "measures": [
+      1,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:bass:r2",
+    "policy": "pitch_direction",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m10:e1",
+      "E188:bass:m10:e2",
+      "E188:bass:m10:e3",
+      "E188:bass:m10:e4",
+      "E188:bass:m11:e1",
+      "E188:bass:m11:e2",
+      "E188:bass:m11:e3",
+      "E188:bass:m11:e4",
+      "E188:bass:m12:e1",
+      "E188:bass:m12:e2",
+      "E188:bass:m12:e3",
+      "E188:bass:m12:e4",
+      "E188:bass:m13:e1",
+      "E188:bass:m13:e2",
+      "E188:bass:m13:e3",
+      "E188:bass:m13:e4",
+      "E188:bass:m14:e1",
+      "E188:bass:m14:e2",
+      "E188:bass:m14:e3",
+      "E188:bass:m14:e4",
+      "E188:bass:m15:e1",
+      "E188:bass:m15:e2",
+      "E188:bass:m15:e3",
+      "E188:bass:m15:e4",
+      "E188:bass:m16:e1",
+      "E188:bass:m16:e2",
+      "E188:bass:m16:e3",
+      "E188:bass:m16:e4",
+      "E188:bass:m17:e1"
+    ],
+    "events": 29,
+    "measures": [
+      10,
+      17
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:bass:r3",
+    "policy": "pitch_direction",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m18:e1",
+      "E188:bass:m18:e2",
+      "E188:bass:m18:e3",
+      "E188:bass:m18:e4",
+      "E188:bass:m19:e1",
+      "E188:bass:m19:e2",
+      "E188:bass:m19:e3",
+      "E188:bass:m19:e4",
+      "E188:bass:m20:e1",
+      "E188:bass:m20:e2",
+      "E188:bass:m20:e3",
+      "E188:bass:m20:e4",
+      "E188:bass:m21:e1",
+      "E188:bass:m21:e2",
+      "E188:bass:m21:e3",
+      "E188:bass:m21:e4",
+      "E188:bass:m22:e1",
+      "E188:bass:m22:e2",
+      "E188:bass:m22:e3",
+      "E188:bass:m22:e4",
+      "E188:bass:m23:e1",
+      "E188:bass:m23:e2",
+      "E188:bass:m23:e3",
+      "E188:bass:m23:e4",
+      "E188:bass:m24:e1",
+      "E188:bass:m24:e2",
+      "E188:bass:m24:e3",
+      "E188:bass:m24:e4",
+      "E188:bass:m25:e1"
+    ],
+    "events": 29,
+    "measures": [
+      18,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:pitch_direction:bass:r4",
+    "policy": "pitch_direction",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m26:e1",
+      "E188:bass:m26:e2",
+      "E188:bass:m26:e3",
+      "E188:bass:m26:e4",
+      "E188:bass:m27:e1",
+      "E188:bass:m27:e2",
+      "E188:bass:m27:e3",
+      "E188:bass:m27:e4",
+      "E188:bass:m28:e1",
+      "E188:bass:m28:e2",
+      "E188:bass:m28:e3",
+      "E188:bass:m28:e4",
+      "E188:bass:m29:e1",
+      "E188:bass:m29:e2",
+      "E188:bass:m29:e3",
+      "E188:bass:m29:e4",
+      "E188:bass:m30:e1",
+      "E188:bass:m30:e2",
+      "E188:bass:m30:e3",
+      "E188:bass:m30:e4",
+      "E188:bass:m31:e1",
+      "E188:bass:m31:e2",
+      "E188:bass:m31:e3",
+      "E188:bass:m31:e4",
+      "E188:bass:m32:e1",
+      "E188:bass:m32:e2",
+      "E188:bass:m32:e3",
+      "E188:bass:m32:e4",
+      "E188:bass:m33:e1"
+    ],
+    "events": 29,
+    "measures": [
+      26,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r1",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m1:e1",
+      "E188:violin:m1:e2",
+      "E188:violin:m1:e3",
+      "E188:violin:m1:e4",
+      "E188:violin:m2:e1",
+      "E188:violin:m2:e2",
+      "E188:violin:m2:e3",
+      "E188:violin:m2:e4",
+      "E188:violin:m2:e5",
+      "E188:violin:m3:e1",
+      "E188:violin:m3:e2",
+      "E188:violin:m3:e3",
+      "E188:violin:m3:e4",
+      "E188:violin:m4:e1",
+      "E188:violin:m4:e2",
+      "E188:violin:m4:e3",
+      "E188:violin:m4:e4",
+      "E188:violin:m4:e5",
+      "E188:violin:m5:e1",
+      "E188:violin:m5:e2",
+      "E188:violin:m5:e3",
+      "E188:violin:m5:e4",
+      "E188:violin:m6:e1",
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5",
+      "E188:violin:m7:e1",
+      "E188:violin:m7:e2",
+      "E188:violin:m7:e3",
+      "E188:violin:m7:e4",
+      "E188:violin:m8:e1",
+      "E188:violin:m8:e2",
+      "E188:violin:m8:e3",
+      "E188:violin:m8:e4",
+      "E188:violin:m8:e5"
+    ],
+    "events": 36,
+    "measures": [
+      1,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r2",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m9:e2",
+      "E188:violin:m9:e3",
+      "E188:violin:m9:e4",
+      "E188:violin:m10:e1",
+      "E188:violin:m10:e2",
+      "E188:violin:m10:e3",
+      "E188:violin:m10:e4",
+      "E188:violin:m11:e1",
+      "E188:violin:m11:e2",
+      "E188:violin:m11:e3",
+      "E188:violin:m11:e4",
+      "E188:violin:m12:e1",
+      "E188:violin:m12:e2",
+      "E188:violin:m12:e3",
+      "E188:violin:m12:e4",
+      "E188:violin:m13:e1",
+      "E188:violin:m13:e2",
+      "E188:violin:m13:e3",
+      "E188:violin:m13:e4",
+      "E188:violin:m14:e1"
+    ],
+    "events": 20,
+    "measures": [
+      9,
+      14
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r3",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m15:e1",
+      "E188:violin:m15:e2",
+      "E188:violin:m15:e3",
+      "E188:violin:m15:e4",
+      "E188:violin:m16:e1"
+    ],
+    "events": 5,
+    "measures": [
+      15,
+      16
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r4",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m17:e1",
+      "E188:violin:m17:e2",
+      "E188:violin:m17:e3",
+      "E188:violin:m17:e4",
+      "E188:violin:m18:e1"
+    ],
+    "events": 5,
+    "measures": [
+      17,
+      18
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r5",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m19:e1",
+      "E188:violin:m19:e2",
+      "E188:violin:m19:e3",
+      "E188:violin:m19:e4",
+      "E188:violin:m20:e1"
+    ],
+    "events": 5,
+    "measures": [
+      19,
+      20
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r6",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r7",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r8",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r9",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r10",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r11",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m26:e1"
+    ],
+    "events": 1,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r12",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m27:e1"
+    ],
+    "events": 1,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r13",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m28:e1"
+    ],
+    "events": 1,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r14",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m29:e1"
+    ],
+    "events": 1,
+    "measures": [
+      29,
+      29
+    ],
+    "contains_chords": true
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r15",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r16",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r17",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:violin:r18",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r1",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m18:e1"
+    ],
+    "events": 1,
+    "measures": [
+      18,
+      18
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r2",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m19:e1"
+    ],
+    "events": 1,
+    "measures": [
+      19,
+      19
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r3",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m20:e1"
+    ],
+    "events": 1,
+    "measures": [
+      20,
+      20
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r4",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r5",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r6",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r7",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r8",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r9",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m26:e1"
+    ],
+    "events": 1,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r10",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m27:e1"
+    ],
+    "events": 1,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r11",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m28:e1"
+    ],
+    "events": 1,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r12",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m29:e1"
+    ],
+    "events": 1,
+    "measures": [
+      29,
+      29
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r13",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r14",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r15",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:voice:r16",
+    "policy": "relative_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r1",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2",
+      "E188:bass:m4:e1",
+      "E188:bass:m4:e2",
+      "E188:bass:m5:e1",
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1",
+      "E188:bass:m7:e2",
+      "E188:bass:m8:e1",
+      "E188:bass:m8:e2"
+    ],
+    "events": 16,
+    "measures": [
+      1,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r2",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m10:e1",
+      "E188:bass:m10:e2",
+      "E188:bass:m10:e3",
+      "E188:bass:m10:e4",
+      "E188:bass:m11:e1"
+    ],
+    "events": 5,
+    "measures": [
+      10,
+      11
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r3",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m12:e1"
+    ],
+    "events": 1,
+    "measures": [
+      12,
+      12
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r4",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m13:e1"
+    ],
+    "events": 1,
+    "measures": [
+      13,
+      13
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r5",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m14:e1"
+    ],
+    "events": 1,
+    "measures": [
+      14,
+      14
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r6",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m15:e1"
+    ],
+    "events": 1,
+    "measures": [
+      15,
+      15
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r7",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m16:e1"
+    ],
+    "events": 1,
+    "measures": [
+      16,
+      16
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r8",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m17:e1"
+    ],
+    "events": 1,
+    "measures": [
+      17,
+      17
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r9",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m18:e1"
+    ],
+    "events": 1,
+    "measures": [
+      18,
+      18
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r10",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m19:e1"
+    ],
+    "events": 1,
+    "measures": [
+      19,
+      19
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r11",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m20:e1"
+    ],
+    "events": 1,
+    "measures": [
+      20,
+      20
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r12",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r13",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r14",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r15",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r16",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r17",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m26:e1"
+    ],
+    "events": 1,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r18",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m27:e1"
+    ],
+    "events": 1,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r19",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m28:e1"
+    ],
+    "events": 1,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r20",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m29:e1"
+    ],
+    "events": 1,
+    "measures": [
+      29,
+      29
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r21",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r22",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r23",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:relative_timing:bass:r24",
+    "policy": "relative_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r1",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m1:e1",
+      "E188:violin:m1:e2",
+      "E188:violin:m1:e3",
+      "E188:violin:m1:e4",
+      "E188:violin:m2:e1"
+    ],
+    "events": 5,
+    "measures": [
+      1,
+      2
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r2",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m2:e3",
+      "E188:violin:m2:e4",
+      "E188:violin:m2:e5",
+      "E188:violin:m3:e1",
+      "E188:violin:m3:e2",
+      "E188:violin:m3:e3",
+      "E188:violin:m3:e4",
+      "E188:violin:m4:e1"
+    ],
+    "events": 8,
+    "measures": [
+      2,
+      4
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r3",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m4:e3",
+      "E188:violin:m4:e4",
+      "E188:violin:m4:e5",
+      "E188:violin:m5:e1",
+      "E188:violin:m5:e2",
+      "E188:violin:m5:e3",
+      "E188:violin:m5:e4",
+      "E188:violin:m6:e1",
+      "E188:violin:m6:e2",
+      "E188:violin:m6:e3",
+      "E188:violin:m6:e4",
+      "E188:violin:m6:e5",
+      "E188:violin:m7:e1",
+      "E188:violin:m7:e2",
+      "E188:violin:m7:e3",
+      "E188:violin:m7:e4",
+      "E188:violin:m8:e1"
+    ],
+    "events": 17,
+    "measures": [
+      4,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r4",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m8:e3",
+      "E188:violin:m8:e4",
+      "E188:violin:m8:e5"
+    ],
+    "events": 3,
+    "measures": [
+      8,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r5",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m9:e2",
+      "E188:violin:m9:e3",
+      "E188:violin:m9:e4"
+    ],
+    "events": 3,
+    "measures": [
+      9,
+      9
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r6",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m10:e2",
+      "E188:violin:m10:e3",
+      "E188:violin:m10:e4"
+    ],
+    "events": 3,
+    "measures": [
+      10,
+      10
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r7",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m11:e2",
+      "E188:violin:m11:e3",
+      "E188:violin:m11:e4"
+    ],
+    "events": 3,
+    "measures": [
+      11,
+      11
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r8",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m12:e2",
+      "E188:violin:m12:e3",
+      "E188:violin:m12:e4"
+    ],
+    "events": 3,
+    "measures": [
+      12,
+      12
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r9",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m13:e3",
+      "E188:violin:m13:e4",
+      "E188:violin:m14:e1"
+    ],
+    "events": 3,
+    "measures": [
+      13,
+      14
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r10",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m15:e1"
+    ],
+    "events": 1,
+    "measures": [
+      15,
+      15
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r11",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m15:e3",
+      "E188:violin:m15:e4",
+      "E188:violin:m16:e1"
+    ],
+    "events": 3,
+    "measures": [
+      15,
+      16
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r12",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m17:e1",
+      "E188:violin:m17:e2",
+      "E188:violin:m17:e3",
+      "E188:violin:m17:e4"
+    ],
+    "events": 4,
+    "measures": [
+      17,
+      17
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r13",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m19:e2",
+      "E188:violin:m19:e3",
+      "E188:violin:m19:e4",
+      "E188:violin:m20:e1"
+    ],
+    "events": 4,
+    "measures": [
+      19,
+      20
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r14",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r15",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r16",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r17",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r18",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r19",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r20",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r21",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:violin:r22",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E188:violin:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r1",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m18:e1"
+    ],
+    "events": 1,
+    "measures": [
+      18,
+      18
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r2",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m19:e1"
+    ],
+    "events": 1,
+    "measures": [
+      19,
+      19
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r3",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m20:e1"
+    ],
+    "events": 1,
+    "measures": [
+      20,
+      20
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r4",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r5",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r6",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r7",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r8",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r9",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m26:e1"
+    ],
+    "events": 1,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r10",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m27:e1"
+    ],
+    "events": 1,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r11",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m28:e1"
+    ],
+    "events": 1,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r12",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m29:e1"
+    ],
+    "events": 1,
+    "measures": [
+      29,
+      29
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r13",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r14",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r15",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:voice:r16",
+    "policy": "joint_pitch_timing",
+    "part": "voice",
+    "event_ids": [
+      "E188:voice:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r1",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m1:e1",
+      "E188:bass:m1:e2",
+      "E188:bass:m2:e1",
+      "E188:bass:m2:e2",
+      "E188:bass:m3:e1",
+      "E188:bass:m3:e2",
+      "E188:bass:m4:e1",
+      "E188:bass:m4:e2",
+      "E188:bass:m5:e1",
+      "E188:bass:m5:e2",
+      "E188:bass:m6:e1",
+      "E188:bass:m6:e2",
+      "E188:bass:m7:e1",
+      "E188:bass:m7:e2",
+      "E188:bass:m8:e1",
+      "E188:bass:m8:e2"
+    ],
+    "events": 16,
+    "measures": [
+      1,
+      8
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r2",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m10:e1",
+      "E188:bass:m10:e2",
+      "E188:bass:m10:e3",
+      "E188:bass:m10:e4",
+      "E188:bass:m11:e1"
+    ],
+    "events": 5,
+    "measures": [
+      10,
+      11
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r3",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m12:e1"
+    ],
+    "events": 1,
+    "measures": [
+      12,
+      12
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r4",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m13:e1"
+    ],
+    "events": 1,
+    "measures": [
+      13,
+      13
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r5",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m14:e1"
+    ],
+    "events": 1,
+    "measures": [
+      14,
+      14
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r6",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m15:e1"
+    ],
+    "events": 1,
+    "measures": [
+      15,
+      15
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r7",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m16:e1"
+    ],
+    "events": 1,
+    "measures": [
+      16,
+      16
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r8",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m17:e1"
+    ],
+    "events": 1,
+    "measures": [
+      17,
+      17
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r9",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m18:e1"
+    ],
+    "events": 1,
+    "measures": [
+      18,
+      18
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r10",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m19:e1"
+    ],
+    "events": 1,
+    "measures": [
+      19,
+      19
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r11",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m20:e1"
+    ],
+    "events": 1,
+    "measures": [
+      20,
+      20
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r12",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m21:e1"
+    ],
+    "events": 1,
+    "measures": [
+      21,
+      21
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r13",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m22:e1"
+    ],
+    "events": 1,
+    "measures": [
+      22,
+      22
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r14",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m23:e1"
+    ],
+    "events": 1,
+    "measures": [
+      23,
+      23
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r15",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m24:e1"
+    ],
+    "events": 1,
+    "measures": [
+      24,
+      24
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r16",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m25:e1"
+    ],
+    "events": 1,
+    "measures": [
+      25,
+      25
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r17",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m26:e1"
+    ],
+    "events": 1,
+    "measures": [
+      26,
+      26
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r18",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m27:e1"
+    ],
+    "events": 1,
+    "measures": [
+      27,
+      27
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r19",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m28:e1"
+    ],
+    "events": 1,
+    "measures": [
+      28,
+      28
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r20",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m29:e1"
+    ],
+    "events": 1,
+    "measures": [
+      29,
+      29
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r21",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m30:e1"
+    ],
+    "events": 1,
+    "measures": [
+      30,
+      30
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r22",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m31:e1"
+    ],
+    "events": 1,
+    "measures": [
+      31,
+      31
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r23",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m32:e1"
+    ],
+    "events": 1,
+    "measures": [
+      32,
+      32
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E188:joint_pitch_timing:bass:r24",
+    "policy": "joint_pitch_timing",
+    "part": "bass",
+    "event_ids": [
+      "E188:bass:m33:e1"
+    ],
+    "events": 1,
+    "measures": [
+      33,
+      33
+    ],
+    "contains_chords": false
+  }
+]

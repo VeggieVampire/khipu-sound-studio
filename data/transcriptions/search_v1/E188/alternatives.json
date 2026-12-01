@@ -1,0 +1,4187 @@
+[
+  {
+    "event_id": "E188:violin:m2:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "1/4",
+    "written_notation": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m4:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "1/4",
+    "written_notation": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m8:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "1/4",
+    "written_notation": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m13:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
+        "continuation_interpretation": false
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m14:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m14:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "C5",
+        "C#5"
+      ]
+    ],
+    "edition_pitches": [
+      "C#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m14:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m15:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": true,
+        "continuation_interpretation": false
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m16:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m16:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "C5",
+        "C#5"
+      ]
+    ],
+    "edition_pitches": [
+      "C#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m16:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m18:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m18:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m18:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m20:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m20:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m20:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m21:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m21:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m21:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m22:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m22:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m22:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m23:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m23:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m23:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m24:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m24:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m24:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m25:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m25:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m25:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m26:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m26:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m26:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m27:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m27:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m27:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m28:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m28:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m28:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m29:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m29:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m29:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m30:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m30:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m30:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m31:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "edition_pitches": [
+      "A4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m31:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G4"
+      ]
+    ],
+    "edition_pitches": [
+      "G4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m31:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#4"
+      ]
+    ],
+    "edition_pitches": [
+      "F#4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m32:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m32:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:violin:m32:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m17:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m17:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m17:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m18:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m18:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m18:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m19:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m19:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m19:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m20:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m20:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m20:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m21:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m21:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m21:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m22:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m22:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m22:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m23:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m23:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m23:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m24:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m24:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m24:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m25:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m25:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m25:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m26:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m26:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m26:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m27:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "edition_pitches": [
+      "D5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m27:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m27:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m28:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m28:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m28:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m29:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m29:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m29:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m30:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m30:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "edition_pitches": [
+      "E5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m30:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "edition_pitches": [
+      "D#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m31:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "edition_pitches": [
+      "A4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m31:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G4"
+      ]
+    ],
+    "edition_pitches": [
+      "G4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m31:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#4"
+      ]
+    ],
+    "edition_pitches": [
+      "F#4"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m32:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "edition_pitches": [
+      "A5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m32:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "G5"
+      ]
+    ],
+    "edition_pitches": [
+      "G5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:voice:m32:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "edition_pitches": [
+      "F#5"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m11:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m11:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m11:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m12:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m12:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m12:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m13:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m13:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m13:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m14:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m14:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m14:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m15:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m15:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m15:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m16:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m16:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m16:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m18:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m18:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m18:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m19:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m19:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m19:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m20:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m20:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m20:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m21:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m21:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m21:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m22:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m22:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m22:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m23:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m23:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m23:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m24:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m24:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m24:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m26:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m26:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m26:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m27:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m27:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m27:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m28:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m28:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m28:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "D3"
+      ]
+    ],
+    "edition_pitches": [
+      "D3"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m29:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m29:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m29:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m30:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m30:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m30:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m31:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m31:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m31:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m32:e2",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m32:e3",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  },
+  {
+    "event_id": "E188:bass:m32:e4",
+    "scenario": "secondary_edition_spelling_and_metric_triplet_continuation; excluded from strict fields where unresolved",
+    "written_pitch_candidates": [
+      [
+        "B2"
+      ]
+    ],
+    "edition_pitches": [
+      "B2"
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written_notation": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": false,
+        "numeral_explicit_in_primary_review": false,
+        "continuation_interpretation": true
+      }
+    },
+    "strict_use_permitted": false
+  }
+]
