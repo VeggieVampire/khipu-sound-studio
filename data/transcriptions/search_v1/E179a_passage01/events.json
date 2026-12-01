@@ -1,0 +1,323 @@
+{
+  "metadata": {
+    "schema": "khipu-music-search/1.0",
+    "work": "E179a",
+    "passage_id": "E179a_passage01",
+    "title": "Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar2_complete": true,
+    "source_bar3_prefix_only": true,
+    "full_score_complete": false,
+    "inventory_base_commit": "2b41f44",
+    "strict_only": true,
+    "decoding_rules_changed": false,
+    "repeat_unfolded": false,
+    "timing_origin": "Start of primary source bar2 = 0; written quarter units. No timing of preceding bar1 inferred.",
+    "meter_interpretation": "Primary common-time/compasillo; source bar2 sums to4 written quarters. Do not substitute Vega editorial4/8/barlines.",
+    "pitch_semantics": "Written G2 staff/register and F/C key sharps; numeric indices are comparison conveniences, not historical frequency or temperament.",
+    "rest_policy": "Terminal rest onset known; its duration is null. Rest is not a pitched event and terminates all runs.",
+    "scope_limitations": [
+      "Violin only; bass not yet checked",
+      "Single-transcriber primary-image reading, not independent adjudication",
+      "No claim of a complete piece"
+    ],
+    "source_manifest": "input_manifest.json"
+  },
+  "events": [
+    {
+      "event_id": "E179a:violin:sourcebar02:e1",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 1,
+      "kind": "note",
+      "strict_written_pitch_eligible": true,
+      "strict_duration_eligible": true,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": true,
+      "strict_joint_monophonic_eligible": true,
+      "written_pitches": [
+        "E5"
+      ],
+      "written_pitch_indices": [
+        76
+      ],
+      "duration_quarters": "3/2",
+      "measure_offset_quarters": "0",
+      "bar_grid_onset_quarters": "0",
+      "diplomatic": {
+        "clef": "G2",
+        "meter_glyph": "compasillo/common-time form",
+        "written_type": "quarter",
+        "dots": 1,
+        "key_signature_sharps": [
+          "F",
+          "C"
+        ],
+        "local_accidental": null,
+        "key_accidental_applied": null,
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 2,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        485,
+        195,
+        548,
+        280
+      ],
+      "source_bbox_scope": "event glyph and stem region",
+      "edition_path": "data/raw/music/Vega_1979_complete.pdf",
+      "edition_page_one_based": 10,
+      "edition_printed_page": 25,
+      "edition_locator": "4. BAILE; first two rows of edited melody; editorial bar numbers not equated with primary"
+    },
+    {
+      "event_id": "E179a:violin:sourcebar02:e2",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 2,
+      "kind": "note",
+      "strict_written_pitch_eligible": true,
+      "strict_duration_eligible": true,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": true,
+      "strict_joint_monophonic_eligible": true,
+      "written_pitches": [
+        "E5"
+      ],
+      "written_pitch_indices": [
+        76
+      ],
+      "duration_quarters": "1/2",
+      "measure_offset_quarters": "3/2",
+      "bar_grid_onset_quarters": "3/2",
+      "diplomatic": {
+        "clef": "G2",
+        "meter_glyph": "compasillo/common-time form",
+        "written_type": "eighth",
+        "dots": 0,
+        "key_signature_sharps": [
+          "F",
+          "C"
+        ],
+        "local_accidental": null,
+        "key_accidental_applied": null,
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 2,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        548,
+        195,
+        574,
+        280
+      ],
+      "source_bbox_scope": "event glyph and stem region",
+      "edition_path": "data/raw/music/Vega_1979_complete.pdf",
+      "edition_page_one_based": 10,
+      "edition_printed_page": 25,
+      "edition_locator": "4. BAILE; first two rows of edited melody; editorial bar numbers not equated with primary"
+    },
+    {
+      "event_id": "E179a:violin:sourcebar02:e3",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 3,
+      "kind": "note",
+      "strict_written_pitch_eligible": true,
+      "strict_duration_eligible": true,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": true,
+      "strict_joint_monophonic_eligible": true,
+      "written_pitches": [
+        "F#5"
+      ],
+      "written_pitch_indices": [
+        78
+      ],
+      "duration_quarters": "1",
+      "measure_offset_quarters": "2",
+      "bar_grid_onset_quarters": "2",
+      "diplomatic": {
+        "clef": "G2",
+        "meter_glyph": "compasillo/common-time form",
+        "written_type": "quarter",
+        "dots": 0,
+        "key_signature_sharps": [
+          "F",
+          "C"
+        ],
+        "local_accidental": null,
+        "key_accidental_applied": "sharp",
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 2,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        574,
+        185,
+        600,
+        280
+      ],
+      "source_bbox_scope": "event glyph and stem region",
+      "edition_path": "data/raw/music/Vega_1979_complete.pdf",
+      "edition_page_one_based": 10,
+      "edition_printed_page": 25,
+      "edition_locator": "4. BAILE; first two rows of edited melody; editorial bar numbers not equated with primary"
+    },
+    {
+      "event_id": "E179a:violin:sourcebar02:e4",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 2,
+      "event_in_measure": 4,
+      "kind": "note",
+      "strict_written_pitch_eligible": true,
+      "strict_duration_eligible": true,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": true,
+      "strict_joint_monophonic_eligible": true,
+      "written_pitches": [
+        "G5"
+      ],
+      "written_pitch_indices": [
+        79
+      ],
+      "duration_quarters": "1",
+      "measure_offset_quarters": "3",
+      "bar_grid_onset_quarters": "3",
+      "diplomatic": {
+        "clef": "G2",
+        "meter_glyph": "compasillo/common-time form",
+        "written_type": "quarter",
+        "dots": 0,
+        "key_signature_sharps": [
+          "F",
+          "C"
+        ],
+        "local_accidental": null,
+        "key_accidental_applied": null,
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 2,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        600,
+        185,
+        628,
+        280
+      ],
+      "source_bbox_scope": "event glyph and stem region",
+      "edition_path": "data/raw/music/Vega_1979_complete.pdf",
+      "edition_page_one_based": 10,
+      "edition_printed_page": 25,
+      "edition_locator": "4. BAILE; first two rows of edited melody; editorial bar numbers not equated with primary"
+    },
+    {
+      "event_id": "E179a:violin:sourcebar03:e1",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 1,
+      "kind": "note",
+      "strict_written_pitch_eligible": true,
+      "strict_duration_eligible": true,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": true,
+      "strict_joint_monophonic_eligible": true,
+      "written_pitches": [
+        "F#5"
+      ],
+      "written_pitch_indices": [
+        78
+      ],
+      "duration_quarters": "1",
+      "measure_offset_quarters": "0",
+      "bar_grid_onset_quarters": "4",
+      "diplomatic": {
+        "clef": "G2",
+        "meter_glyph": "compasillo/common-time form",
+        "written_type": "quarter",
+        "dots": 0,
+        "key_signature_sharps": [
+          "F",
+          "C"
+        ],
+        "local_accidental": null,
+        "key_accidental_applied": "sharp",
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 3,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        628,
+        185,
+        678,
+        280
+      ],
+      "source_bbox_scope": "event glyph and stem region",
+      "edition_path": "data/raw/music/Vega_1979_complete.pdf",
+      "edition_page_one_based": 10,
+      "edition_printed_page": 25,
+      "edition_locator": "4. BAILE; first two rows of edited melody; editorial bar numbers not equated with primary"
+    },
+    {
+      "event_id": "E179a:violin:sourcebar03:e2",
+      "work": "E179a",
+      "part": "violin",
+      "measure": 3,
+      "event_in_measure": 2,
+      "kind": "rest",
+      "strict_written_pitch_eligible": false,
+      "strict_duration_eligible": false,
+      "strict_onset_eligible": true,
+      "strict_timing_eligible": false,
+      "strict_joint_monophonic_eligible": false,
+      "written_pitches": null,
+      "written_pitch_indices": null,
+      "duration_quarters": null,
+      "measure_offset_quarters": "1",
+      "bar_grid_onset_quarters": "5",
+      "diplomatic": {
+        "rest_glyph": "7-like manuscript rest",
+        "written_type": null,
+        "dots": 0,
+        "tie_start": false,
+        "tie_stop": false
+      },
+      "source_folio": "E179 upper work",
+      "source_system": 1,
+      "source_measure_order_in_system": 3,
+      "source_path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "source_bbox": [
+        678,
+        190,
+        705,
+        245
+      ],
+      "source_bbox_scope": "rest glyph region"
+    }
+  ]
+}

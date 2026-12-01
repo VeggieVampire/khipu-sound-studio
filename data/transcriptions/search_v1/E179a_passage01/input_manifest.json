@@ -1,0 +1,33 @@
+[
+  {
+    "path": "data/raw/music/RBD/II_0344_0185.jpg",
+    "sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "bytes": 246931
+  },
+  {
+    "path": "data/raw/music/Vega_1979_complete.pdf",
+    "sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379",
+    "bytes": 1833013
+  },
+  {
+    "path": "data/transcriptions/transcribe_E179a_passage.py",
+    "sha256": "0c7ece544ba8b6e4f6800e62527541edc468b975e12cb7a23f85b0adf95de6a3",
+    "bytes": 6492,
+    "sha256_lf_normalized": "0c7ece544ba8b6e4f6800e62527541edc468b975e12cb7a23f85b0adf95de6a3"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_bar2_detail.png",
+    "sha256": "5924af6c74395c464d9beeb0c97f1e9c5f08153cf9e8d2c393524e9119b3ba46",
+    "bytes": 454816
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_review_1.png",
+    "sha256": "689cd4c9284154375c89bfdb342dbc95df3bccd69bfdf94898b352013424ca48",
+    "bytes": 702035
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_Vega_opening_detail.png",
+    "sha256": "49a21a88541933a19cd6d312af226b44d0ccc10effd4010cfd569adbf9978638",
+    "bytes": 50393
+  }
+]

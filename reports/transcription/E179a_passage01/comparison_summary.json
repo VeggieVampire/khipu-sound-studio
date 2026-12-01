@@ -1,0 +1,19 @@
+{
+  "query_notes": 5,
+  "query_music_windows": 1,
+  "shorter_queries_tested": false,
+  "source_sequences": 7966,
+  "source_khipus": 537,
+  "physical_eligible_cords": 114,
+  "twist_eligible_cords": 97,
+  "physical_windows_including_both_orientations": 344,
+  "twist_eligible_windows": 256,
+  "windows_missing_twist": 88,
+  "exact_timing_windows": 0,
+  "exact_direction_windows": 0,
+  "exact_joint_windows": 0,
+  "best_direction_hits": 3,
+  "rank_rule": "Direction mismatch fraction first; RMS centered log-gap shape error second; one best window per cord; five cords.",
+  "fixed_rule_constraint": "Target has consecutive ascending transitions. A binary S/Z state-change sign cannot produce +1,+1 consecutively; hence an exact direction/joint match is impossible under this fixed single-cord rule.",
+  "inference": "No null experiment or false-positive estimate; selected weak similarities are reported with failures. Accounting/group-boundary proxies were not substituted for individual knots."
+}

@@ -1,0 +1,7 @@
+event_id,part,source_bar,kind,pitch,onset_quarters,duration_quarters,strict_pitch,strict_timing,tie_start,tie_stop,source_bbox
+E179a:violin:sourcebar02:e1,violin,2,note,E5,0,3/2,True,True,False,False,"[485, 195, 548, 280]"
+E179a:violin:sourcebar02:e2,violin,2,note,E5,3/2,1/2,True,True,False,False,"[548, 195, 574, 280]"
+E179a:violin:sourcebar02:e3,violin,2,note,F#5,2,1,True,True,False,False,"[574, 185, 600, 280]"
+E179a:violin:sourcebar02:e4,violin,2,note,G5,3,1,True,True,False,False,"[600, 185, 628, 280]"
+E179a:violin:sourcebar03:e1,violin,3,note,F#5,4,1,True,True,False,False,"[628, 185, 678, 280]"
+E179a:violin:sourcebar03:e2,violin,3,rest,,5,,False,False,False,False,"[678, 190, 705, 245]"

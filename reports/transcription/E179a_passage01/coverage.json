@@ -1,0 +1,12 @@
+{
+  "source_bar2_notes": 4,
+  "source_bar3_prefix_notes": 1,
+  "terminal_rests": 1,
+  "strict_note_events": 5,
+  "strict_timing_note_events": 5,
+  "joint_events": 5,
+  "run_length": 5,
+  "source_bar2_quarters": "4",
+  "terminal_rest_duration_resolved": false,
+  "full_score_complete": false
+}

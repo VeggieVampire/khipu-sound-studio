@@ -1,0 +1,29 @@
+[
+  {
+    "path": "reports/transcription/source_regions/E179a_bar2_detail.png",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "crop_pixels": [
+      482,
+      195,
+      632,
+      375
+    ],
+    "scale": 8,
+    "sha256": "5924af6c74395c464d9beeb0c97f1e9c5f08153cf9e8d2c393524e9119b3ba46",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_Vega_opening_detail.png",
+    "origin": "data/raw/music/Vega_1979_complete.pdf",
+    "page_one_based": 10,
+    "clip_pdf_points": [
+      60,
+      328,
+      195,
+      410
+    ],
+    "scale": 7,
+    "sha256": "49a21a88541933a19cd6d312af226b44d0ccc10effd4010cfd569adbf9978638",
+    "origin_sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379"
+  }
+]

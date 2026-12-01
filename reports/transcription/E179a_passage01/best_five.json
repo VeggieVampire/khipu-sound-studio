@@ -1,0 +1,574 @@
+[
+  {
+    "sequence_id": "KH0360:p29:r0",
+    "khipu": "KH0360",
+    "cord": "p29",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 31,
+    "source_event_ids": [
+      "p29:token1",
+      "p29:token2",
+      "p29:token3",
+      "p29:token4",
+      "p29:token5"
+    ],
+    "source_tokens": [
+      "1E(5.0,S),1",
+      "1E(5.4,S),1",
+      "2L(6.0,Z),2",
+      "1E(7.0,S),1",
+      "5L(8.0,Z),5"
+    ],
+    "physical_coordinates_cm": [
+      "5",
+      "27/5",
+      "6",
+      "7",
+      "8"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "predicted_direction": [
+      0,
+      -1,
+      1,
+      -1
+    ],
+    "target_direction": [
+      0,
+      1,
+      1,
+      -1
+    ],
+    "physical_gaps_cm": [
+      "2/5",
+      "3/5",
+      "1",
+      "1"
+    ],
+    "target_onset_gaps_quarters": [
+      "3/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "global_scale": "15/4",
+    "scale_rule": "One rational global factor fixed by first gap; no per-event fitting.",
+    "mapped_gaps_quarters": [
+      "3/2",
+      "9/4",
+      "15/4",
+      "15/4"
+    ],
+    "timing_shape_error": 0.6032623867714803,
+    "timing_mismatching_transition_indices": [
+      2,
+      3,
+      4
+    ],
+    "direction_mismatching_transition_indices": [
+      2
+    ],
+    "direction_hits": 3,
+    "exact_timing": false,
+    "exact_direction": false,
+    "exact_joint": false,
+    "reading": "forward",
+    "events": 5,
+    "fraction_of_exported_passage": "5/5 notes",
+    "song": "E179a Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar_scope": "bar2 complete, bar3 first note; terminal rest excluded",
+    "music_event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "F#5",
+      "G5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "uncertainty": "Single-transcriber source reading. Rest duration unresolved but outside tested note run. No group-coordinate proxies.",
+    "status": "Exploratory five-note whole-passage query; no randomized/held-out significance result.",
+    "candidate_id": "E179a-P01-01"
+  },
+  {
+    "sequence_id": "KH0657:p1:r0",
+    "khipu": "KH0657",
+    "cord": "p1",
+    "source": "data/raw/fieldguide/KH0657.xlsx",
+    "source_row": 2,
+    "source_event_ids": [
+      "p1:token4",
+      "p1:token3",
+      "p1:token2",
+      "p1:token1",
+      "p1:token0"
+    ],
+    "source_tokens": [
+      "4L(15.5,Z),4",
+      "3L(12.5,Z),3",
+      "4L(8.5,Z),4",
+      "1E(5.0,S),1",
+      "1S(3.5,Z),10"
+    ],
+    "physical_coordinates_cm": [
+      "31/2",
+      "25/2",
+      "17/2",
+      "5",
+      "7/2"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "S",
+      "Z"
+    ],
+    "predicted_direction": [
+      0,
+      0,
+      1,
+      -1
+    ],
+    "target_direction": [
+      0,
+      1,
+      1,
+      -1
+    ],
+    "physical_gaps_cm": [
+      "3",
+      "4",
+      "7/2",
+      "3/2"
+    ],
+    "target_onset_gaps_quarters": [
+      "3/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "global_scale": "1/2",
+    "scale_rule": "One rational global factor fixed by first gap; no per-event fitting.",
+    "mapped_gaps_quarters": [
+      "3/2",
+      "2",
+      "7/4",
+      "3/4"
+    ],
+    "timing_shape_error": 0.6384185093025732,
+    "timing_mismatching_transition_indices": [
+      2,
+      3,
+      4
+    ],
+    "direction_mismatching_transition_indices": [
+      2
+    ],
+    "direction_hits": 3,
+    "exact_timing": false,
+    "exact_direction": false,
+    "exact_joint": false,
+    "reading": "reverse",
+    "events": 5,
+    "fraction_of_exported_passage": "5/5 notes",
+    "song": "E179a Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar_scope": "bar2 complete, bar3 first note; terminal rest excluded",
+    "music_event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "F#5",
+      "G5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "uncertainty": "Single-transcriber source reading. Rest duration unresolved but outside tested note run. No group-coordinate proxies.",
+    "status": "Exploratory five-note whole-passage query; no randomized/held-out significance result.",
+    "candidate_id": "E179a-P01-02"
+  },
+  {
+    "sequence_id": "KH0360:p30s1:r0",
+    "khipu": "KH0360",
+    "cord": "p30s1",
+    "source": "data/raw/fieldguide/KH0360.xlsx",
+    "source_row": 36,
+    "source_event_ids": [
+      "p30s1:token5",
+      "p30s1:token4",
+      "p30s1:token3",
+      "p30s1:token2",
+      "p30s1:token1"
+    ],
+    "source_tokens": [
+      "8L(12.0,Z),8",
+      "5L(10.0,Z),5",
+      "1E(7.4,S),1",
+      "1E(7.0,S),1",
+      "2L(4.0,Z),2"
+    ],
+    "physical_coordinates_cm": [
+      "12",
+      "10",
+      "37/5",
+      "7",
+      "4"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_direction": [
+      0,
+      1,
+      0,
+      -1
+    ],
+    "target_direction": [
+      0,
+      1,
+      1,
+      -1
+    ],
+    "physical_gaps_cm": [
+      "2",
+      "13/5",
+      "2/5",
+      "3"
+    ],
+    "target_onset_gaps_quarters": [
+      "3/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "global_scale": "3/4",
+    "scale_rule": "One rational global factor fixed by first gap; no per-event fitting.",
+    "mapped_gaps_quarters": [
+      "3/2",
+      "39/20",
+      "3/10",
+      "9/4"
+    ],
+    "timing_shape_error": 0.9650377540738038,
+    "timing_mismatching_transition_indices": [
+      2,
+      3,
+      4
+    ],
+    "direction_mismatching_transition_indices": [
+      3
+    ],
+    "direction_hits": 3,
+    "exact_timing": false,
+    "exact_direction": false,
+    "exact_joint": false,
+    "reading": "reverse",
+    "events": 5,
+    "fraction_of_exported_passage": "5/5 notes",
+    "song": "E179a Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar_scope": "bar2 complete, bar3 first note; terminal rest excluded",
+    "music_event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "F#5",
+      "G5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "uncertainty": "Single-transcriber source reading. Rest duration unresolved but outside tested note run. No group-coordinate proxies.",
+    "status": "Exploratory five-note whole-passage query; no randomized/held-out significance result.",
+    "candidate_id": "E179a-P01-03"
+  },
+  {
+    "sequence_id": "KH0332:p2s3:r0",
+    "khipu": "KH0332",
+    "cord": "p2s3",
+    "source": "data/raw/fieldguide/KH0332.xlsx",
+    "source_row": 11,
+    "source_event_ids": [
+      "p2s3:token0",
+      "p2s3:token1",
+      "p2s3:token2",
+      "p2s3:token3",
+      "p2s3:token4"
+    ],
+    "source_tokens": [
+      "1E(5.5,Z),1",
+      "4L(9.0,Z),4",
+      "1S(10.5,S),10",
+      "1S(12.5,S),10",
+      "1S(15.0,S),10"
+    ],
+    "physical_coordinates_cm": [
+      "11/2",
+      "9",
+      "21/2",
+      "25/2",
+      "15"
+    ],
+    "source_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S",
+      "S"
+    ],
+    "predicted_direction": [
+      0,
+      1,
+      0,
+      0
+    ],
+    "target_direction": [
+      0,
+      1,
+      1,
+      -1
+    ],
+    "physical_gaps_cm": [
+      "7/2",
+      "3/2",
+      "2",
+      "5/2"
+    ],
+    "target_onset_gaps_quarters": [
+      "3/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "global_scale": "3/7",
+    "scale_rule": "One rational global factor fixed by first gap; no per-event fitting.",
+    "mapped_gaps_quarters": [
+      "3/2",
+      "9/14",
+      "6/7",
+      "15/14"
+    ],
+    "timing_shape_error": 0.14558449838655418,
+    "timing_mismatching_transition_indices": [
+      2,
+      3,
+      4
+    ],
+    "direction_mismatching_transition_indices": [
+      3,
+      4
+    ],
+    "direction_hits": 2,
+    "exact_timing": false,
+    "exact_direction": false,
+    "exact_joint": false,
+    "reading": "forward",
+    "events": 5,
+    "fraction_of_exported_passage": "5/5 notes",
+    "song": "E179a Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar_scope": "bar2 complete, bar3 first note; terminal rest excluded",
+    "music_event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "F#5",
+      "G5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "uncertainty": "Single-transcriber source reading. Rest duration unresolved but outside tested note run. No group-coordinate proxies.",
+    "status": "Exploratory five-note whole-passage query; no randomized/held-out significance result.",
+    "candidate_id": "E179a-P01-04"
+  },
+  {
+    "sequence_id": "KH0289:p4:r0",
+    "khipu": "KH0289",
+    "cord": "p4",
+    "source": "data/raw/fieldguide/KH0289.xlsx",
+    "source_row": 5,
+    "source_event_ids": [
+      "p4:token1",
+      "p4:token2",
+      "p4:token3",
+      "p4:token4",
+      "p4:token5"
+    ],
+    "source_tokens": [
+      "8L(30.5,S),8",
+      "7L(45.0,S),7",
+      "7L(56.0,S),7",
+      "7L(69.5,S),7",
+      "1S(82.0,Z),10"
+    ],
+    "physical_coordinates_cm": [
+      "61/2",
+      "45",
+      "56",
+      "139/2",
+      "82"
+    ],
+    "source_twists": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_direction": [
+      0,
+      0,
+      0,
+      -1
+    ],
+    "target_direction": [
+      0,
+      1,
+      1,
+      -1
+    ],
+    "physical_gaps_cm": [
+      "29/2",
+      "11",
+      "27/2",
+      "25/2"
+    ],
+    "target_onset_gaps_quarters": [
+      "3/2",
+      "1/2",
+      "1",
+      "1"
+    ],
+    "global_scale": "3/29",
+    "scale_rule": "One rational global factor fixed by first gap; no per-event fitting.",
+    "mapped_gaps_quarters": [
+      "3/2",
+      "33/29",
+      "81/58",
+      "75/58"
+    ],
+    "timing_shape_error": 0.2976887636422048,
+    "timing_mismatching_transition_indices": [
+      2,
+      3,
+      4
+    ],
+    "direction_mismatching_transition_indices": [
+      2,
+      3
+    ],
+    "direction_hits": 2,
+    "exact_timing": false,
+    "exact_direction": false,
+    "exact_joint": false,
+    "reading": "forward",
+    "events": 5,
+    "fraction_of_exported_passage": "5/5 notes",
+    "song": "E179a Bayle del Chimo",
+    "part": "violin",
+    "source_bars": [
+      2,
+      3
+    ],
+    "source_bar_scope": "bar2 complete, bar3 first note; terminal rest excluded",
+    "music_event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "music_pitches": [
+      "E5",
+      "E5",
+      "F#5",
+      "G5",
+      "F#5"
+    ],
+    "music_onsets": [
+      "0",
+      "3/2",
+      "2",
+      "3",
+      "4"
+    ],
+    "uncertainty": "Single-transcriber source reading. Rest duration unresolved but outside tested note run. No group-coordinate proxies.",
+    "status": "Exploratory five-note whole-passage query; no randomized/held-out significance result.",
+    "candidate_id": "E179a-P01-05"
+  }
+]

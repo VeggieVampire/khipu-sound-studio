@@ -1,0 +1,56 @@
+[
+  {
+    "run_id": "E179a_passage01:pitch_direction:violin:r1",
+    "policy": "pitch_direction",
+    "part": "violin",
+    "event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "events": 5,
+    "measures": [
+      2,
+      3
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E179a_passage01:relative_timing:violin:r1",
+    "policy": "relative_timing",
+    "part": "violin",
+    "event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "events": 5,
+    "measures": [
+      2,
+      3
+    ],
+    "contains_chords": false
+  },
+  {
+    "run_id": "E179a_passage01:joint_pitch_timing:violin:r1",
+    "policy": "joint_pitch_timing",
+    "part": "violin",
+    "event_ids": [
+      "E179a:violin:sourcebar02:e1",
+      "E179a:violin:sourcebar02:e2",
+      "E179a:violin:sourcebar02:e3",
+      "E179a:violin:sourcebar02:e4",
+      "E179a:violin:sourcebar03:e1"
+    ],
+    "events": 5,
+    "measures": [
+      2,
+      3
+    ],
+    "contains_chords": false
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "schema": "khipu-music-search/1.0",
+  "strict_note_events": 5,
+  "unresolved_terminal_rests": 1,
+  "candidates_checked": 5,
+  "source_hashes_checked": 6,
+  "physical_windows": 344,
+  "twist_windows": 256,
+  "checks": [
+    "source bounds/hashes",
+    "written bar2 sum and consecutive offsets",
+    "pitch index spelling",
+    "null unresolved rest duration",
+    "no ties fabricated",
+    "run membership",
+    "exact physical coordinates and raw knot twists",
+    "fixed transition rule",
+    "global scaling/mismatches",
+    "search denominators"
+  ],
+  "limitation": "Structural and provenance checks; not an independent second-transcriber adjudication or statistical significance test."
+}

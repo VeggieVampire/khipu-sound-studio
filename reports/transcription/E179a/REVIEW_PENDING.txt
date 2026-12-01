@@ -17,3 +17,10 @@ A complete event inventory is not yet supplied for this work. No guessed pitches
 rest values or editorial bar-number mappings were added to the strict corpus.
 Next source pass must establish source bar/event segmentation and original
 note/rest values before entering the complete violin and bass parts together.
+
+PASSAGE CHECKPOINT UPDATE
+A five-note violin excerpt (primary bar2 plus bar3 first note) is now exported
+under data/transcriptions/search_v1/E179a_passage01/. The terminal rest onset is
+recorded with duration unresolved. See reports/transcription/E179a_passage01/.
+This supersedes the earlier statement that no event data exist; a full E179a
+inventory and bass reading remain incomplete.

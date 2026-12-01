@@ -1,0 +1,54 @@
+E179a passage01: strict excerpt and bounded exploratory comparison
+
+Export/schema: data/transcriptions/search_v1/E179a_passage01/,
+khipu-music-search/1.0. Primary source bars2–3 prefix, violin only.
+E5 E5 F#5 G5 F#5; onset gaps3/2,1/2,1,1; direction0,+1,+1,-1.
+All five notes have supported written pitch and timing. Following rest duration
+is null. The full score, bass and uncertain opening rest shapes remain outside
+this checkpoint. Exact source boxes/hashes and derivation provenance are supplied.
+
+Scope:7,966 individual-knot runs from537 khipus were considered. For a full five-
+event query,114 cords supplied344 positive-gap physical windows including both
+orientations. Of these,97 cords supplied256 windows with all S/Z twists;88
+physical windows lacked eligible twists. Missing data were not counted as failed
+pitch readings. One music query only; no shorter pattern was selected afterward.
+
+Five candidates, ranked by direction hits then centered log-gap shape error:
+1 KH0360 p29: twists S S Z S Z ->0,-1,+1,-1;3/4 directions correct.
+  Physical gaps2/5,3/5,1,1; scale15/4 ->3/2,9/4,15/4,15/4.
+  Direction mismatch attransition2; timing mismatches2,3,4.
+2 KH0657 p1: Z Z Z S Z ->0,0,+1,-1;3/4 directions correct.
+  Physical gaps3,4,7/2,3/2; scale1/2 ->3/2,2,7/4,3/4.
+  Direction mismatch2; timing mismatches2,3,4.
+3 KH0360 p30s1: Z Z S S Z ->0,+1,0,-1;3/4 correct.
+  Physical gaps2,13/5,2/5,3; scale3/4 ->3/2,39/20,3/10,9/4.
+  Direction mismatch3; timing mismatches2,3,4.
+4 KH0332 p2s3: Z Z S S S ->0,+1,0,0;2/4 correct.
+  Physical gaps7/2,3/2,2,5/2; scale3/7 ->3/2,9/14,6/7,15/14.
+  Direction mismatches3,4; timing mismatches2,3,4.
+5 KH0289 p4: S S S S Z ->0,0,0,-1;2/4 correct.
+  Physical gaps29/2,11,27/2,25/2; scale3/29 ->3/2,33/29,81/58,75/58.
+  Direction mismatches2,3; timing mismatches2,3,4.
+
+Music target for every row: direction0,+1,+1,-1; gaps3/2,1/2,1,1.
+Each query is5/5 exported notes, not a fraction of an untranscribed full score.
+Raw tokens/IDs/coordinates, source workbook rows and forward/reverse orientation
+are in best_five.json; CSV/HTML provide readable side-by-side records. One global
+rational timing scale is fixed from the first gap; no per-event fitting occurs.
+Shape error uses centered log gaps; it ranks relative shapes independently of
+that displayed scale. All eligible cord outcomes, including failures, are saved.
+
+Result:0 exact timing windows,0 exact direction windows,0 exact joint windows.
+Consecutive upward target changes cannot be produced by the binary-state single-
+cord transition-sign rule. That is a limitation of this particular fixed rule;
+this passage does not test complementary pairs or other previously separate
+hypotheses. No rule was changed to improve the similarities. Weak3/4 agreements
+are reported as requested, not promoted to successful musical decoding.
+No fresh random, accounting or unrelated-music controls were run; no significance
+or false-positive-rate claim is made for this selected exploratory ranking.
+
+Validation passed: source bounds and six hashes, rational source-bar sum and
+consecutive offsets, written pitch indices, null rest duration, explicit tie
+states, strict run membership, raw knot coordinates/twists, fixed-rule predictions,
+scales/mismatches and all search denominators. Independent second review remains
+outstanding. Full-score E179a work remains open after this useful passage.

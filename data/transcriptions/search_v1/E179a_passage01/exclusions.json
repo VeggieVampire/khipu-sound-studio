@@ -1,0 +1,9 @@
+[
+  {
+    "event_id": "E179a:violin:sourcebar03:e2",
+    "reasons": [
+      "terminal_rest_duration_not_adjudicated"
+    ],
+    "component": "duration; pitch inapplicable"
+  }
+]

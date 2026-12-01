@@ -1,0 +1,8 @@
+[
+  {
+    "event_id": "E179a:violin:sourcebar03:e2",
+    "scenario": "Terminal rest may be an eighth rest; not admitted to strict timing",
+    "candidate_duration_quarters": "1/2",
+    "strict_use_permitted": false
+  }
+]

@@ -73,3 +73,9 @@ UPDATE — E191b strict search v1
 Export: data/transcriptions/search_v1/E191b/. 13 joint runs>=4 cover160 events.
 Three m5 triplet timings are candidate-only; ornament bars11/16 are withheld
 from strict search and vocal pitch remains excluded. Validation passed.
+
+UPDATE — E179a passage01
+Five consecutive strict violin pitch/timing events broaden the corpus beyond
+Tupamaro. Terminal rest duration remains null; full E179a remains incomplete.
+All five best exploratory similarities fail whole-passage direction/timing.
+See E179a_passage01/REPORT.txt and validation.json.
