@@ -1,0 +1,68 @@
+Historical music corpus checkpoint — 2026-12-01
+
+Worktree: C:/Users/farro/codex-worktrees/khipu-song-transcription
+Branch: codex/song-transcription
+Base:6351ebbc837f64985bb97f5a12c3a1bfffacbfbb
+No applicable AGENTS.md found. Source-repository uncommitted work was preserved.
+All new/changed paths are under data/transcriptions/ or reports/transcription/.
+No shared dataset, raw source or khipu decoding rule was changed. No merge/push.
+
+Reviewable commits:
+ c347274 — E188 measures1–8 and32 exploratory candidates.
+ c805e76 — all33 E188 bars,307 events/319 noteheads, with reading flags.
+ 9699754 — all26 E191b bars,233 principal events/223 noteheads,4 separate graces,
+           plus expanded exploratory similarities and unsuccessful eligible cords.
+ 12700df — E188 strict export, primary system correction and bounded review.
+ 3f71eec — E191b strict export, primary triplet/ornament exclusions.
+ Subsequent manifest checkpoint records all20 works/18 byte-verified plates and
+ E179a inspection provenance. committed_changed_files.txt lists all changed paths.
+
+Machine-readable delivery:
+ data/transcriptions/E188_complete/{events.json,events.csv,notes.csv,diplomatic_notation.json}
+ data/transcriptions/E191b/{events.json,events.csv,notes.json,grace_notes.json,diplomatic_notation.json}
+ data/transcriptions/search_v1/{E188,E191b}/{events.json,events.csv,runs.json,
+   alternatives.json,exclusions.json,input_manifest.json,README.txt}
+ data/transcriptions/source_manifest.json — Tupamaro primary/edition sources.
+ data/transcriptions/corpus_source_manifest.{json,csv} — all20 work/plate links.
+ data/transcriptions/secondary_source_manifest.json — archived scholarly PDFs.
+ reports/transcription/tupamaro_comparisons/ —32 ranked exact similarities,
+   exact source/music events, transforms, mismatches, counts and unsuccessful cords.
+
+Strict>=4-event usable runs across the two works:
+ pitch only:31 runs /406 events;
+ timing only:20 runs /297 events;
+ joint pitch/timing:20 runs /219 events.
+Run families overlap and must not be summed as independent musical information.
+Long repeated accompaniment runs are simple/common patterns, not decoding proof.
+
+Notable exploratory similarities:
+ KH0679 p35 → E188 violin m4–6,8 notes,7/7 direction changes match.
+ KH0360 p29 → E191b violin m5–6,6 notes (E5 B5 B5 F#5 A5 G5),
+ direction +1,0,-1,+1,-1 matches Z,S,S,Z,S,Z. Timing and magnitude fail.
+ KH0477 p42 reverse → E191b violin m7–8,5-event rhythm shape match under
+ one scale; its unchanged twists fail that passage's pitch contour.
+No fresh randomized/accounting/unrelated-music controls were run for these new
+music targets. Search-selected similarities are not significance or decipherment.
+
+Validation passed:
+ python -B reports/transcription/validate_transcription.py (first checkpoint)
+ python -B reports/transcription/validate_complete.py
+ python -B reports/transcription/validate_E191b.py
+ python -B reports/transcription/validate_E188_search.py
+ python -B reports/transcription/validate_E191b_search.py
+ Source catalog generation also verifies all20 work entries against18 archived
+ download hashes. Checks cover rational sums/partial bars, IDs, written pitch
+ indexing, rests/chords, source bounds/hashes, exact candidate arithmetic, null
+ exclusions, eligible run coverage/contiguity, and repeat-boundary handling.
+ These are structural/source checks, not independent expert adjudication.
+
+Remaining uncertainty/work:
+ E188:17 accidental alternatives,156 unsupported primary tuplet timings;
+ written register/performance interpretation still needs independent review.
+ E191b:10 accidental alternatives, primary vocal clef,4 grace-note readings,
+ three m5 triplet durations. Ornament measures11/16 withheld from strict search.
+ Repeat starts/counts, sung text underlay and sounding/performed timing are not
+ silently reconstructed. Source notes and normalized candidates remain separate.
+ Both complete inventories are provisional where flagged; neither has an
+ independent second-transcriber signoff. Other18 codex inventories remain to be
+ transcribed. E179a source review has begun but is explicitly incomplete.

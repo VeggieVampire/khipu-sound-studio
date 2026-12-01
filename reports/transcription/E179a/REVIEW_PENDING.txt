@@ -1,0 +1,19 @@
+E179a — source review started; no completed event inventory claimed
+
+Primary: Real Biblioteca II/344 E179 upper work, II_0344_0185.jpg.
+Secondary: Vega1979, PDFpage10 /printed25, Baile del Chimo excerpt; Fernandez
+Calvo2013, PDFpage36 /printed379, discussion and facsimile incipit.
+All source hashes are in the owned corpus and secondary manifests; derived
+inspection image origins/crop/render details are in source_regions/E179a_derivation_manifest.json.
+
+The primary uses compasillo/common-time notation. Vega's edited melody applies
+4/8 and different bar divisions, including a pickup; his discussion explicitly
+addresses that reinterpretation. These layers cannot be merged into one silently
+normalized source. Older manuscript rest shapes at the opening and the final
+D.C.P.-like instruction need an explicit diplomatic reading before event indexing.
+They are not new pitch events. No automatic repeat target/count was inferred.
+
+A complete event inventory is not yet supplied for this work. No guessed pitches,
+rest values or editorial bar-number mappings were added to the strict corpus.
+Next source pass must establish source bar/event segmentation and original
+note/rest values before entering the complete violin and bass parts together.

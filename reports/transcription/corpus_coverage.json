@@ -1,0 +1,9 @@
+{
+  "works": 20,
+  "distinct_primary_plates": 18,
+  "source_hashes_verified": true,
+  "complete_event_inventories": 2,
+  "fully_independently_verified_inventories": 0,
+  "remaining_inventories": 18,
+  "note": "Older located_not_downloaded statuses are preserved as history, superseded by byte-verified local archived plates. No historical score is treated as evidence of pre-European performance."
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "path": "reports/transcription/source_regions/E179a_primary.png",
+    "sha256": "2114160028a41313ec3da2728875ef9061ce412524440eb48145327cc21f6074",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        230,
+        205,
+        1920,
+        370
+      ],
+      "scale": 2
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/Fernandez_page36.png",
+    "sha256": "2ceefd8fca47ee1f8016bed64bb15e2ff72f4457aa7e18f1a2c1aeb39f4b00ab",
+    "origin": "data/raw/music/Fernandez_Calvo_2013.pdf",
+    "origin_sha256": "858a9a2e08bbec4b8764bd3e51316c75f4f8355cfbcbb16557ab3ea66a03051a",
+    "transform": {
+      "page_one_based": 36,
+      "scale": 2
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/Vega_page10.png",
+    "sha256": "15eefaae48b570a509ba2a03c401c144fb2878e42b55be2896a85d08263a1d53",
+    "origin": "data/raw/music/Vega_1979_complete.pdf",
+    "origin_sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379",
+    "transform": {
+      "page_one_based": 10,
+      "scale": 2
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_opening_review.png",
+    "sha256": "f7ab86dd1a2c4685d6d2388de999f4a1fb904c2105aab3cfd56b1480a6b789c3",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        225,
+        180,
+        850,
+        370
+      ],
+      "scale": 4
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_Vega_melody_review.png",
+    "sha256": "c469a81fcac2866f23a69e899382f2aec74caa4a20f1b1d884a2bef2721f55a9",
+    "origin": "data/raw/music/Vega_1979_complete.pdf",
+    "origin_sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379",
+    "transform": {
+      "page_one_based": 10,
+      "clip_points": [
+        50,
+        365,
+        215,
+        595
+      ],
+      "scale": 5
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_review_1.png",
+    "sha256": "689cd4c9284154375c89bfdb342dbc95df3bccd69bfdf94898b352013424ca48",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        225,
+        180,
+        750,
+        375
+      ],
+      "scale": 4,
+      "annotations": "red source-x coordinate labels; original unmodified"
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_review_2.png",
+    "sha256": "5b679f78178d9c190a153f4d831639d9df4c7f5c2902179714c399d8f3d68e29",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        740,
+        180,
+        1240,
+        375
+      ],
+      "scale": 4,
+      "annotations": "red source-x coordinate labels; original unmodified"
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_review_3.png",
+    "sha256": "e0bef6dd2644b35cb8acdb40cf568957ac3b47b4e3081bd07550d6d8c502e5c0",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        1230,
+        180,
+        1740,
+        375
+      ],
+      "scale": 4,
+      "annotations": "red source-x coordinate labels; original unmodified"
+    },
+    "role": "inspection derivative; not a completed transcription"
+  },
+  {
+    "path": "reports/transcription/source_regions/E179a_review_4.png",
+    "sha256": "406e6272155faaad2888360aceb38bce363cdbc9dbe7801bb69d3101b1d6b646",
+    "origin": "data/raw/music/RBD/II_0344_0185.jpg",
+    "origin_sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+    "transform": {
+      "crop": [
+        1730,
+        180,
+        2200,
+        375
+      ],
+      "scale": 4,
+      "annotations": "red source-x coordinate labels; original unmodified"
+    },
+    "role": "inspection derivative; not a completed transcription"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "path": "data/raw/music/Vega_1979_complete.pdf",
+    "sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379",
+    "bytes": 1833013,
+    "role": "archived scholarly study; interpretations/edited notation distinct from primary source"
+  },
+  {
+    "path": "data/raw/music/Fernandez_Calvo_2013.pdf",
+    "sha256": "858a9a2e08bbec4b8764bd3e51316c75f4f8355cfbcbb16557ab3ea66a03051a",
+    "bytes": 3512790,
+    "role": "archived scholarly study; interpretations/edited notation distinct from primary source"
+  }
+]
