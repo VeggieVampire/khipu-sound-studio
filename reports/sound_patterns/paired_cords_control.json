@@ -1,0 +1,15 @@
+{
+  "scope": "Conditional diagnostic for selected p49/p50 pair, not a selection-corrected test across all pairings",
+  "same_count_orders": 6,
+  "matching_orders": 4,
+  "conditional_p": 0.6666666666666666,
+  "matching_twists": [
+    "SSZZ",
+    "SZZS",
+    "ZSSZ",
+    "ZZSS"
+  ],
+  "block_two_orders": 2,
+  "block_two_matching_orders": 2,
+  "block_two_p": 1.0
+}
