@@ -1,0 +1,250 @@
+{
+  "summary": {
+    "khipus_in_archive": 677,
+    "individual_runs": 7966,
+    "eight_event_windows": 18,
+    "individual_windows": 6,
+    "group_windows": 12,
+    "caveat": "Mappings and target patterns are fixed, but were discovered on this same archive. Group tokens can contain multiple knots and are not individual-note evidence. Forward and reverse windows overlap; counts are descriptive, not independent tests.",
+    "individual_knots": {
+      "repeat_then_rise": {
+        "other_khipus": [],
+        "exact_windows": 0
+      },
+      "alternating_repeat_fall": {
+        "other_khipus": [],
+        "exact_windows": 0
+      }
+    },
+    "recorded_group_tokens": {
+      "repeat_then_rise": {
+        "other_khipus": [],
+        "exact_windows": 0
+      },
+      "alternating_repeat_fall": {
+        "other_khipus": [],
+        "exact_windows": 0
+      }
+    }
+  },
+  "patterns": [
+    {
+      "id": "repeat_then_rise",
+      "original": "KH0671",
+      "mapping": {
+        "S": 0,
+        "Z": 1
+      },
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "alternating_repeat_fall",
+      "original": "KH0679",
+      "mapping": {
+        "S": -1,
+        "Z": 0
+      },
+      "target": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "khipu": "KH0671",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0671.xlsx",
+      "row": 2,
+      "tier": "individual_knots",
+      "sequence_id": "KH0671:p1:r0",
+      "pattern": "repeat_then_rise",
+      "original": "KH0671",
+      "reverse": false,
+      "start_in_reading": 0,
+      "twists": [
+        "S",
+        "Z",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "Z"
+      ],
+      "mapped": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "matching_transitions": 7,
+      "mapping": {
+        "S": 0,
+        "Z": 1
+      },
+      "exact": true
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "tier": "individual_knots",
+      "sequence_id": "KH0679:p35:r0",
+      "pattern": "alternating_repeat_fall",
+      "original": "KH0679",
+      "reverse": false,
+      "start_in_reading": 0,
+      "twists": [
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "mapped": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "target": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "matching_transitions": 7,
+      "mapping": {
+        "S": -1,
+        "Z": 0
+      },
+      "exact": true
+    },
+    {
+      "khipu": "KH0671",
+      "cord": "p1",
+      "source": "data/raw/fieldguide/KH0671.xlsx",
+      "row": 2,
+      "tier": "recorded_group_tokens",
+      "pattern": "repeat_then_rise",
+      "original": "KH0671",
+      "reverse": false,
+      "start_in_reading": 1,
+      "twists": [
+        "S",
+        "Z",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "Z"
+      ],
+      "mapped": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "target": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "matching_transitions": 7,
+      "mapping": {
+        "S": 0,
+        "Z": 1
+      },
+      "exact": true
+    },
+    {
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "row": 38,
+      "tier": "recorded_group_tokens",
+      "pattern": "alternating_repeat_fall",
+      "original": "KH0679",
+      "reverse": false,
+      "start_in_reading": 0,
+      "twists": [
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "mapped": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "target": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0
+      ],
+      "matching_transitions": 7,
+      "mapping": {
+        "S": -1,
+        "Z": 0
+      },
+      "exact": true
+    }
+  ]
+}
