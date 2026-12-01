@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "schema": "khipu-music-search/1.0",
+  "events": 233,
+  "run_records": 51,
+  "input_hashes_checked": 8,
+  "checks": [
+    "null exclusions",
+    "no vocal pitches/graces in strict pitch runs",
+    "source contiguity",
+    "repeat boundary breaks",
+    "partial-bar positions",
+    "exact binary/LF-canonical text hashes"
+  ],
+  "limitation": "Single-transcriber primary-aligned reading; no independent adjudication or significance claim."
+}

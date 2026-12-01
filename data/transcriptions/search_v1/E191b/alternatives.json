@@ -1,0 +1,1097 @@
+[
+  {
+    "event_id": "E191b:violin:m2:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m4:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m5:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false
+      }
+    }
+  },
+  {
+    "event_id": "E191b:violin:m5:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "F#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "F#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "4/3",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false
+      }
+    }
+  },
+  {
+    "event_id": "E191b:violin:m5:e5",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/3",
+    "candidate_measure_offset_quarters": "5/3",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": {
+        "actual": 3,
+        "normal": 2,
+        "numeral_explicit_in_edition": true,
+        "numeral_explicit_in_primary_review": false
+      }
+    }
+  },
+  {
+    "event_id": "E191b:violin:m6:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m8:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m11:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m11:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [],
+    "primary_pitch_candidates": [],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m11:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m11:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m16:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m16:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m16:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m17:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D4",
+        "D#4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m19:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m21:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m23:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:violin:m25:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5",
+        "D#5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m9:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [],
+    "primary_pitch_candidates": [],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m9:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [],
+    "primary_pitch_candidates": [],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m9:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m9:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m10:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m10:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m10:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m10:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "5/4",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m10:e5",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m11:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m11:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [],
+    "primary_pitch_candidates": [],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m11:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m11:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m12:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "3/4",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 1,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m12:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m12:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "G4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "G4"
+      ]
+    ],
+    "candidate_duration_quarters": "3/4",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 1,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m12:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m13:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m13:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m14:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m14:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D5"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D5"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m15:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m15:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m15:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m15:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "G4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "G4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m15:e5",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m16:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "B4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "B4"
+      ]
+    ],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m16:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m16:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "A4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "A4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m17:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "G4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "G4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m17:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1/2",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m17:e3",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/2",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "eighth",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m17:e4",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "D#4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "D4",
+        "D#4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "3/2",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m17:e5",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E4"
+      ]
+    ],
+    "candidate_duration_quarters": "1/4",
+    "candidate_measure_offset_quarters": "7/4",
+    "written": {
+      "type": "16th",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m18:e1",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [
+      "E4"
+    ],
+    "primary_pitch_candidates": [
+      [
+        "E4"
+      ]
+    ],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "0",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  },
+  {
+    "event_id": "E191b:voice:m18:e2",
+    "strict_use_permitted": false,
+    "scenario": "secondary edition and principal-note rhythm; source uncertainties unresolved",
+    "edition_pitches": [],
+    "primary_pitch_candidates": [],
+    "candidate_duration_quarters": "1",
+    "candidate_measure_offset_quarters": "1",
+    "written": {
+      "type": "quarter",
+      "dots": 0,
+      "tuplet": null
+    }
+  }
+]

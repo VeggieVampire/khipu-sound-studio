@@ -1,0 +1,45 @@
+[
+  {
+    "path": "data/transcriptions/E191b/events.json",
+    "sha256": "ea6efeaf92a448364fbbb6f282aa1382b7d5f01128a1ee004eecb18f1ed64348",
+    "bytes": 519081,
+    "sha256_lf_normalized": "82ce45c34c1976a4b7662db1c6c452ca0b0214c9168bf05556e49b3be899eb6a"
+  },
+  {
+    "path": "data/transcriptions/source_manifest.json",
+    "sha256": "e825afc06ad6be80305bf96d5db94d3a94e14d6543f61bb74ac5f0e860182394",
+    "bytes": 2604,
+    "sha256_lf_normalized": "f300f408cb11dd5d7785d2fbe8e300ac62315ae594fd3d67e41eea2a55597b94"
+  },
+  {
+    "path": "data/transcriptions/export_E191b_search.py",
+    "sha256": "24f6acd7f6b88e42d39a96d4d0bf5d2272eb6c0b0fcf2bd4b90ca71cef7a86c5",
+    "bytes": 7768,
+    "sha256_lf_normalized": "24f6acd7f6b88e42d39a96d4d0bf5d2272eb6c0b0fcf2bd4b90ca71cef7a86c5"
+  },
+  {
+    "path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "sha256": "64c53603c4085230a3ce306c4efff31d513530267bcd0b36161390603679f654",
+    "bytes": 239969
+  },
+  {
+    "path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "sha256": "2c8d1a8495d938d53b6fee081b3f9086d83824fcd9e8ba339f43235d724c39c8",
+    "bytes": 94276
+  },
+  {
+    "path": "reports/transcription/source_regions/E191b_primary_opening.png",
+    "sha256": "5864a53616d14d3e87ddf4885579bfc4da1c25ed0d98684a724ba056b5daefd1",
+    "bytes": 400056
+  },
+  {
+    "path": "reports/transcription/source_regions/E191b_primary_m5_8_review.png",
+    "sha256": "20b5ee50ae671973076919494927ec84756d68d1f367abc6b273de31aa28bd80",
+    "bytes": 470612
+  },
+  {
+    "path": "reports/transcription/source_regions/E191b_primary_m18_26_review.png",
+    "sha256": "2eb9559b9bbc5050a64dc87c2654572ea6a35be7ab6f0a21ef6ded10c1dc6f2f",
+    "bytes": 703620
+  }
+]

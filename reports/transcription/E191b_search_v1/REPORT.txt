@@ -1,0 +1,24 @@
+E191b strict consumer checkpoint
+
+A bounded primary-image pass confirms visible triplet numerals in violin bars
+1,3,18,20,22. The numeral for m5 remains unverified; three eighth-note candidate
+durations are now excluded from strict timing. Ten accidental alternatives,
+the primary vocal clef and four grace-note readings remain unresolved.
+
+Strict search withholds violin/voice ornament measures11/16 entirely and breaks
+at the internal repeat13/14. It retains the two partial bars without repairing or
+unfolding them. The complete provisional inventory is unchanged in principal
+pitches and candidate durations. This export adds conservative component-specific
+eligibility, null unsupported values, runs, separate alternatives and input hashes.
+
+For>=4-event runs:14 pitch runs/168 events;13 timing runs/205 events;
+13 joint runs/160 events. The longest43-event run is repetitive bass material;
+its length is not itself evidence of decoding. Exact fields and totals are in
+coverage.json; sources and review decisions are in source_review.json.
+
+Validation passed for233 records and51 runs: null exclusions, no vocal/grace
+pitch leakage, consecutive source events, repeat boundary breaks, partial-bar
+positions and eight input hashes. Updated exploratory candidates still include
+KH0360 p29's six-note E191b direction similarity, not a timing/magnitude match.
+All32 selected candidate records passed source/target arithmetic checks. No fresh
+significance test was run. Earlier failed experiments and checkpoint data remain.

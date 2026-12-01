@@ -235,7 +235,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -309,7 +310,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -383,7 +385,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -878,7 +881,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -952,7 +956,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -1026,7 +1031,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -1521,7 +1527,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": false
           }
         },
         "notes": [
@@ -1554,9 +1561,9 @@
           83
         ]
       },
-      "primary_duration_quarters": "1/3",
+      "primary_duration_quarters": null,
       "strict_pitch_eligible": true,
-      "strict_rhythm_eligible": true,
+      "strict_rhythm_eligible": false,
       "fermata_edition": false,
       "tie_start": false,
       "tie_stop": false,
@@ -1595,7 +1602,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": false
           }
         },
         "notes": [
@@ -1628,9 +1636,9 @@
           78
         ]
       },
-      "primary_duration_quarters": "1/3",
+      "primary_duration_quarters": null,
       "strict_pitch_eligible": true,
-      "strict_rhythm_eligible": true,
+      "strict_rhythm_eligible": false,
       "fermata_edition": false,
       "tie_start": false,
       "tie_stop": false,
@@ -1669,7 +1677,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": false
           }
         },
         "notes": [
@@ -1702,9 +1711,9 @@
           81
         ]
       },
-      "primary_duration_quarters": "1/3",
+      "primary_duration_quarters": null,
       "strict_pitch_eligible": true,
-      "strict_rhythm_eligible": true,
+      "strict_rhythm_eligible": false,
       "fermata_edition": false,
       "tie_start": false,
       "tie_stop": false,
@@ -5214,7 +5223,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -5288,7 +5298,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -5362,7 +5373,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -5857,7 +5869,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -5931,7 +5944,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -6005,7 +6019,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -6500,7 +6515,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -6574,7 +6590,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [
@@ -6648,7 +6665,8 @@
           "tuplet": {
             "actual": 3,
             "normal": 2,
-            "numeral_explicit_in_edition": true
+            "numeral_explicit_in_edition": true,
+            "numeral_explicit_in_primary_review": true
           }
         },
         "notes": [

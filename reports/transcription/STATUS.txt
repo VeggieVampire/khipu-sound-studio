@@ -68,3 +68,8 @@ Read E188_search_v1/REPORT.txt before consuming inventory candidates.
 Strict export: data/transcriptions/search_v1/E188/. Seven joint runs>=4 contain
 59 events. Primary source mapping corrected;156 durations and17 accidentals remain
 unresolved. No previous uncertain reading was promoted without evidence.
+
+UPDATE — E191b strict search v1
+Export: data/transcriptions/search_v1/E191b/. 13 joint runs>=4 cover160 events.
+Three m5 triplet timings are candidate-only; ornament bars11/16 are withheld
+from strict search and vocal pitch remains excluded. Validation passed.

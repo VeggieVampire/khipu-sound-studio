@@ -58,15 +58,16 @@ def main():
                         key_signature_accidental='sharp' if p.startswith('F') else None,strict_pitch_eligible=not chromatic and part!='voice')]
                 triple=d=='1/3'
                 written=dict(type='eighth' if triple or d in ['1/2','3/4'] else ('16th' if d=='1/4' else 'quarter'),dots=int(d=='3/4'),
-                             tuplet={'actual':3,'normal':2,'numeral_explicit_in_edition':True} if triple else None)
+                             tuplet={'actual':3,'normal':2,'numeral_explicit_in_edition':True,'numeral_explicit_in_primary_review':bar in [1,3,18,20,22]} if triple else None)
                 lyric=next(ly,None) if part=='voice' and not rest else None
                 e=dict(event_id=uid,part=part,measure=bar,event_in_measure=slot,kind='rest' if rest else 'note',
                        diplomatic=dict(written=written,notes=nr,explicit_rest=rest,primary_clef='C1 probable; confirm independently' if part=='voice' else ('G2' if part=='violin' else 'F4'),
                                        edition_clef='F4' if part=='bass' else 'G2',edition_lyric=lyric,primary_lyric_transcribed=False),
                        normalized=dict(onset_quarters=str(start[bar]+offset),measure_offset_quarters=str(offset),duration_quarters=d,pitches=[] if rest else [p],pitches_midi=[] if rest else [midi(p)]),
-                       primary_duration_quarters=d,strict_pitch_eligible=not chromatic and not rest and part!='voice',strict_rhythm_eligible=True,
+                       primary_duration_quarters=None if triple and bar==5 else d,strict_pitch_eligible=not chromatic and not rest and part!='voice',strict_rhythm_eligible=not(triple and bar==5),
                        fermata_edition=(bar==11 and slot==1 and part=='voice') or (bar==16 and slot==1),tie_start=False,tie_stop=False,**location)
                 events.append(e);offset+=F(d)
+                if triple and bar==5:uncertain.append(dict(event_id=uid,kind='primary_tuplet_numeral_unverified',edition_duration_quarters=d,action='Primary m5 numeral not visible; candidate triplet duration excluded from strict timing.',**location))
                 if not rest:notes.append(dict(event_id=uid,part=part,measure=bar,pitch=p,midi=midi(p),strict_pitch_eligible=not chromatic and part!='voice'))
                 if chromatic:uncertain.append(dict(event_id=uid,kind='primary_accidental',primary_candidates=nr[0]['primary_pitch_candidates'],
                     action='Secondary sharp retained as candidate; excludes strict pitch until primary glyph independently resolved.',**location))

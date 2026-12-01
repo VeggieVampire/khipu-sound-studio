@@ -1,0 +1,342 @@
+[
+  {
+    "event_id": "E191b:violin:m2:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m4:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m5:e3",
+    "reasons": [
+      "primary_tuplet_numeral_unverified"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m5:e4",
+    "reasons": [
+      "primary_tuplet_numeral_unverified",
+      "earlier_duration_in_same_bar_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m5:e5",
+    "reasons": [
+      "primary_tuplet_numeral_unverified",
+      "earlier_duration_in_same_bar_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m6:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m8:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m11:e1",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m11:e2",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m11:e3",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m11:e4",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m16:e1",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m16:e2",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m16:e3",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m17:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m19:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m21:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m23:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:violin:m25:e4",
+    "reasons": [
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m9:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m9:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m9:e3",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m9:e4",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m10:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m10:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m10:e3",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m10:e4",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m10:e5",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m11:e1",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m11:e2",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m11:e3",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m11:e4",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m12:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m12:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m12:e3",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m12:e4",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m13:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m13:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m14:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m14:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m15:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m15:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m15:e3",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m15:e4",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m15:e5",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m16:e1",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m16:e2",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m16:e3",
+    "reasons": [
+      "ornament_glyph_or_placement_pending_review; principal measure withheld",
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m17:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m17:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m17:e3",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m17:e4",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld",
+      "primary_accidental_unresolved"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m17:e5",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m18:e1",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  },
+  {
+    "event_id": "E191b:voice:m18:e2",
+    "reasons": [
+      "primary_vocal_clef_pending_confirmation; pitch withheld"
+    ]
+  }
+]

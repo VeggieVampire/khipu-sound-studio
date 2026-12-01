@@ -9,7 +9,7 @@
   "models": {
     "rhythm": {
       "source_windows_tested": 1694,
-      "exact_source_target_window_pairs": 5834,
+      "exact_source_target_window_pairs": 5787,
       "eligible_cords": 380,
       "eligible_cords_without_exact_match": 347,
       "cords_with_any_exact_match": 33,

@@ -26,3 +26,10 @@ Validation passed: 78 coverage records, unique event IDs, rational sums includin
 the two partial bars, continuity, source bounds and hashes, null grace timing,
 no inferred repeat unfolding, and exact source/target arithmetic for32 ranked
 comparisons. Run python -B reports/transcription/validate_E191b.py.
+
+STRICT-SEARCH UPDATE
+Primary review does not securely verify the m5 triplet numeral. Its three
+eighth-note timings are now candidate-only. The strict export additionally
+withholds violin/voice ornament bars11/16 and all vocal pitches pending review.
+See data/transcriptions/search_v1/E191b/README.txt. Principal pitches and
+normalized candidate durations are unchanged.

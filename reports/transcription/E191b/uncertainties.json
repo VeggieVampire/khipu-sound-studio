@@ -60,6 +60,87 @@
     "edition_measure_order_in_system": 4
   },
   {
+    "event_id": "E191b:violin:m5:e3",
+    "kind": "primary_tuplet_numeral_unverified",
+    "edition_duration_quarters": "1/3",
+    "action": "Primary m5 numeral not visible; candidate triplet duration excluded from strict timing.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "event_id": "E191b:violin:m5:e4",
+    "kind": "primary_tuplet_numeral_unverified",
+    "edition_duration_quarters": "1/3",
+    "action": "Primary m5 numeral not visible; candidate triplet duration excluded from strict timing.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "event_id": "E191b:violin:m5:e5",
+    "kind": "primary_tuplet_numeral_unverified",
+    "edition_duration_quarters": "1/3",
+    "action": "Primary m5 numeral not visible; candidate triplet duration excluded from strict timing.",
+    "primary_path": "data/raw/music/RBD/II_0344_0197.jpg",
+    "primary_bbox": [
+      235,
+      826,
+      2185,
+      925
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E191 lower work",
+    "source_system": 1,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tuppamaro_E191b_reproduction.jpg",
+    "edition_bbox": [
+      30,
+      16,
+      475,
+      62
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 5
+  },
+  {
     "event_id": "E191b:violin:m6:e4",
     "kind": "primary_accidental",
     "primary_candidates": [
