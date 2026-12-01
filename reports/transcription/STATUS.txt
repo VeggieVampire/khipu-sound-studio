@@ -49,3 +49,9 @@ Remaining work
   inputs are already in the base commit. The newer uncommitted PROGRESS.md and
   SOURCES.md were read without copying; their origin/hashes are retained in
   source_context_manifest.json. Original-folder changes remain untouched.
+
+UPDATE — E188 complete inventory
+The earlier Remaining work item “measures 9–34” is superseded: E188 has 33
+measures, now all inventoried under data/transcriptions/E188_complete/.
+See reports/transcription/E188_complete/REPORT.txt and validation.json.
+307 events / 319 noteheads; flagged readings remain provisional. E191b is next.

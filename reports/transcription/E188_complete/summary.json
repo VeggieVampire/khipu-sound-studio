@@ -1,0 +1,14 @@
+{
+  "work_id": "E188",
+  "measures": 33,
+  "part_measure_records": 99,
+  "events": 307,
+  "noteheads": 319,
+  "rests": 8,
+  "blank_voice_measures": 16,
+  "chord_events": 10,
+  "strict_pitch_noteheads": 302,
+  "flagged_rhythm_events": 153,
+  "full_event_coverage": true,
+  "all_readings_certain": false
+}

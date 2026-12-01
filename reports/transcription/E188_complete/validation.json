@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "work": "E188",
+  "measures": 33,
+  "part_measure_records": 99,
+  "events": 307,
+  "noteheads": 319,
+  "source_hashes_checked": 4,
+  "checkpoint_events_unchanged": 52,
+  "independent_transcription_review": false,
+  "limitation": "Validates structure, provenance and flagged-state consistency; does not adjudicate uncertain glyphs or candidate tuplets."
+}

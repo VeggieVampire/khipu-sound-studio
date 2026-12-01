@@ -1,0 +1,5158 @@
+[
+  {
+    "id": "U-E188-violin-m2-D5",
+    "event_id": "E188:violin:m2:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      395,
+      265,
+      526,
+      350
+    ],
+    "primary_bbox_scope": "measure",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      155,
+      18,
+      217,
+      63
+    ],
+    "edition_bbox_scope": "measure",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m4-D5",
+    "event_id": "E188:violin:m4:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      622,
+      265,
+      733,
+      350
+    ],
+    "primary_bbox_scope": "measure",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      277,
+      18,
+      345,
+      63
+    ],
+    "edition_bbox_scope": "measure",
+    "edition_system": 1,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m8-D5",
+    "event_id": "E188:violin:m8:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      1081,
+      265,
+      1206,
+      350
+    ],
+    "primary_bbox_scope": "measure",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      45,
+      150,
+      120,
+      185
+    ],
+    "edition_bbox_scope": "measure",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m13-D5",
+    "event_id": "E188:violin:m13:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 13,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m14-D5",
+    "event_id": "E188:violin:m14:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m14-tuplet",
+    "event_id": "E188:violin:m14:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m14-C5",
+    "event_id": "E188:violin:m14:e3",
+    "kind": "primary_accidental",
+    "edition_pitch": "C#5",
+    "primary_candidates": [
+      "C5",
+      "C#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m14-tuplet",
+    "event_id": "E188:violin:m14:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m14-D5",
+    "event_id": "E188:violin:m14:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m14-tuplet",
+    "event_id": "E188:violin:m14:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      149,
+      544,
+      191
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m15-D5",
+    "event_id": "E188:violin:m15:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 15,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m16-D5",
+    "event_id": "E188:violin:m16:e2",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m16-tuplet",
+    "event_id": "E188:violin:m16:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m16-C5",
+    "event_id": "E188:violin:m16:e3",
+    "kind": "primary_accidental",
+    "edition_pitch": "C#5",
+    "primary_candidates": [
+      "C5",
+      "C#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m16-tuplet",
+    "event_id": "E188:violin:m16:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m16-D5",
+    "event_id": "E188:violin:m16:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m16-tuplet",
+    "event_id": "E188:violin:m16:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      255,
+      2140,
+      350
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m20-tuplet",
+    "event_id": "E188:violin:m20:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m20-tuplet",
+    "event_id": "E188:violin:m20:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m20-tuplet",
+    "event_id": "E188:violin:m20:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m21-tuplet",
+    "event_id": "E188:violin:m21:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m21-tuplet",
+    "event_id": "E188:violin:m21:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m21-tuplet",
+    "event_id": "E188:violin:m21:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      275,
+      544,
+      313
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-violin-m22-tuplet",
+    "event_id": "E188:violin:m22:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m22-tuplet",
+    "event_id": "E188:violin:m22:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m22-D5",
+    "event_id": "E188:violin:m22:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m22-tuplet",
+    "event_id": "E188:violin:m22:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m23-tuplet",
+    "event_id": "E188:violin:m23:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m23-tuplet",
+    "event_id": "E188:violin:m23:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m23-tuplet",
+    "event_id": "E188:violin:m23:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m24-tuplet",
+    "event_id": "E188:violin:m24:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m24-tuplet",
+    "event_id": "E188:violin:m24:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m24-D5",
+    "event_id": "E188:violin:m24:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m24-tuplet",
+    "event_id": "E188:violin:m24:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m25-tuplet",
+    "event_id": "E188:violin:m25:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m25-tuplet",
+    "event_id": "E188:violin:m25:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m25-tuplet",
+    "event_id": "E188:violin:m25:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      550,
+      2140,
+      640
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m26-tuplet",
+    "event_id": "E188:violin:m26:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-violin-m26-tuplet",
+    "event_id": "E188:violin:m26:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-violin-m26-tuplet",
+    "event_id": "E188:violin:m26:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-violin-m27-tuplet",
+    "event_id": "E188:violin:m27:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m27-tuplet",
+    "event_id": "E188:violin:m27:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m27-tuplet",
+    "event_id": "E188:violin:m27:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      407,
+      544,
+      446
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-violin-m28-tuplet",
+    "event_id": "E188:violin:m28:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m28-tuplet",
+    "event_id": "E188:violin:m28:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m28-tuplet",
+    "event_id": "E188:violin:m28:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-violin-m29-tuplet",
+    "event_id": "E188:violin:m29:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m29-tuplet",
+    "event_id": "E188:violin:m29:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m29-tuplet",
+    "event_id": "E188:violin:m29:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-violin-m30-tuplet",
+    "event_id": "E188:violin:m30:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m30-tuplet",
+    "event_id": "E188:violin:m30:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m30-D5",
+    "event_id": "E188:violin:m30:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m30-tuplet",
+    "event_id": "E188:violin:m30:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-violin-m31-tuplet",
+    "event_id": "E188:violin:m31:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m31-tuplet",
+    "event_id": "E188:violin:m31:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m31-tuplet",
+    "event_id": "E188:violin:m31:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-violin-m32-tuplet",
+    "event_id": "E188:violin:m32:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-violin-m32-tuplet",
+    "event_id": "E188:violin:m32:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-violin-m32-tuplet",
+    "event_id": "E188:violin:m32:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      860,
+      2140,
+      945
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      530,
+      544,
+      571
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m17-tuplet",
+    "event_id": "E188:voice:m17:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m17-tuplet",
+    "event_id": "E188:voice:m17:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m17-tuplet",
+    "event_id": "E188:voice:m17:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m18-tuplet",
+    "event_id": "E188:voice:m18:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m18-tuplet",
+    "event_id": "E188:voice:m18:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m18-tuplet",
+    "event_id": "E188:voice:m18:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m19-tuplet",
+    "event_id": "E188:voice:m19:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m19-tuplet",
+    "event_id": "E188:voice:m19:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m19-tuplet",
+    "event_id": "E188:voice:m19:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m20-tuplet",
+    "event_id": "E188:voice:m20:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m20-tuplet",
+    "event_id": "E188:voice:m20:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m20-tuplet",
+    "event_id": "E188:voice:m20:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m21-tuplet",
+    "event_id": "E188:voice:m21:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-voice-m21-tuplet",
+    "event_id": "E188:voice:m21:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-voice-m21-tuplet",
+    "event_id": "E188:voice:m21:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      314,
+      544,
+      361
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-voice-m22-tuplet",
+    "event_id": "E188:voice:m22:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m22-tuplet",
+    "event_id": "E188:voice:m22:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m22-D5",
+    "event_id": "E188:voice:m22:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m22-tuplet",
+    "event_id": "E188:voice:m22:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m23-tuplet",
+    "event_id": "E188:voice:m23:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m23-tuplet",
+    "event_id": "E188:voice:m23:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m23-tuplet",
+    "event_id": "E188:voice:m23:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m24-tuplet",
+    "event_id": "E188:voice:m24:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m24-tuplet",
+    "event_id": "E188:voice:m24:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m24-D5",
+    "event_id": "E188:voice:m24:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m24-tuplet",
+    "event_id": "E188:voice:m24:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m25-tuplet",
+    "event_id": "E188:voice:m25:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m25-tuplet",
+    "event_id": "E188:voice:m25:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m25-tuplet",
+    "event_id": "E188:voice:m25:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      650,
+      2140,
+      755
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 9,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m26-tuplet",
+    "event_id": "E188:voice:m26:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m26-tuplet",
+    "event_id": "E188:voice:m26:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m26-tuplet",
+    "event_id": "E188:voice:m26:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m27-tuplet",
+    "event_id": "E188:voice:m27:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m27-tuplet",
+    "event_id": "E188:voice:m27:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m27-tuplet",
+    "event_id": "E188:voice:m27:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      445,
+      544,
+      483
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-voice-m28-tuplet",
+    "event_id": "E188:voice:m28:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m28-tuplet",
+    "event_id": "E188:voice:m28:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m28-tuplet",
+    "event_id": "E188:voice:m28:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-voice-m29-tuplet",
+    "event_id": "E188:voice:m29:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m29-tuplet",
+    "event_id": "E188:voice:m29:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m29-tuplet",
+    "event_id": "E188:voice:m29:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-voice-m30-tuplet",
+    "event_id": "E188:voice:m30:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m30-tuplet",
+    "event_id": "E188:voice:m30:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m30-D5",
+    "event_id": "E188:voice:m30:e4",
+    "kind": "primary_accidental",
+    "edition_pitch": "D#5",
+    "primary_candidates": [
+      "D5",
+      "D#5"
+    ],
+    "comment": "Explicit/carried secondary-edition sharp retained only as a flagged normalized candidate; not guessed into a strict primary pitch.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m30-tuplet",
+    "event_id": "E188:voice:m30:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-voice-m31-tuplet",
+    "event_id": "E188:voice:m31:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m31-tuplet",
+    "event_id": "E188:voice:m31:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m31-tuplet",
+    "event_id": "E188:voice:m31:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-voice-m32-tuplet",
+    "event_id": "E188:voice:m32:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m32-tuplet",
+    "event_id": "E188:voice:m32:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-voice-m32-tuplet",
+    "event_id": "E188:voice:m32:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      955,
+      2140,
+      1065
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      575,
+      544,
+      612
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m11-tuplet",
+    "event_id": "E188:bass:m11:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 11,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m11-tuplet",
+    "event_id": "E188:bass:m11:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 11,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m11-tuplet",
+    "event_id": "E188:bass:m11:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 11,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m12-tuplet",
+    "event_id": "E188:bass:m12:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 12,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m12-tuplet",
+    "event_id": "E188:bass:m12:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 12,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m12-tuplet",
+    "event_id": "E188:bass:m12:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 12,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m13-tuplet",
+    "event_id": "E188:bass:m13:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 13,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m13-tuplet",
+    "event_id": "E188:bass:m13:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 13,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m13-tuplet",
+    "event_id": "E188:bass:m13:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 13,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m14-tuplet",
+    "event_id": "E188:bass:m14:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m14-tuplet",
+    "event_id": "E188:bass:m14:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m14-tuplet",
+    "event_id": "E188:bass:m14:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 14,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      232,
+      544,
+      262
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 2,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m15-tuplet",
+    "event_id": "E188:bass:m15:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 15,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m15-tuplet",
+    "event_id": "E188:bass:m15:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 15,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m15-tuplet",
+    "event_id": "E188:bass:m15:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 15,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m16-tuplet",
+    "event_id": "E188:bass:m16:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m16-tuplet",
+    "event_id": "E188:bass:m16:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m16-tuplet",
+    "event_id": "E188:bass:m16:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      455,
+      2140,
+      545
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 1,
+    "source_measure_order_in_system": 16,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m18-tuplet",
+    "event_id": "E188:bass:m18:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m18-tuplet",
+    "event_id": "E188:bass:m18:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m18-tuplet",
+    "event_id": "E188:bass:m18:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m19-tuplet",
+    "event_id": "E188:bass:m19:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m19-tuplet",
+    "event_id": "E188:bass:m19:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m19-tuplet",
+    "event_id": "E188:bass:m19:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m20-tuplet",
+    "event_id": "E188:bass:m20:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m20-tuplet",
+    "event_id": "E188:bass:m20:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m20-tuplet",
+    "event_id": "E188:bass:m20:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m21-tuplet",
+    "event_id": "E188:bass:m21:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m21-tuplet",
+    "event_id": "E188:bass:m21:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m21-tuplet",
+    "event_id": "E188:bass:m21:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      365,
+      544,
+      399
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 3,
+    "edition_measure_order_in_system": 7
+  },
+  {
+    "id": "U-E188-bass-m22-tuplet",
+    "event_id": "E188:bass:m22:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m22-tuplet",
+    "event_id": "E188:bass:m22:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m22-tuplet",
+    "event_id": "E188:bass:m22:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m23-tuplet",
+    "event_id": "E188:bass:m23:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m23-tuplet",
+    "event_id": "E188:bass:m23:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m23-tuplet",
+    "event_id": "E188:bass:m23:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m24-tuplet",
+    "event_id": "E188:bass:m24:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m24-tuplet",
+    "event_id": "E188:bass:m24:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m24-tuplet",
+    "event_id": "E188:bass:m24:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      775,
+      2140,
+      855
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 2,
+    "source_measure_order_in_system": 8,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m26-tuplet",
+    "event_id": "E188:bass:m26:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m26-tuplet",
+    "event_id": "E188:bass:m26:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m26-tuplet",
+    "event_id": "E188:bass:m26:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 1,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m27-tuplet",
+    "event_id": "E188:bass:m27:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m27-tuplet",
+    "event_id": "E188:bass:m27:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m27-tuplet",
+    "event_id": "E188:bass:m27:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 2,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      490,
+      544,
+      523
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 4,
+    "edition_measure_order_in_system": 6
+  },
+  {
+    "id": "U-E188-bass-m28-tuplet",
+    "event_id": "E188:bass:m28:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m28-tuplet",
+    "event_id": "E188:bass:m28:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m28-tuplet",
+    "event_id": "E188:bass:m28:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 3,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 1
+  },
+  {
+    "id": "U-E188-bass-m29-tuplet",
+    "event_id": "E188:bass:m29:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m29-tuplet",
+    "event_id": "E188:bass:m29:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m29-tuplet",
+    "event_id": "E188:bass:m29:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 4,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 2
+  },
+  {
+    "id": "U-E188-bass-m30-tuplet",
+    "event_id": "E188:bass:m30:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m30-tuplet",
+    "event_id": "E188:bass:m30:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m30-tuplet",
+    "event_id": "E188:bass:m30:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 5,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 3
+  },
+  {
+    "id": "U-E188-bass-m31-tuplet",
+    "event_id": "E188:bass:m31:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m31-tuplet",
+    "event_id": "E188:bass:m31:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m31-tuplet",
+    "event_id": "E188:bass:m31:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 6,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 4
+  },
+  {
+    "id": "U-E188-bass-m32-tuplet",
+    "event_id": "E188:bass:m32:e2",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m32-tuplet",
+    "event_id": "E188:bass:m32:e3",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-bass-m32-tuplet",
+    "event_id": "E188:bass:m32:e4",
+    "kind": "implicit_tuplet_continuation",
+    "written_value": "eighth note without repeated numeral in edition",
+    "normalized_candidate_quarters": "1/3",
+    "alternative_unmodified_eighth_quarters": "1/2",
+    "action": "Strict timing excluded; original note value retained separately.",
+    "primary_path": "data/raw/music/RBD/II_0344_0194.jpg",
+    "primary_bbox": [
+      225,
+      1070,
+      2140,
+      1155
+    ],
+    "primary_bbox_scope": "whole_part_system",
+    "source_folio": "E188",
+    "source_system": 3,
+    "source_measure_order_in_system": 7,
+    "edition_path": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+    "edition_bbox": [
+      40,
+      611,
+      544,
+      649
+    ],
+    "edition_bbox_scope": "whole_part_system",
+    "edition_system": 5,
+    "edition_measure_order_in_system": 5
+  },
+  {
+    "id": "U-E188-repeat-target",
+    "kind": "repeat",
+    "measure": 33,
+    "source_notation": "end-repeat barline, no explicit opening repeat",
+    "normalized_repeat_target": null,
+    "action": "Do not unfold or choose a repeat target silently."
+  },
+  {
+    "id": "U-E188-register",
+    "kind": "performance_register",
+    "measure": 32,
+    "parts": [
+      "voice",
+      "violin"
+    ],
+    "written_movement": [
+      "E4",
+      "A5"
+    ],
+    "comment": "Large written leap retained as read; no octave correction or historical sounding register inferred. Independent review requested."
+  }
+]

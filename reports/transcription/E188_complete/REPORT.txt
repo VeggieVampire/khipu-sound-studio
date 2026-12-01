@@ -1,0 +1,35 @@
+E188 — complete written-order inventory, provisional source readings
+
+33 measures, three parts, 99 part/measure records; 307 onset/rest events,
+319 noteheads, ten chord events and eight explicit rests. Voice measures 1–16
+are blank staves, not invented explicit rests. Chords occupy one onset slot.
+
+Sources: original Real Biblioteca II/344 E188 (II_0344_0194.jpg), compared with
+Palmiero 2011 example 1. Source URLs, hashes and provenance are in
+ data/transcriptions/source_manifest.json. Every event locates its source system
+and measure order; later bounding boxes cover whole part systems, not individual
+bars. Original pixels remain unchanged. Written notation is retained separately
+from normalized pitches and candidate rational timing. MIDI values are indexing
+conventions, not claims about historical tuning or frequency.
+
+Uncertainty: 17 noteheads retain natural/sharp alternatives and are excluded from
+strict pitch comparisons. 153 events use inferred triplet continuation; primary
+durations are null and strict timing eligibility is false. Explicit numerals in
+the edition do not by themselves settle primary manuscript rhythm. The voice
+uses a primary C1 clef and modern G2. The written E4–A5 jump in measure 32 needs
+independent review; it was not silently octave-corrected. The final end repeat
+has no confidently specified start and remains unexpanded. No sung-text syllable
+alignment or performance register reconstruction is claimed. An independent
+second transcriber has not yet reviewed this inventory.
+
+The previous estimate of 34 measures is corrected to 33: modern systems contain
+7+7+7+6+6 bars. Historical crop filenames containing m29_34 or m22_28 reflect the
+old estimate; use event source-system locations, not those inspection filenames.
+The original eight-measure checkpoint remains unchanged.
+
+Validation: python -B reports/transcription/validate_complete.py passed: unique
+IDs, 99 coverage records, candidate meter sums and continuity, rest/chord shapes,
+source bounds/hashes, eligibility flags and agreement with all 52 checkpoint
+notes. This establishes structural consistency, not certainty of every reading.
+Exploratory khipu comparisons remain in candidate_comparisons.{csv,json,html};
+no new significance result is claimed for the full piece.
