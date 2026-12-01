@@ -1,0 +1,18 @@
+{
+  "rules": [
+    "physical spacing -> relative onset timing, exact one global positive scale",
+    "S->Z descending, Z->S ascending, same twist repeated",
+    "cord twist and knot twist are different variables; pitch rule uses successive recorded KNOT twists",
+    "primary adjacent siblings in source order; consecutive table rows also audited as labeled sensitivity",
+    "both complementary roles, both readings, all source and music windows, lengths 4 through 13; unknown positions/twists/pitches never imputed"
+  ],
+  "null_protocol": "1999 preset draws for each of blocks 1,2,3. Joint physical-gap/knot-feature bundle permutations within each run; final knot fixed. Preserve count, span, known/unknown labels and feature associations. Full archive search repeated; shared cords randomized once per replicate. Global longest match, total matching pairs and matching khipus statistics include selection across all opportunities. Robust p is largest across the three nulls. Primary endpoint is sibling matching-pair count; other endpoints are descriptive diagnostics. Short block spaces can be uninformative.",
+  "accounting_source": "Gary Urton, El imperio inka, p296, https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/el-imperio-inka/296/ ; six locally mapped UR63/64/66/67/68/73, missing sample #9 unavailable. Documented accounting function, not proof of exclusively nonmusical use.",
+  "limitations": [
+    "Only 64 pitched events, Hanacpachap measures 1-6. Other archived scores lack transcribed pitches and cannot be tested against the fixed pitch rule.",
+    "Known scores are colonial, not independently decoded Inca musical data. Manual pitch transcription remains single-pass.",
+    "Pairing, alignment and rules were chosen after inspecting data; this is exploratory, not independent validation.",
+    "Zero thickness is treated as unmeasured. Color and thickness are constant within each cord and cannot directly explain varying within-cord interval sizes.",
+    "No full-score twenty-work conclusion is supported. The corpus needs transcription before that requested comparison can be completed."
+  ]
+}

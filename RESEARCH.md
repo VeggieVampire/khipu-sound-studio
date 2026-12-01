@@ -1,3 +1,12 @@
+<!-- FIXED_COMPLEMENTARY_UPDATE -->
+## Latest fixed complementary-cord experiment
+
+[Read the full report](reports/fixed_complementary/report.html) and [all pair outcomes](reports/fixed_complementary/all_pair_outcomes.csv). The fixed S→Z down / Z→S up rule and exact spacing ratios were applied across 677 khipus. The longest nonconstant match remains four notes. One adjacent sibling pair matches (KH0360 p49/p50); two additional relationships match only under the separately labeled consecutive-row adjacency definition. All KH0360 failures and neighboring-cord records are included.
+
+Across 5,997 joint-bundle/block randomizations, no excess match frequency was detected. The original alto match's two- and five-semitone changes remain unexplained by the tested turn/type features. P48 has S **cord** twist and no knots. The six documented Puruchuco accounting controls have zero eligible pairs, preventing a useful accounting-rate comparison. Only 64 historical note events have transcribed pitches; the full twenty-score comparison remains incomplete.
+
+<!-- END_FIXED_COMPLEMENTARY_UPDATE -->
+
 <!-- SOUND_PATTERN_UPDATE -->
 ## Latest sound-hypothesis protocol
 

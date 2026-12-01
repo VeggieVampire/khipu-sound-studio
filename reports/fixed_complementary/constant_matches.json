@@ -1,0 +1,414 @@
+[
+  {
+    "pair_id": "KH0477:p42+p42s1",
+    "khipu": "KH0477",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p42",
+    "pitch_cord": "p42s1",
+    "event_count": 4,
+    "timing_run": "KH0477:p42:r0",
+    "pitch_run": "KH0477:p42s1:r0",
+    "timing_start": 2,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3/2",
+      "1/2",
+      "1/2"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      0
+    ],
+    "beats_per_cm": "2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 0,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:0",
+          "onset_beats": 0,
+          "duration_beats": 3.0,
+          "measure": 1,
+          "beat": 1,
+          "end_measure": 1,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:1",
+          "onset_beats": 3.0,
+          "duration_beats": 1.0,
+          "measure": 1,
+          "beat": 4.0,
+          "end_measure": 1,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        62,
+        62,
+        62
+      ],
+      "directions": [
+        0,
+        0,
+        0
+      ],
+      "onset_gaps_beats": [
+        "3",
+        "1",
+        "1"
+      ],
+      "informative": false
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0477:p42+p42s1",
+    "khipu": "KH0477",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p42",
+    "pitch_cord": "p42s1",
+    "event_count": 4,
+    "timing_run": "KH0477:p42:r0",
+    "pitch_run": "KH0477:p42s1:r0",
+    "timing_start": 2,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3/2",
+      "1/2",
+      "1/2"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      0
+    ],
+    "beats_per_cm": "2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 8,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:8",
+          "onset_beats": 12.0,
+          "duration_beats": 3.0,
+          "measure": 4,
+          "beat": 1,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        65
+      ],
+      "directions": [
+        0,
+        0,
+        0
+      ],
+      "onset_gaps_beats": [
+        "3",
+        "1",
+        "1"
+      ],
+      "informative": false
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0477:p42+p42s1",
+    "khipu": "KH0477",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p42",
+    "pitch_cord": "p42s1",
+    "event_count": 4,
+    "timing_run": "KH0477:p42:r0",
+    "pitch_run": "KH0477:p42s1:r0",
+    "timing_start": 2,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3/2",
+      "1/2",
+      "1/2"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      0
+    ],
+    "beats_per_cm": "2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 0,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:0",
+          "onset_beats": 0,
+          "duration_beats": 3.0,
+          "measure": 1,
+          "beat": 1,
+          "end_measure": 1,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:1",
+          "onset_beats": 3.0,
+          "duration_beats": 1.0,
+          "measure": 1,
+          "beat": 4.0,
+          "end_measure": 1,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        62,
+        62,
+        62
+      ],
+      "directions": [
+        0,
+        0,
+        0
+      ],
+      "onset_gaps_beats": [
+        "3",
+        "1",
+        "1"
+      ],
+      "informative": false
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0477:p42+p42s1",
+    "khipu": "KH0477",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p42",
+    "pitch_cord": "p42s1",
+    "event_count": 4,
+    "timing_run": "KH0477:p42:r0",
+    "pitch_run": "KH0477:p42s1:r0",
+    "timing_start": 2,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3/2",
+      "1/2",
+      "1/2"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      0
+    ],
+    "beats_per_cm": "2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 8,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:8",
+          "onset_beats": 12.0,
+          "duration_beats": 3.0,
+          "measure": 4,
+          "beat": 1,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        65
+      ],
+      "directions": [
+        0,
+        0,
+        0
+      ],
+      "onset_gaps_beats": [
+        "3",
+        "1",
+        "1"
+      ],
+      "informative": false
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  }
+]

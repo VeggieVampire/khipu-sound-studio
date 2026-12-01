@@ -1,0 +1,81 @@
+pair_id,khipu,cord_a,cord_b,adjacency,eligible,cord_a_max_resolved_run,cord_b_max_resolved_run,longest_historical,longest_bach,failure_or_result,accounting_cohort
+KH0360:p1+p2,KH0360,p1,p2,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p2+p3,KH0360,p2,p3,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p3+p4,KH0360,p3,p4,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p4+p5,KH0360,p4,p5,adjacent_siblings,False,0,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p5+p6,KH0360,p5,p6,adjacent_siblings;adjacent_source_rows,False,2,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p6+p7,KH0360,p6,p7,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p7+p8,KH0360,p7,p8,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p8+p9,KH0360,p8,p9,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p9+p10,KH0360,p9,p10,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p10+p11,KH0360,p10,p11,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p11+p12,KH0360,p11,p12,adjacent_siblings;adjacent_source_rows,False,1,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p12+p13,KH0360,p12,p13,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p13+p14,KH0360,p13,p14,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p14+p15,KH0360,p14,p15,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p15+p16,KH0360,p15,p16,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p16+p17,KH0360,p16,p17,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p17+p18,KH0360,p17,p18,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p18+p19,KH0360,p18,p19,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p19+p20,KH0360,p19,p20,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p20+p21,KH0360,p20,p21,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p21+p22,KH0360,p21,p22,adjacent_siblings;adjacent_source_rows,False,0,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p22+p23,KH0360,p22,p23,adjacent_siblings;adjacent_source_rows,False,2,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p23+p24,KH0360,p23,p24,adjacent_siblings;adjacent_source_rows,False,1,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p24+p25,KH0360,p24,p25,adjacent_siblings;adjacent_source_rows,False,1,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p25+p26,KH0360,p25,p26,adjacent_siblings;adjacent_source_rows,False,1,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p26+p27,KH0360,p26,p27,adjacent_siblings;adjacent_source_rows,False,2,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p27+p28,KH0360,p27,p28,adjacent_siblings;adjacent_source_rows,False,2,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p28+p29,KH0360,p28,p29,adjacent_siblings;adjacent_source_rows,False,0,6,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p29+p30,KH0360,p29,p30,adjacent_siblings,False,6,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p30+p31,KH0360,p30,p31,adjacent_siblings,False,2,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p31+p32,KH0360,p31,p32,adjacent_siblings,True,4,4,0,0,no exact joint timing/direction match,False
+KH0360:p32+p33,KH0360,p32,p33,adjacent_siblings;adjacent_source_rows,False,4,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p33+p34,KH0360,p33,p34,adjacent_siblings;adjacent_source_rows,False,1,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p34+p35,KH0360,p34,p35,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p35+p36,KH0360,p35,p36,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p36+p37,KH0360,p36,p37,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p37+p38,KH0360,p37,p38,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p38+p39,KH0360,p38,p39,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p39+p40,KH0360,p39,p40,adjacent_siblings;adjacent_source_rows,False,4,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p40+p41,KH0360,p40,p41,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p41+p42,KH0360,p41,p42,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p42+p43,KH0360,p42,p43,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p43+p44,KH0360,p43,p44,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p44+p45,KH0360,p44,p45,adjacent_siblings;adjacent_source_rows,False,0,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p45+p46,KH0360,p45,p46,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p46+p47,KH0360,p46,p47,adjacent_siblings;adjacent_source_rows,True,4,4,0,0,no known nonconstant knot-twist window,False
+KH0360:p47+p48,KH0360,p47,p48,adjacent_siblings;adjacent_source_rows,False,4,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p48+p49,KH0360,p48,p49,adjacent_siblings;adjacent_source_rows,False,0,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p49+p50,KH0360,p49,p50,adjacent_siblings;adjacent_source_rows,True,4,4,4,4,matched,False
+KH0360:p50+p51,KH0360,p50,p51,adjacent_siblings;adjacent_source_rows,False,4,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p51+p52,KH0360,p51,p52,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p52+p53,KH0360,p52,p53,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p53+p54,KH0360,p53,p54,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p54+p55,KH0360,p54,p55,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p55+p56,KH0360,p55,p56,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p56+p57,KH0360,p56,p57,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p57+p58,KH0360,p57,p58,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p58+p59,KH0360,p58,p59,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p59+p60,KH0360,p59,p60,adjacent_siblings;adjacent_source_rows,False,0,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p60+p61,KH0360,p60,p61,adjacent_siblings;adjacent_source_rows,False,2,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p61+p62,KH0360,p61,p62,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p62+p63,KH0360,p62,p63,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p63+p64,KH0360,p63,p64,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p64+p65,KH0360,p64,p65,adjacent_siblings;adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p65+p66,KH0360,p65,p66,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p66+p67,KH0360,p66,p67,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p67+p68,KH0360,p67,p68,adjacent_siblings;adjacent_source_rows,False,0,1,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p68+p69,KH0360,p68,p69,adjacent_siblings;adjacent_source_rows,False,1,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p29s1s1+p29s1s2,KH0360,p29s1s1,p29s1s2,adjacent_siblings;adjacent_source_rows,False,0,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p4+p4s1,KH0360,p4,p4s1,adjacent_source_rows,False,0,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p4s1+p5,KH0360,p4s1,p5,adjacent_source_rows,False,0,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p29+p29s1,KH0360,p29,p29s1,adjacent_source_rows,True,6,8,0,0,no exact joint timing/direction match,False
+KH0360:p29s1+p29s1s1,KH0360,p29s1,p29s1s1,adjacent_source_rows,False,8,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p29s1s2+p30,KH0360,p29s1s2,p30,adjacent_source_rows,False,4,2,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p30+p30s1,KH0360,p30,p30s1,adjacent_source_rows,False,2,6,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p30s1+p30s1s1,KH0360,p30s1,p30s1s1,adjacent_source_rows,True,6,4,4,0,matched,False
+KH0360:p30s1s1+p30s1s1s1,KH0360,p30s1s1,p30s1s1s1,adjacent_source_rows,False,4,3,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p30s1s1s1+p31,KH0360,p30s1s1s1,p31,adjacent_source_rows,False,3,4,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p31+p31s1,KH0360,p31,p31s1,adjacent_source_rows,False,4,0,0,0,one or both cords lack four individually located consecutive knots,False
+KH0360:p31s1+p32,KH0360,p31s1,p32,adjacent_source_rows,False,0,4,0,0,one or both cords lack four individually located consecutive knots,False

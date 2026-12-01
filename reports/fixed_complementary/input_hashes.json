@@ -1,0 +1,22 @@
+[
+  {
+    "path": "data/processed/khipus.json",
+    "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+  },
+  {
+    "path": "data/processed/sequences.json",
+    "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+  },
+  {
+    "path": "data/processed/music.json",
+    "sha256": "76005282389dee9415da55a49d9deca5f512ce6a1d3e50dab33776b83734d6ab"
+  },
+  {
+    "path": "data/processed/unrelated_music.json",
+    "sha256": "8be5a5e21523150f99f356620697cc7067517c9874bffda555d0dae01e8c7810"
+  },
+  {
+    "path": "scripts/fixed_complementary.py",
+    "sha256": "a74acb9d831d71ac35bc1e2374c783514abc2c58ecc43c88eaf94c6c468d19c0"
+  }
+]

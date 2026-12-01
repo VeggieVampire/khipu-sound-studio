@@ -1,0 +1,82 @@
+{
+  "khipus": 677,
+  "cords": 61441,
+  "unique_cord_labels": 61439,
+  "ambiguous_cord_labels": [
+    [
+      "KH0521",
+      "p75"
+    ],
+    [
+      "KH0702",
+      "p87m1"
+    ]
+  ],
+  "all_adjacent_pairs": 70163,
+  "eligible_pairs": 177,
+  "eligible_khipus": 23,
+  "nonconstant_null_pairs": 30,
+  "observed": {
+    "longest": 4,
+    "matching_pairs": 3,
+    "matching_khipus": 2,
+    "accounting_matching_pairs": 0,
+    "sibling_matching_pairs": 1,
+    "source_row_matching_pairs": 3
+  },
+  "bach": {
+    "longest": 4,
+    "matching_pairs": 2,
+    "matching_khipus": 2,
+    "accounting_matching_pairs": 0,
+    "sibling_matching_pairs": 2,
+    "source_row_matching_pairs": 2
+  },
+  "exact_historical_match_records": 40,
+  "constant_note_match_records": 4,
+  "historical_target_windows": {
+    "4:nonconstant": 48,
+    "5:nonconstant": 46,
+    "6:nonconstant": 43,
+    "7:nonconstant": 40,
+    "8:nonconstant": 36,
+    "9:nonconstant": 32,
+    "10:nonconstant": 28,
+    "11:nonconstant": 24,
+    "12:nonconstant": 20,
+    "13:nonconstant": 16,
+    "4:constant": 4,
+    "5:constant": 2,
+    "6:constant": 1
+  },
+  "bach_target_windows": {
+    "4:nonconstant": 212,
+    "5:nonconstant": 209,
+    "6:nonconstant": 205,
+    "7:nonconstant": 201,
+    "8:nonconstant": 197,
+    "9:nonconstant": 193,
+    "10:nonconstant": 189,
+    "11:nonconstant": 185,
+    "12:nonconstant": 181,
+    "13:nonconstant": 177,
+    "4:constant": 1
+  },
+  "accounting_khipus": [
+    "KH0300",
+    "KH0301",
+    "KH0303",
+    "KH0304",
+    "KH0305",
+    "KH0310"
+  ],
+  "accounting_eligible_pairs": 0,
+  "robust_p": {
+    "longest": 1.0,
+    "matching_pairs": 1.0,
+    "matching_khipus": 1.0,
+    "sibling_matching_pairs": 1.0,
+    "source_row_matching_pairs": 1.0
+  },
+  "full_twenty_score_transcription_complete": false
+}

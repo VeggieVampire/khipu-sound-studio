@@ -1,0 +1,382 @@
+[
+  {
+    "id": "p47",
+    "raw": {
+      "Cord_Name": "p47",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": "1E(2.0,S),1;1E(4.0,S),1;1E(6.0,S),1;1E(7.0,S),1",
+      "Length": "40.0",
+      "Termination": "U",
+      "Thickness": "0.0",
+      "Color": "AB",
+      "Value": "4",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": null
+    },
+    "source_row": 56,
+    "knots": [
+      {
+        "raw": "1E(2.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 2.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(4.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 4.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(6.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 6.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(7.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 7.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      }
+    ],
+    "parent": "primary",
+    "length_cm": 40.0,
+    "color": "AB",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  },
+  {
+    "id": "p48",
+    "raw": {
+      "Cord_Name": "p48",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": null,
+      "Length": "2.0",
+      "Termination": "B",
+      "Thickness": "0.0",
+      "Color": "AB",
+      "Value": "0",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": null
+    },
+    "source_row": 57,
+    "knots": [],
+    "parent": "primary",
+    "length_cm": 2.0,
+    "color": "AB",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  },
+  {
+    "id": "p49",
+    "raw": {
+      "Cord_Name": "p49",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": "1E(2.0,S),1;1E(2.4,S),1;1E(2.8,S),1;1E(3.2,S),1",
+      "Length": "5.0",
+      "Termination": "B",
+      "Thickness": "0.0",
+      "Color": "AB",
+      "Value": "4",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": null
+    },
+    "source_row": 58,
+    "knots": [
+      {
+        "raw": "1E(2.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 2.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(2.4,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 2.4,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(2.8,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 2.8,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(3.2,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 3.2,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      }
+    ],
+    "parent": "primary",
+    "length_cm": 5.0,
+    "color": "AB",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  },
+  {
+    "id": "p50",
+    "raw": {
+      "Cord_Name": "p50",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": "1E(1.5,S),1;2L(4.5,Z),2;2L(6.5,Z),2;1E(8.0,S),1",
+      "Length": "47.0",
+      "Termination": "K",
+      "Thickness": "0.0",
+      "Color": "GG",
+      "Value": "6",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": null
+    },
+    "source_row": 59,
+    "knots": [
+      {
+        "raw": "1E(1.5,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 1.5,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "2L(4.5,Z),2",
+        "type": "L",
+        "count_or_turns": 2,
+        "position_cm": 4.5,
+        "twist": "Z",
+        "decoded_value": "2",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "2L(6.5,Z),2",
+        "type": "L",
+        "count_or_turns": 2,
+        "position_cm": 6.5,
+        "twist": "Z",
+        "decoded_value": "2",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "1E(8.0,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 8.0,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      }
+    ],
+    "parent": "primary",
+    "length_cm": 47.0,
+    "color": "GG",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  },
+  {
+    "id": "p51",
+    "raw": {
+      "Cord_Name": "p51",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": "4S(1.5,Z),40;1E(3.5,S),1;4S(5.5,Z),40;1E(7.5,S),1;2S(9.5,Z),20",
+      "Length": "10.0",
+      "Termination": "B",
+      "Thickness": "0.0",
+      "Color": "YB",
+      "Value": "102",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": "Knot positions are recorded only as being between 1.5-9.5 cm.  Exact knot positions here have been estimated."
+    },
+    "source_row": 60,
+    "knots": [
+      {
+        "raw": "4S(1.5,Z),40",
+        "type": "S",
+        "count_or_turns": 4,
+        "position_cm": 1.5,
+        "twist": "Z",
+        "decoded_value": "40",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      },
+      {
+        "raw": "1E(3.5,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 3.5,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "4S(5.5,Z),40",
+        "type": "S",
+        "count_or_turns": 4,
+        "position_cm": 5.5,
+        "twist": "Z",
+        "decoded_value": "40",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      },
+      {
+        "raw": "1E(7.5,S),1",
+        "type": "E",
+        "count_or_turns": 1,
+        "position_cm": 7.5,
+        "twist": "S",
+        "decoded_value": "1",
+        "axis": null,
+        "eligible": true,
+        "reason": null
+      },
+      {
+        "raw": "2S(9.5,Z),20",
+        "type": "S",
+        "count_or_turns": 2,
+        "position_cm": 9.5,
+        "twist": "Z",
+        "decoded_value": "20",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      }
+    ],
+    "parent": "primary",
+    "length_cm": 10.0,
+    "color": "YB",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  },
+  {
+    "id": "p52",
+    "raw": {
+      "Cord_Name": "p52",
+      "Twist": "S",
+      "Attachment": "V",
+      "Knots": "3S(1.5,Z),30;3S(3.0,Z),30;3S(5.0,Z),30;3S(7.0,Z),30",
+      "Length": "10.5",
+      "Termination": "K",
+      "Thickness": "0.0",
+      "Color": "W",
+      "Value": "120",
+      "Alt_Value": "0",
+      "Position": null,
+      "Notes": null
+    },
+    "source_row": 61,
+    "knots": [
+      {
+        "raw": "3S(1.5,Z),30",
+        "type": "S",
+        "count_or_turns": 3,
+        "position_cm": 1.5,
+        "twist": "Z",
+        "decoded_value": "30",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      },
+      {
+        "raw": "3S(3.0,Z),30",
+        "type": "S",
+        "count_or_turns": 3,
+        "position_cm": 3.0,
+        "twist": "Z",
+        "decoded_value": "30",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      },
+      {
+        "raw": "3S(5.0,Z),30",
+        "type": "S",
+        "count_or_turns": 3,
+        "position_cm": 5.0,
+        "twist": "Z",
+        "decoded_value": "30",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      },
+      {
+        "raw": "3S(7.0,Z),30",
+        "type": "S",
+        "count_or_turns": 3,
+        "position_cm": 7.0,
+        "twist": "Z",
+        "decoded_value": "30",
+        "axis": null,
+        "eligible": false,
+        "reason": "unresolved_multiple_knots_or_unknown_type_or_position"
+      }
+    ],
+    "parent": "primary",
+    "length_cm": 10.5,
+    "color": "W",
+    "thickness_cm": 0.0,
+    "twist": "S"
+  }
+]

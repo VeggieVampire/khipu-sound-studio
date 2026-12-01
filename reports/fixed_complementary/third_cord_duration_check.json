@@ -1,0 +1,54 @@
+[
+  {
+    "cord": "p47",
+    "cord_twist": "S",
+    "color": "AB",
+    "thickness_cm": 0.0,
+    "group_level_duration_counts": [
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "matches_seed_duration_1_1_1_2": [],
+    "caveat": "Supplementary group-count duration hypothesis; no group expanded into individually positioned notes"
+  },
+  {
+    "cord": "p48",
+    "cord_twist": "S",
+    "color": "AB",
+    "thickness_cm": 0.0,
+    "group_level_duration_counts": [],
+    "matches_seed_duration_1_1_1_2": [],
+    "caveat": "Supplementary group-count duration hypothesis; no group expanded into individually positioned notes"
+  },
+  {
+    "cord": "p51",
+    "cord_twist": "S",
+    "color": "YB",
+    "thickness_cm": 0.0,
+    "group_level_duration_counts": [
+      "4",
+      "1",
+      "4",
+      "1",
+      "2"
+    ],
+    "matches_seed_duration_1_1_1_2": [],
+    "caveat": "Supplementary group-count duration hypothesis; no group expanded into individually positioned notes"
+  },
+  {
+    "cord": "p52",
+    "cord_twist": "S",
+    "color": "W",
+    "thickness_cm": 0.0,
+    "group_level_duration_counts": [
+      "3",
+      "3",
+      "3",
+      "3"
+    ],
+    "matches_seed_duration_1_1_1_2": [],
+    "caveat": "Supplementary group-count duration hypothesis; no group expanded into individually positioned notes"
+  }
+]

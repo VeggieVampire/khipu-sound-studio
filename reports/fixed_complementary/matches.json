@@ -1,0 +1,7538 @@
+[
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        60,
+        60,
+        65
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        55,
+        55,
+        60
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        58,
+        53,
+        53,
+        58
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5/2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 50,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        43,
+        43,
+        50
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        60,
+        60,
+        65
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        55,
+        55,
+        60
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        58,
+        53,
+        53,
+        58
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5/2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 50,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        43,
+        43,
+        50
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        60,
+        60,
+        65
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        55,
+        55,
+        60
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        58,
+        53,
+        53,
+        58
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5/2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 50,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        43,
+        43,
+        50
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        60,
+        60,
+        65
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 3,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:6",
+          "onset_beats": 8.0,
+          "duration_beats": 2.0,
+          "measure": 3,
+          "beat": 1,
+          "end_measure": 3,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        55,
+        55,
+        60
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        58,
+        53,
+        53,
+        58
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5/2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": true,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            5,
+            5
+          ],
+          "exact_one_scale": false,
+          "scale": "5"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p49+p50",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_siblings",
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p49",
+    "pitch_cord": "p50",
+    "event_count": 4,
+    "timing_run": "KH0360:p49:r0",
+    "pitch_run": "KH0360:p50:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "2/5",
+      "2/5",
+      "2/5"
+    ],
+    "pitch_twists": [
+      "S",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      -1,
+      0,
+      1
+    ],
+    "beats_per_cm": "5/2",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 50,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        43,
+        43,
+        50
+      ],
+      "directions": [
+        -1,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            7
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_directions": [
+      1,
+      0,
+      -1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        67,
+        67,
+        65
+      ],
+      "directions": [
+        1,
+        0,
+        -1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "6",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1/3"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1/6",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "12"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "4"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/4"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "2",
+            "5/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "2/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_directions": [
+      1,
+      0,
+      -1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        67,
+        67,
+        65
+      ],
+      "directions": [
+        1,
+        0,
+        -1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "5",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2/5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1/5",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "6",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1/3"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1/6",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "12"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "4",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1/2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1/4",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "8"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:soprano",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "soprano",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:soprano:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 72,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 72,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 70,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 70,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        72,
+        72,
+        70,
+        70
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        62,
+        60,
+        60
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        57,
+        55,
+        55
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        45,
+        43,
+        43
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:soprano",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "soprano",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:soprano:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        67,
+        67
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        67,
+        67
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        53,
+        53,
+        58,
+        58
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 50,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 50,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 52,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 52,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        50,
+        50,
+        52,
+        52
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 2,
+    "timing_reverse": false,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        67
+      ],
+      "directions": [
+        0,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_directions": [
+      1,
+      0,
+      -1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        67,
+        67,
+        65
+      ],
+      "directions": [
+        1,
+        0,
+        -1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "6"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/6"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "5",
+            "2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2/5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1/5",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "1",
+            "4"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/4"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "2",
+            "5/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "2/5"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "S",
+      "S",
+      "Z"
+    ],
+    "predicted_directions": [
+      1,
+      0,
+      -1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 11,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:14",
+          "onset_beats": 20.0,
+          "duration_beats": 2.0,
+          "measure": 6,
+          "beat": 1,
+          "end_measure": 6,
+          "pitch_midi": 65,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        67,
+        67,
+        65
+      ],
+      "directions": [
+        1,
+        0,
+        -1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "descriptive per-comparison global scale; not an independently learned magnitude decoder",
+      "tests": [
+        {
+          "feature": "pitch_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": false,
+          "weights": [
+            "5",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2/5"
+        },
+        {
+          "feature": "pitch_source_count",
+          "inverse": true,
+          "weights": [
+            "1/5",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": false,
+          "weights": [
+            "1",
+            "6"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_destination_count",
+          "inverse": true,
+          "weights": [
+            "1",
+            "1/6"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": false,
+          "weights": [
+            "5",
+            "2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "2/5"
+        },
+        {
+          "feature": "timing_source_count",
+          "inverse": true,
+          "weights": [
+            "1/5",
+            "1/2"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "10"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": false,
+          "weights": [
+            "4",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1/2"
+        },
+        {
+          "feature": "pitch_count_difference",
+          "inverse": true,
+          "weights": [
+            "1/4",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "8"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": false,
+          "weights": [
+            "2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "1"
+        },
+        {
+          "feature": "previously_declared_type_weight",
+          "inverse": true,
+          "weights": [
+            "1/2",
+            "1"
+          ],
+          "semitones": [
+            2,
+            2
+          ],
+          "exact_one_scale": false,
+          "scale": "4"
+        }
+      ]
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:soprano",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "soprano",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:soprano:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 72,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 72,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 70,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 70,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        72,
+        72,
+        70,
+        70
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 62,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 60,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        62,
+        62,
+        60,
+        60
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 57,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 55,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        57,
+        57,
+        55,
+        55
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "S",
+      "S",
+      "Z",
+      "Z"
+    ],
+    "predicted_directions": [
+      0,
+      -1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 45,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 43,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        45,
+        45,
+        43,
+        43
+      ],
+      "directions": [
+        0,
+        -1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:soprano",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "soprano",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:soprano:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:soprano:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        67,
+        67
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        67,
+        67
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:tenor",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "tenor",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 10,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:tenor:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 53,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        },
+        {
+          "id": "hanac:tenor:13",
+          "onset_beats": 19.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 4.0,
+          "end_measure": 5,
+          "pitch_midi": 58,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        53,
+        53,
+        58,
+        58
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 1,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "S",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      1,
+      0
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:bass",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "bass",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 2,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:bass:2",
+          "onset_beats": 4.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 1,
+          "end_measure": 2,
+          "pitch_midi": 50,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:3",
+          "onset_beats": 5.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 2.0,
+          "end_measure": 2,
+          "pitch_midi": 50,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:4",
+          "onset_beats": 6.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 3.0,
+          "end_measure": 2,
+          "pitch_midi": 52,
+          "page": 1
+        },
+        {
+          "id": "hanac:bass:5",
+          "onset_beats": 7.0,
+          "duration_beats": 1.0,
+          "measure": 2,
+          "beat": 4.0,
+          "end_measure": 2,
+          "pitch_midi": 52,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        50,
+        50,
+        52,
+        52
+      ],
+      "directions": [
+        0,
+        1,
+        0
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0360:p30s1+p30s1s1",
+    "khipu": "KH0360",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p30s1s1",
+    "pitch_cord": "p30s1",
+    "event_count": 4,
+    "timing_run": "KH0360:p30s1s1:r0",
+    "pitch_run": "KH0360:p30s1:r0",
+    "timing_start": 0,
+    "pitch_start": 2,
+    "timing_reverse": true,
+    "pitch_reverse": true,
+    "physical_gaps_cm": [
+      "3",
+      "3",
+      "3"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      1
+    ],
+    "beats_per_cm": "1/3",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        67
+      ],
+      "directions": [
+        0,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0517:p180s1+p180s1s1",
+    "khipu": "KH0517",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p180s1",
+    "pitch_cord": "p180s1s1",
+    "event_count": 4,
+    "timing_run": "KH0517:p180s1:r0",
+    "pitch_run": "KH0517:p180s1s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": false,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "1",
+      "1",
+      "1"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      1
+    ],
+    "beats_per_cm": "1",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        67
+      ],
+      "directions": [
+        0,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  },
+  {
+    "pair_id": "KH0517:p180s1+p180s1s1",
+    "khipu": "KH0517",
+    "adjacency": [
+      "adjacent_source_rows"
+    ],
+    "timing_cord": "p180s1",
+    "pitch_cord": "p180s1s1",
+    "event_count": 4,
+    "timing_run": "KH0517:p180s1:r0",
+    "pitch_run": "KH0517:p180s1s1:r0",
+    "timing_start": 0,
+    "pitch_start": 0,
+    "timing_reverse": true,
+    "pitch_reverse": false,
+    "physical_gaps_cm": [
+      "1",
+      "1",
+      "1"
+    ],
+    "pitch_twists": [
+      "Z",
+      "Z",
+      "Z",
+      "S"
+    ],
+    "predicted_directions": [
+      0,
+      0,
+      1
+    ],
+    "beats_per_cm": "1",
+    "target": {
+      "part_id": "hanac:alto",
+      "song": "Hanacpachap cussicuinin",
+      "voice": "alto",
+      "source": "data/raw/music/Hanacpachap.pdf",
+      "start_index": 9,
+      "event_count": 4,
+      "events": [
+        {
+          "id": "hanac:alto:9",
+          "onset_beats": 15.0,
+          "duration_beats": 1.0,
+          "measure": 4,
+          "beat": 4.0,
+          "end_measure": 4,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:10",
+          "onset_beats": 16.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 1,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:11",
+          "onset_beats": 17.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 2.0,
+          "end_measure": 5,
+          "pitch_midi": 65,
+          "page": 1
+        },
+        {
+          "id": "hanac:alto:12",
+          "onset_beats": 18.0,
+          "duration_beats": 1.0,
+          "measure": 5,
+          "beat": 3.0,
+          "end_measure": 5,
+          "pitch_midi": 67,
+          "page": 1
+        }
+      ],
+      "pitches": [
+        65,
+        65,
+        65,
+        67
+      ],
+      "directions": [
+        0,
+        0,
+        1
+      ],
+      "onset_gaps_beats": [
+        "1",
+        "1",
+        "1"
+      ],
+      "informative": true
+    },
+    "magnitude_tests": {
+      "status": "fewer than two changes; cannot test a magnitude relation"
+    }
+  }
+]

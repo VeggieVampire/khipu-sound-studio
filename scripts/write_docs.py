@@ -258,5 +258,8 @@ Review the two modern Tupamaro images and the CPDL score independently, complete
     if (ROOT/'audio/sound_patterns/manifest.json').exists():
         from write_sound_review import main as write_sound_review
         write_sound_review()
+    if (ROOT/'reports/fixed_complementary/summary.json').exists():
+        from report_fixed_complementary import main as report_fixed_complementary
+        report_fixed_complementary()
 
 if __name__=='__main__':main()
