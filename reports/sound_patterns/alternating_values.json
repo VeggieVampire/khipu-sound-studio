@@ -1,0 +1,2398 @@
+{
+  "method": "Exact rational arithmetic. Both reading directions. Observed alternating counts or gaps require one affine mapping to all target pitches, not individual note fitting. Paired-role test requires exact affine pitch and proportional holds together.",
+  "limits": "Exploratory existing corpus; no new significance claim. Position-based high-low alternation alone is imposed by a rule, not evidence in the knots. Counts mix single-knot counts and long-knot turns and are only an experimental feature. Bach window counts are descriptive; corpus sizes differ.",
+  "music_summary": [
+    {
+      "corpus": "historical",
+      "events": 4,
+      "pitched_windows": 52,
+      "strict_up_down_windows": 0,
+      "exactly_two_alternating_pitches": 0
+    },
+    {
+      "corpus": "bach_control",
+      "events": 4,
+      "pitched_windows": 213,
+      "strict_up_down_windows": 22,
+      "exactly_two_alternating_pitches": 7
+    },
+    {
+      "corpus": "historical",
+      "events": 8,
+      "pitched_windows": 36,
+      "strict_up_down_windows": 0,
+      "exactly_two_alternating_pitches": 0
+    },
+    {
+      "corpus": "bach_control",
+      "events": 8,
+      "pitched_windows": 197,
+      "strict_up_down_windows": 0,
+      "exactly_two_alternating_pitches": 0
+    }
+  ],
+  "source_counts": {
+    "4_count_or_turns_windows": 554,
+    "4_count_or_turns_zigzags": 88,
+    "4_spacing_cm_windows": 172,
+    "4_spacing_cm_zigzags": 49,
+    "4_paired_source_windows": 16,
+    "8_count_or_turns_windows": 16,
+    "8_spacing_cm_windows": 9,
+    "8_count_or_turns_zigzags": 1
+  },
+  "observed_alternating_khipu_values": [
+    {
+      "khipu": "KH0015",
+      "cord": "p9",
+      "sequence_id": "KH0015:p9:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 16,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "2",
+        "1",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p12",
+      "sequence_id": "KH0015:p12:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 22,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p13s1",
+      "sequence_id": "KH0015:p13s1:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 25,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "9",
+        "10",
+        "2",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p22s1s1",
+      "sequence_id": "KH0015:p22s1s1:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 42,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "8",
+        "1",
+        "20",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p23",
+      "sequence_id": "KH0015:p23:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 43,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "1",
+        "5",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p26",
+      "sequence_id": "KH0015:p26:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 49,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "1",
+        "7",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p26",
+      "sequence_id": "KH0015:p26:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 49,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "1",
+        "7",
+        "1",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p26",
+      "sequence_id": "KH0015:p26:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 49,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "4",
+        "6",
+        "4",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0015",
+      "cord": "p37",
+      "sequence_id": "KH0015:p37:r0",
+      "source": "data/raw/fieldguide/KH0015.xlsx",
+      "row": 69,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "2",
+        "1",
+        "6",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0083",
+      "cord": "p84s10s2",
+      "sequence_id": "KH0083:p84s10s2:r0",
+      "source": "data/raw/fieldguide/KH0083.xlsx",
+      "row": 579,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "6",
+        "1/2",
+        "5/2",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0088",
+      "cord": "p4",
+      "sequence_id": "KH0088:p4:r0",
+      "source": "data/raw/fieldguide/KH0088.xlsx",
+      "row": 5,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "5",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0088",
+      "cord": "p5",
+      "sequence_id": "KH0088:p5:r0",
+      "source": "data/raw/fieldguide/KH0088.xlsx",
+      "row": 6,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "8",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "7",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "1",
+        "2",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "1",
+        "2",
+        "1",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 3,
+      "values": [
+        "2",
+        "1",
+        "4",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 4,
+      "values": [
+        "1",
+        "4",
+        "1",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "2",
+        "4",
+        "3/2",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r0",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 8,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "7",
+        "1",
+        "2",
+        "1",
+        "4",
+        "1",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r1",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "5",
+        "1",
+        "8"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "1",
+        "5",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "1",
+        "5",
+        "1",
+        "3"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "5",
+        "1",
+        "3",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 6,
+      "values": [
+        "1",
+        "6",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 7,
+      "values": [
+        "6",
+        "1",
+        "2",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 7,
+      "values": [
+        "2",
+        "3/2",
+        "3",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0095",
+      "cord": "p1",
+      "sequence_id": "KH0095:p1:r2",
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 8,
+      "values": [
+        "3/2",
+        "3",
+        "2",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0100",
+      "cord": "p85",
+      "sequence_id": "KH0100:p85:r0",
+      "source": "data/raw/fieldguide/KH0100.xlsx",
+      "row": 94,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "3/2",
+        "10",
+        "2",
+        "23/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0100",
+      "cord": "p85",
+      "sequence_id": "KH0100:p85:r0",
+      "source": "data/raw/fieldguide/KH0100.xlsx",
+      "row": 94,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "10",
+        "2",
+        "23/2",
+        "3/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0108",
+      "cord": "p141s4",
+      "sequence_id": "KH0108:p141s4:r0",
+      "source": "data/raw/fieldguide/KH0108.xlsx",
+      "row": 191,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "10",
+        "1",
+        "10"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0108",
+      "cord": "p141s5",
+      "sequence_id": "KH0108:p141s5:r0",
+      "source": "data/raw/fieldguide/KH0108.xlsx",
+      "row": 192,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "10",
+        "1",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0187",
+      "cord": "p37",
+      "sequence_id": "KH0187:p37:r0",
+      "source": "data/raw/fieldguide/KH0187.xlsx",
+      "row": 49,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "9",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0251",
+      "cord": "p7s5s5",
+      "sequence_id": "KH0251:p7s5s5:r0",
+      "source": "data/raw/fieldguide/KH0251.xlsx",
+      "row": 25,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "3",
+        "5/2",
+        "3",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0280",
+      "cord": "p38",
+      "sequence_id": "KH0280:p38:r0",
+      "source": "data/raw/fieldguide/KH0280.xlsx",
+      "row": 39,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "5",
+        "6",
+        "3"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0280",
+      "cord": "p84",
+      "sequence_id": "KH0280:p84:r0",
+      "source": "data/raw/fieldguide/KH0280.xlsx",
+      "row": 85,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "5",
+        "6",
+        "5"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p3",
+      "sequence_id": "KH0282:p3:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 4,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "4",
+        "3",
+        "5",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p3",
+      "sequence_id": "KH0282:p3:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 4,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "13",
+        "15/2",
+        "26",
+        "23"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p7",
+      "sequence_id": "KH0282:p7:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 8,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "19/2",
+        "49/2",
+        "25/2",
+        "33/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p10",
+      "sequence_id": "KH0282:p10:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 11,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "8",
+        "6",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p11",
+      "sequence_id": "KH0282:p11:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 12,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p17",
+      "sequence_id": "KH0282:p17:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 18,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "5",
+        "29/2",
+        "21/2",
+        "17"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p19",
+      "sequence_id": "KH0282:p19:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 20,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "4",
+        "5",
+        "4",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p19",
+      "sequence_id": "KH0282:p19:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 20,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "5",
+        "4",
+        "6",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p29",
+      "sequence_id": "KH0282:p29:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 30,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "7",
+        "6",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p31",
+      "sequence_id": "KH0282:p31:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 32,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "31/2",
+        "4",
+        "25",
+        "33/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p32",
+      "sequence_id": "KH0282:p32:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 33,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "5",
+        "4",
+        "5"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p79",
+      "sequence_id": "KH0282:p79:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 80,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "21/2",
+        "41/2",
+        "17",
+        "47/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p96",
+      "sequence_id": "KH0282:p96:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 97,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "7",
+        "6",
+        "7"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0282",
+      "cord": "p98",
+      "sequence_id": "KH0282:p98:r0",
+      "source": "data/raw/fieldguide/KH0282.xlsx",
+      "row": 99,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0288",
+      "cord": "p22",
+      "sequence_id": "KH0288:p22:r0",
+      "source": "data/raw/fieldguide/KH0288.xlsx",
+      "row": 23,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "3",
+        "6",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0288",
+      "cord": "p73",
+      "sequence_id": "KH0288:p73:r0",
+      "source": "data/raw/fieldguide/KH0288.xlsx",
+      "row": 74,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "5",
+        "4",
+        "6",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p2",
+      "sequence_id": "KH0289:p2:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 3,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "5",
+        "7",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p3",
+      "sequence_id": "KH0289:p3:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 4,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "21/2",
+        "27/2",
+        "23/2",
+        "15"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p4",
+      "sequence_id": "KH0289:p4:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 5,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "13",
+        "29/2",
+        "11",
+        "27/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p4",
+      "sequence_id": "KH0289:p4:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 5,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "29/2",
+        "11",
+        "27/2",
+        "25/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p6",
+      "sequence_id": "KH0289:p6:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 7,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "9",
+        "8"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p8",
+      "sequence_id": "KH0289:p8:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 9,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "8",
+        "7",
+        "8",
+        "7"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p9",
+      "sequence_id": "KH0289:p9:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 10,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "7",
+        "6",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p10",
+      "sequence_id": "KH0289:p10:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 11,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "25/2",
+        "12",
+        "14",
+        "25/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p15",
+      "sequence_id": "KH0289:p15:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 16,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "5",
+        "8",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p17",
+      "sequence_id": "KH0289:p17:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 18,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "11",
+        "77/2",
+        "8",
+        "25/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p18",
+      "sequence_id": "KH0289:p18:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 19,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "6",
+        "7",
+        "5",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p18",
+      "sequence_id": "KH0289:p18:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 19,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "27/2",
+        "79/2",
+        "21/2",
+        "12"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p18",
+      "sequence_id": "KH0289:p18:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 19,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "79/2",
+        "21/2",
+        "12",
+        "10"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p22",
+      "sequence_id": "KH0289:p22:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 23,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "31/2",
+        "33/2",
+        "14",
+        "17"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p23",
+      "sequence_id": "KH0289:p23:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 24,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "14",
+        "11/2",
+        "53/2",
+        "45/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p25",
+      "sequence_id": "KH0289:p25:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 26,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "6",
+        "8",
+        "5",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p25",
+      "sequence_id": "KH0289:p25:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 26,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "8",
+        "5",
+        "7",
+        "3"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p25",
+      "sequence_id": "KH0289:p25:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 26,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "23/2",
+        "14",
+        "19/2",
+        "23/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p26",
+      "sequence_id": "KH0289:p26:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 27,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "14",
+        "25/2",
+        "15",
+        "12"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p27",
+      "sequence_id": "KH0289:p27:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 28,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "6",
+        "5",
+        "8",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p32",
+      "sequence_id": "KH0289:p32:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 33,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p34",
+      "sequence_id": "KH0289:p34:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 35,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "6",
+        "8",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p34",
+      "sequence_id": "KH0289:p34:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 35,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "11",
+        "35/2",
+        "13",
+        "29/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p37",
+      "sequence_id": "KH0289:p37:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 38,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "8",
+        "5",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p37",
+      "sequence_id": "KH0289:p37:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 38,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "8",
+        "5",
+        "9",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p37",
+      "sequence_id": "KH0289:p37:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 38,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "5",
+        "9",
+        "6",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p37",
+      "sequence_id": "KH0289:p37:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 38,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "13",
+        "12",
+        "13",
+        "10"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p41",
+      "sequence_id": "KH0289:p41:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 42,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "5",
+        "7",
+        "6",
+        "8"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p41",
+      "sequence_id": "KH0289:p41:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 42,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "6",
+        "8",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p41",
+      "sequence_id": "KH0289:p41:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 42,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "43/2",
+        "3/2",
+        "46",
+        "22"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p42",
+      "sequence_id": "KH0289:p42:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 43,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "8",
+        "6",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p42",
+      "sequence_id": "KH0289:p42:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 43,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "21/2",
+        "37/2",
+        "29/2",
+        "17"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p43",
+      "sequence_id": "KH0289:p43:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 44,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "9",
+        "7",
+        "8",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p46",
+      "sequence_id": "KH0289:p46:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 47,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "8",
+        "5",
+        "8"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p47",
+      "sequence_id": "KH0289:p47:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 48,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "5",
+        "8",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p47",
+      "sequence_id": "KH0289:p47:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 48,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "11",
+        "10",
+        "15",
+        "14"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p63",
+      "sequence_id": "KH0289:p63:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 64,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "8",
+        "7",
+        "8",
+        "7"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p66",
+      "sequence_id": "KH0289:p66:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 67,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "9",
+        "7",
+        "9"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p66",
+      "sequence_id": "KH0289:p66:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 67,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "9",
+        "7",
+        "9",
+        "7"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p66",
+      "sequence_id": "KH0289:p66:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 67,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "12",
+        "13",
+        "10",
+        "27/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p69",
+      "sequence_id": "KH0289:p69:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 70,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "5",
+        "10",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p70",
+      "sequence_id": "KH0289:p70:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 71,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "8",
+        "5",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p70",
+      "sequence_id": "KH0289:p70:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 71,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "8",
+        "5",
+        "9",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p70",
+      "sequence_id": "KH0289:p70:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 71,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "9",
+        "29/2",
+        "11",
+        "73/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p78",
+      "sequence_id": "KH0289:p78:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 79,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "7",
+        "6",
+        "11"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p78",
+      "sequence_id": "KH0289:p78:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 79,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "6",
+        "11",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p78",
+      "sequence_id": "KH0289:p78:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 79,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "6",
+        "11",
+        "7",
+        "9"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p81",
+      "sequence_id": "KH0289:p81:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 82,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "13",
+        "21/2",
+        "31/2",
+        "15"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p83",
+      "sequence_id": "KH0289:p83:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 84,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "4",
+        "10",
+        "4",
+        "8"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p83",
+      "sequence_id": "KH0289:p83:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 84,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "11",
+        "25/2",
+        "11",
+        "33/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p83",
+      "sequence_id": "KH0289:p83:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 84,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "25/2",
+        "11",
+        "33/2",
+        "11"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p85",
+      "sequence_id": "KH0289:p85:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 86,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "6",
+        "7",
+        "5",
+        "10"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p100",
+      "sequence_id": "KH0289:p100:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 101,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "5",
+        "7",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p106",
+      "sequence_id": "KH0289:p106:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 107,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "5",
+        "7",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p108",
+      "sequence_id": "KH0289:p108:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 109,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "23/2",
+        "13",
+        "10",
+        "27/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p112",
+      "sequence_id": "KH0289:p112:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 113,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "21/2",
+        "14",
+        "19/2",
+        "23/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p119",
+      "sequence_id": "KH0289:p119:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 120,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p120",
+      "sequence_id": "KH0289:p120:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 121,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p120",
+      "sequence_id": "KH0289:p120:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 121,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "20",
+        "2",
+        "23/2",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p121",
+      "sequence_id": "KH0289:p121:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 122,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p125",
+      "sequence_id": "KH0289:p125:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 126,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "6"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p128",
+      "sequence_id": "KH0289:p128:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 129,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "21/2",
+        "15/2",
+        "13",
+        "11"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p134",
+      "sequence_id": "KH0289:p134:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 135,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "6",
+        "7",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p142",
+      "sequence_id": "KH0289:p142:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 143,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "9",
+        "7",
+        "8",
+        "7"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p143",
+      "sequence_id": "KH0289:p143:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 144,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "25/2",
+        "9",
+        "15",
+        "19/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p154",
+      "sequence_id": "KH0289:p154:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 155,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "29/2",
+        "11",
+        "13",
+        "10"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p165",
+      "sequence_id": "KH0289:p165:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 166,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "10",
+        "12",
+        "11",
+        "27"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p171",
+      "sequence_id": "KH0289:p171:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 172,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "23/2",
+        "16",
+        "12",
+        "16"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p174",
+      "sequence_id": "KH0289:p174:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 175,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "6",
+        "8",
+        "1",
+        "6"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p174",
+      "sequence_id": "KH0289:p174:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 175,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "8",
+        "1",
+        "6",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p174",
+      "sequence_id": "KH0289:p174:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 175,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "16",
+        "18",
+        "13",
+        "29/2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0289",
+      "cord": "p179",
+      "sequence_id": "KH0289:p179:r0",
+      "source": "data/raw/fieldguide/KH0289.xlsx",
+      "row": 180,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "7",
+        "4",
+        "7",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0332",
+      "cord": "p4s16",
+      "sequence_id": "KH0332:p4s16:r0",
+      "source": "data/raw/fieldguide/KH0332.xlsx",
+      "row": 42,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "11/2",
+        "8",
+        "2",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p29",
+      "sequence_id": "KH0360:p29:r0",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 31,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 2,
+      "values": [
+        "1",
+        "2",
+        "1",
+        "5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0360",
+      "cord": "p30s1",
+      "sequence_id": "KH0360:p30s1:r0",
+      "source": "data/raw/fieldguide/KH0360.xlsx",
+      "row": 36,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "3",
+        "2/5",
+        "13/5",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0365",
+      "cord": "p1",
+      "sequence_id": "KH0365:p1:r0",
+      "source": "data/raw/fieldguide/KH0365.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "3",
+        "1",
+        "2"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0431",
+      "cord": "p97s4",
+      "sequence_id": "KH0431:p97s4:r0",
+      "source": "data/raw/fieldguide/KH0431.xlsx",
+      "row": 197,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "7",
+        "1",
+        "11"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0436",
+      "cord": "p255",
+      "sequence_id": "KH0436:p255:r0",
+      "source": "data/raw/fieldguide/KH0436.xlsx",
+      "row": 366,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "5",
+        "1",
+        "5"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0489",
+      "cord": "p53",
+      "sequence_id": "KH0489:p53:r0",
+      "source": "data/raw/fieldguide/KH0489.xlsx",
+      "row": 86,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0509",
+      "cord": "p131",
+      "sequence_id": "KH0509:p131:r0",
+      "source": "data/raw/fieldguide/KH0509.xlsx",
+      "row": 290,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "5",
+        "1",
+        "3",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0509",
+      "cord": "p132",
+      "sequence_id": "KH0509:p132:r0",
+      "source": "data/raw/fieldguide/KH0509.xlsx",
+      "row": 293,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "5",
+        "2",
+        "3",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0552",
+      "cord": "p12",
+      "sequence_id": "KH0552:p12:r0",
+      "source": "data/raw/fieldguide/KH0552.xlsx",
+      "row": 14,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "3",
+        "2",
+        "3",
+        "1"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0552",
+      "cord": "p15",
+      "sequence_id": "KH0552:p15:r0",
+      "source": "data/raw/fieldguide/KH0552.xlsx",
+      "row": 17,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 0,
+      "values": [
+        "5",
+        "1",
+        "5",
+        "1"
+      ],
+      "two_levels": true
+    },
+    {
+      "khipu": "KH0657",
+      "cord": "p1",
+      "sequence_id": "KH0657:p1:r0",
+      "source": "data/raw/fieldguide/KH0657.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "count_or_turns",
+      "start": 1,
+      "values": [
+        "1",
+        "4",
+        "3",
+        "4"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0671",
+      "cord": "p1",
+      "sequence_id": "KH0671:p1:r0",
+      "source": "data/raw/fieldguide/KH0671.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "599/5",
+        "33/10",
+        "11",
+        "10"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0671",
+      "cord": "p1",
+      "sequence_id": "KH0671:p1:r0",
+      "source": "data/raw/fieldguide/KH0671.xlsx",
+      "row": 2,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 1,
+      "values": [
+        "33/10",
+        "11",
+        "10",
+        "51/5"
+      ],
+      "two_levels": false
+    },
+    {
+      "khipu": "KH0694",
+      "cord": "p98s1",
+      "sequence_id": "KH0694:p98s1:r0",
+      "source": "data/raw/fieldguide/KH0694.xlsx",
+      "row": 125,
+      "events": 4,
+      "feature": "spacing_cm",
+      "start": 0,
+      "values": [
+        "3/2",
+        "1",
+        "2",
+        "1"
+      ],
+      "two_levels": false
+    }
+  ],
+  "alternating_value_matches": [],
+  "paired_role_matches": []
+}
