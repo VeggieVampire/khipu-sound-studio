@@ -4,7 +4,7 @@ from fractions import Fraction as F
 import json,csv,hashlib
 ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'data/transcriptions/search_v1/E179a_passage01';REPORT=ROOT/'reports/transcription/E179a_passage01'
 SOURCE='data/raw/music/RBD/II_0344_0185.jpg'
-def dump(p,v):p.write_text(json.dumps(v,indent=2),encoding='utf8')
+def dump(p,v):p.write_text(json.dumps(v,indent=2),encoding='utf8',newline='\n')
 def main():
     OUT.mkdir(parents=True,exist_ok=True);REPORT.mkdir(parents=True,exist_ok=True)
     # Source barlines, not Vega's 4/8 editorial measures. Durations in written quarter units.
@@ -43,7 +43,7 @@ def main():
         flat=[dict(event_id=e['event_id'],part=e['part'],source_bar=e['measure'],kind=e['kind'],pitch=';'.join(e['written_pitches'] or []),
             onset_quarters=e['bar_grid_onset_quarters'],duration_quarters=e['duration_quarters'],strict_pitch=e['strict_written_pitch_eligible'],strict_timing=e['strict_timing_eligible'],
             tie_start=False,tie_stop=False,source_bbox=json.dumps(e['source_bbox'])) for e in rows]
-        w=csv.DictWriter(f,fieldnames=list(flat[0]));w.writeheader();w.writerows(flat)
+        w=csv.DictWriter(f,fieldnames=list(flat[0]),lineterminator='\n');w.writeheader();w.writerows(flat)
     runs=[dict(run_id=f'E179a_passage01:{policy}:violin:r1',policy=policy,part='violin',event_ids=[e['event_id'] for e in rows[:5]],events=5,measures=[2,3],contains_chords=False) for policy in ['pitch_direction','relative_timing','joint_pitch_timing']]
     dump(OUT/'runs.json',runs)
     dump(OUT/'alternatives.json',[dict(event_id=rows[-1]['event_id'],scenario='Terminal rest may be an eighth rest; not admitted to strict timing',candidate_duration_quarters='1/2',strict_use_permitted=False)])

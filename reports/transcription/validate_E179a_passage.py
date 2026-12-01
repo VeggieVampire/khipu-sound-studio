@@ -5,6 +5,8 @@ import json,hashlib,math
 from PIL import Image
 ROOT=Path(__file__).resolve().parents[2];DATA=ROOT/'data/transcriptions/search_v1/E179a_passage01';OUT=ROOT/'reports/transcription/E179a_passage01'
 def main():
+    for p in DATA.iterdir():
+        if p.suffix in ['.json','.csv']:assert b'\r\n' not in p.read_bytes(),p
     score=json.loads((DATA/'events.json').read_text());ev=score['events'];index={e['event_id']:e for e in ev};notes=ev[:5]
     assert len(ev)==len(index)==6 and [e['kind'] for e in ev]==['note']*5+['rest']
     assert sum(F(e['duration_quarters']) for e in ev if e['measure']==2)==4

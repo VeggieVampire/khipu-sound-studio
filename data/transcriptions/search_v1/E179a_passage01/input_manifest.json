@@ -11,9 +11,9 @@
   },
   {
     "path": "data/transcriptions/transcribe_E179a_passage.py",
-    "sha256": "0c7ece544ba8b6e4f6800e62527541edc468b975e12cb7a23f85b0adf95de6a3",
-    "bytes": 6492,
-    "sha256_lf_normalized": "0c7ece544ba8b6e4f6800e62527541edc468b975e12cb7a23f85b0adf95de6a3"
+    "sha256": "40ffe331b0aa3cc8c2efb855e9a7847b0a6ec070efb6e859f8d02a7812b56f36",
+    "bytes": 6525,
+    "sha256_lf_normalized": "40ffe331b0aa3cc8c2efb855e9a7847b0a6ec070efb6e859f8d02a7812b56f36"
   },
   {
     "path": "reports/transcription/source_regions/E179a_bar2_detail.png",
