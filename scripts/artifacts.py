@@ -13,14 +13,14 @@ PROGRAMS=[73,12,75,53,11,68,70,10]
 
 def color_code(color):return int.from_bytes(hashlib.sha256(str(color or 'unknown').encode()).digest()[:4],'big')
 
-def write_audio(events,stem):
+def write_audio(events,stem,programs=None):
     """events=(seconds, MIDI note, channel, duration). Synthesized PCM, no samples."""
     rate=22050;end=max((t+d for t,n,ch,d in events),default=0)+.5
     signal=np.zeros(int(end*rate),dtype=float)
     midi=mido.MidiFile(ticks_per_beat=480);track=mido.MidiTrack();midi.tracks.append(track)
     track.append(mido.MetaMessage('track_name',name='EXPERIMENTAL SONIFICATION - NOT RECONSTRUCTED INCA MUSIC'))
     track.append(mido.MetaMessage('set_tempo',tempo=500000))
-    for channel,program in enumerate(PROGRAMS):track.append(mido.Message('program_change',channel=channel,program=program))
+    for channel,program in enumerate(PROGRAMS if programs is None else programs):track.append(mido.Message('program_change',channel=channel,program=program))
     pending=[]
     for t,n,ch,d in events:
         pending += [(round(t*960),mido.Message('note_on',note=int(n),velocity=70,channel=ch)),(round((t+d)*960),mido.Message('note_off',note=int(n),velocity=0,channel=ch))]

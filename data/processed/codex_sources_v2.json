@@ -1,0 +1,362 @@
+[
+  {
+    "title": "Cachua al Nacimiento (a dúo y a cuatro)",
+    "folio": "E176",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_183.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0182.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0182.jpg",
+      "sha256": "6486b47519431f6e5752459b73e52015af06aa04c791d3d17094ac18ae4dada2",
+      "bytes": 295649
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Cachua al Nacimiento (a voz y bajo)",
+    "folio": "E177",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_184.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0183.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0183.jpg",
+      "sha256": "6de1ada65b33c1cf00f21fa71e74004574b17cfe2a6ce429bd08a4980d8eff89",
+      "bytes": 238996
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Congo",
+    "folio": "E178",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_185.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0184.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0184.jpg",
+      "sha256": "24dcdccf2bb9135127b319f42ae007f7cfd6eef994276de705f6411de2281e3e",
+      "bytes": 246273
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Bayle del Chimo",
+    "folio": "E179a",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_186.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0185.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+      "bytes": 246931
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Bayle de Danzantes",
+    "folio": "E179b",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_186.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0185.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+      "bytes": 246931
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Tonada del Chimo",
+    "folio": "E180",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_187.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0186.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0186.jpg",
+      "sha256": "445dad74089494a24eca0977106611ec29b08e6efce85a973e74b072a4b80188",
+      "bytes": 272398
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "La Lata",
+    "folio": "E181",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_188.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0187.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0187.jpg",
+      "sha256": "5342d40f5d215fd9a8c1215b520319ae6a8fe30aaf7123e458f93c6fb7ac9a24",
+      "bytes": 284289
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "La Donosa",
+    "folio": "E182",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_189.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0188.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0188.jpg",
+      "sha256": "c99fb87d647d3b871b5f3d85d976f1c0bec5e7289b73c008d88f3b84a3d153ec",
+      "bytes": 271210
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Conejo",
+    "folio": "E183",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_190.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0189.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0189.jpg",
+      "sha256": "569e5b8203d9f29625ef69b799c089917d4815326133592573e7ece7eb5ede23",
+      "bytes": 283026
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "La Selosa",
+    "folio": "E184",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_191.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0190.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0190.jpg",
+      "sha256": "927aee917525ab4700497bae618cb92d2d4c7b1cd8f23c22ede92c67d3ee126c",
+      "bytes": 254380
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Palomo",
+    "folio": "E185",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_192.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0191.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0191.jpg",
+      "sha256": "4775376039a153ff921513e0141bbd928ea730acb64339a9cad02b37092ac421",
+      "bytes": 234444
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Lanchas para baylar",
+    "folio": "E186",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_193.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0192.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0192.jpg",
+      "sha256": "588a7b2357e53b14ef7442b9868d540e6f9ed4b05aabbe26431597575de456bc",
+      "bytes": 295811
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Diamante",
+    "folio": "E187",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_194.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0193.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0193.jpg",
+      "sha256": "6e78911857855e7724365cccb759a337a6c2a8548b7d24283f36a723bca37351",
+      "bytes": 219542
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Tupamaro",
+    "folio": "E188",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_195.html",
+    "status": "opening_7_measures_violin_and_bass_extracted_from_Palmiero_2011",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0194.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "sha256": "7b5247bc5d8a2df3bd671ce1cd6a3bbafc6ae7123182a124db49e0861bbff446",
+      "bytes": 226447
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Huicho de Chachapoyas",
+    "folio": "E189",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_196.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0195.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0195.jpg",
+      "sha256": "be1e9f475bb74afade234c62dfc0c499bb4ded910a0e1a3618d6a3eeb96a5a89",
+      "bytes": 229419
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "La Brugita",
+    "folio": "E190",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_197.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0196.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0196.jpg",
+      "sha256": "00c4535b5c0aa108d1b71bb94a4185edf5af9eba3d0ada8ceae382f054bad350",
+      "bytes": 215353
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "La Despedida de Guamachuco",
+    "folio": "E191a",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_198.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0197.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0197.jpg",
+      "sha256": "64c53603c4085230a3ce306c4efff31d513530267bcd0b36161390603679f654",
+      "bytes": 239969
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "El Tuppamaro",
+    "folio": "E191b",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_198.html",
+    "status": "opening_7_measures_violin_and_bass_extracted_from_Palmiero_2011",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0197.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0197.jpg",
+      "sha256": "64c53603c4085230a3ce306c4efff31d513530267bcd0b36161390603679f654",
+      "bytes": 239969
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Cachua Serranita / El Huicho nuebo",
+    "folio": "E192",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_199.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0198.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0198.jpg",
+      "sha256": "69ecc6d1586b49f78cc91e3ad98c30c9b5182716896baac3db82cdd48952e248",
+      "bytes": 205957
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  },
+  {
+    "title": "Cachuyta de la montaña / El Vuen Querer",
+    "folio": "E193",
+    "date": "1782–1785",
+    "period": "colonial",
+    "source_url": "https://www.cervantesvirtual.com/obra-visor/trujillo-del-peru--volumen-ii/html/966bf129-a181-4dd1-996b-ac44db7844e2_200.html",
+    "status": "located_not_downloaded_or_transcribed",
+    "license": "Original historical composition public domain; digital facsimile terms require separate review; Palmiero reproduction attribution retained",
+    "primary_manuscript": {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0199.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0199.jpg",
+      "sha256": "a9d7c7be6f0a94c3ea9c005a34bf0b00c494b5be4e1ce750cfa2e71e2f6dad28",
+      "bytes": 218902
+    },
+    "source_acquisition": "original plate archived",
+    "complete_transcription": false,
+    "transcription_note": "All twenty works are sourced. Machine-readable full-score transcription is unfinished; the earlier corpus still contains two seven-measure excerpts."
+  }
+]

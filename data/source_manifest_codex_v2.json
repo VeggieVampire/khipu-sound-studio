@@ -1,0 +1,140 @@
+{
+  "retrieved_utc": "2026-12-01T03:41:51.841034+00:00",
+  "records": [
+    {
+      "url": "https://rbdigital.realbiblioteca.es/files/manifests/II_00343-351.json",
+      "path": "data/raw/music/RBD_manifest.json",
+      "sha256": "f74b072aee279fa8ce2065fbb55ea8c9bfcb252c73f87372784460ddeaf2eb05",
+      "bytes": 1375805
+    },
+    {
+      "url": "https://rbdigital.realbiblioteca.es/s/manuscritos-de-am-rica/item/11272",
+      "path": "data/raw/music/RBD_item11272.html",
+      "sha256": "374d70960f55af7999aa073504226d83724abfc9212ea289d96d041486f6d7d6",
+      "bytes": 46831
+    },
+    {
+      "url": "https://repositorio.uca.edu.ar/bitstream/123456789/996/1/coleccion-musica-popular-peruana.pdf",
+      "path": "data/raw/music/Vega_1979_complete.pdf",
+      "sha256": "8b94364da570f9193951a0855d3811cc16e6147861d3099ed41275027b80c379",
+      "bytes": 1833013
+    },
+    {
+      "url": "https://repositorio.uca.edu.ar/bitstream/123456789/992/1/musica-codice-obispo-companon.pdf",
+      "path": "data/raw/music/Fernandez_Calvo_2013.pdf",
+      "sha256": "858a9a2e08bbec4b8764bd3e51316c75f4f8355cfbcbb16557ab3ea66a03051a",
+      "bytes": 3512790
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0182.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0182.jpg",
+      "sha256": "6486b47519431f6e5752459b73e52015af06aa04c791d3d17094ac18ae4dada2",
+      "bytes": 295649
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0183.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0183.jpg",
+      "sha256": "6de1ada65b33c1cf00f21fa71e74004574b17cfe2a6ce429bd08a4980d8eff89",
+      "bytes": 238996
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0184.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0184.jpg",
+      "sha256": "24dcdccf2bb9135127b319f42ae007f7cfd6eef994276de705f6411de2281e3e",
+      "bytes": 246273
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0185.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0185.jpg",
+      "sha256": "4d23c75839ea8c7a7d46cbf926df11d6c1322ba91074b55dcc1f1c084146704a",
+      "bytes": 246931
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0186.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0186.jpg",
+      "sha256": "445dad74089494a24eca0977106611ec29b08e6efce85a973e74b072a4b80188",
+      "bytes": 272398
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0187.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0187.jpg",
+      "sha256": "5342d40f5d215fd9a8c1215b520319ae6a8fe30aaf7123e458f93c6fb7ac9a24",
+      "bytes": 284289
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0188.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0188.jpg",
+      "sha256": "c99fb87d647d3b871b5f3d85d976f1c0bec5e7289b73c008d88f3b84a3d153ec",
+      "bytes": 271210
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0189.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0189.jpg",
+      "sha256": "569e5b8203d9f29625ef69b799c089917d4815326133592573e7ece7eb5ede23",
+      "bytes": 283026
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0190.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0190.jpg",
+      "sha256": "927aee917525ab4700497bae618cb92d2d4c7b1cd8f23c22ede92c67d3ee126c",
+      "bytes": 254380
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0191.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0191.jpg",
+      "sha256": "4775376039a153ff921513e0141bbd928ea730acb64339a9cad02b37092ac421",
+      "bytes": 234444
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0192.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0192.jpg",
+      "sha256": "588a7b2357e53b14ef7442b9868d540e6f9ed4b05aabbe26431597575de456bc",
+      "bytes": 295811
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0193.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0193.jpg",
+      "sha256": "6e78911857855e7724365cccb759a337a6c2a8548b7d24283f36a723bca37351",
+      "bytes": 219542
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0194.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0194.jpg",
+      "sha256": "7b5247bc5d8a2df3bd671ce1cd6a3bbafc6ae7123182a124db49e0861bbff446",
+      "bytes": 226447
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0195.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0195.jpg",
+      "sha256": "be1e9f475bb74afade234c62dfc0c499bb4ded910a0e1a3618d6a3eeb96a5a89",
+      "bytes": 229419
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0196.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0196.jpg",
+      "sha256": "00c4535b5c0aa108d1b71bb94a4185edf5af9eba3d0ada8ceae382f054bad350",
+      "bytes": 215353
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0197.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0197.jpg",
+      "sha256": "64c53603c4085230a3ce306c4efff31d513530267bcd0b36161390603679f654",
+      "bytes": 239969
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0198.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0198.jpg",
+      "sha256": "69ecc6d1586b49f78cc91e3ad98c30c9b5182716896baac3db82cdd48952e248",
+      "bytes": 205957
+    },
+    {
+      "url": "https://imagenes.patrimonionacional.es/iiif/2/II_00343-351%2FII_344%2FII_0344_0199.jpg/full/full/0/default.jpg",
+      "path": "data/raw/music/RBD/II_0344_0199.jpg",
+      "sha256": "a9d7c7be6f0a94c3ea9c005a34bf0b00c494b5be4e1ce750cfa2e71e2f6dad28",
+      "bytes": 218902
+    }
+  ],
+  "attribution": "Real Biblioteca, Patrimonio Nacional, II/344, Trujillo del Perú, fols. E176–E193",
+  "reproduction_notice": "Library item page requests permission for publication of images. Archived for local research; no images published or uploaded.",
+  "editions_note": "Vega 1979 contains edited/restored melodic lines; Fernández Calvo 2013 contains incipits and selected full transcriptions. Neither is silently substituted for the literal full manuscript score."
+}

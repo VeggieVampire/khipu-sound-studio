@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "new_search_records": 389,
+  "family_tests": 1761,
+  "new_audio_pairs": 22,
+  "individually_traced_audio_pairs": 21,
+  "verse_fragments": 8,
+  "original_plates": 18,
+  "works_sourced": 20,
+  "full_score_transcriptions_complete": 0,
+  "source_files_verified": 22,
+  "input_hashes_verified": 5
+}

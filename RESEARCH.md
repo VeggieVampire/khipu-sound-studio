@@ -1,3 +1,9 @@
+<!-- SOUND_PATTERN_UPDATE -->
+## Latest sound-hypothesis protocol
+
+The six-model, polarity/reading-direction search and joint block-preserving controls are documented in [the interim sound-pattern review](reports/sound_patterns/REVIEW.md). This version separates onsets from holds, treats cords as verse candidates, and uses color only as an experimental instrument assignment. The v1 rhythmic protocol below is retained for reproducibility.
+<!-- END_SOUND_PATTERN_UPDATE -->
+
 # Research protocol v1
 
 ## Hypothesis and scope

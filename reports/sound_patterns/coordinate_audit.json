@@ -1,0 +1,257 @@
+{
+  "khipu": "KH0258",
+  "alias": "UR022",
+  "rows": [
+    {
+      "ordinal": 1,
+      "okr_start_cm": 1,
+      "okr_end_cm": 3.3,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 1.0,
+      "disagrees": false
+    },
+    {
+      "ordinal": 2,
+      "okr_start_cm": 3.3,
+      "okr_end_cm": 5.7,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 3.3,
+      "disagrees": false
+    },
+    {
+      "ordinal": 3,
+      "okr_start_cm": 5.7,
+      "okr_end_cm": 8,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 5.7,
+      "disagrees": false
+    },
+    {
+      "ordinal": 4,
+      "okr_start_cm": 8,
+      "okr_end_cm": 10.1,
+      "okr_cord_count": 6,
+      "kfg_start_cm": 8.0,
+      "disagrees": false
+    },
+    {
+      "ordinal": 5,
+      "okr_start_cm": 10.1,
+      "okr_end_cm": 12.3,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 10.1,
+      "disagrees": false
+    },
+    {
+      "ordinal": 6,
+      "okr_start_cm": 12.3,
+      "okr_end_cm": 14.2,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 12.3,
+      "disagrees": false
+    },
+    {
+      "ordinal": 7,
+      "okr_start_cm": 14.2,
+      "okr_end_cm": 16.2,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 14.2,
+      "disagrees": false
+    },
+    {
+      "ordinal": 8,
+      "okr_start_cm": 16.2,
+      "okr_end_cm": 18.3,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 16.2,
+      "disagrees": false
+    },
+    {
+      "ordinal": 9,
+      "okr_start_cm": 18.3,
+      "okr_end_cm": 20.2,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 18.3,
+      "disagrees": false
+    },
+    {
+      "ordinal": 10,
+      "okr_start_cm": 20.2,
+      "okr_end_cm": 22.3,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 20.2,
+      "disagrees": false
+    },
+    {
+      "ordinal": 11,
+      "okr_start_cm": 22.3,
+      "okr_end_cm": 22.3,
+      "okr_cord_count": 15,
+      "kfg_start_cm": 20.3,
+      "disagrees": true
+    },
+    {
+      "ordinal": 12,
+      "okr_start_cm": 5.7,
+      "okr_end_cm": 8,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 20.4,
+      "disagrees": true
+    },
+    {
+      "ordinal": 13,
+      "okr_start_cm": 8,
+      "okr_end_cm": 10.1,
+      "okr_cord_count": 1,
+      "kfg_start_cm": 20.5,
+      "disagrees": true
+    },
+    {
+      "ordinal": 14,
+      "okr_start_cm": 10.1,
+      "okr_end_cm": 12.3,
+      "okr_cord_count": 9,
+      "kfg_start_cm": 20.6,
+      "disagrees": true
+    },
+    {
+      "ordinal": 15,
+      "okr_start_cm": 14.2,
+      "okr_end_cm": 16.2,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 20.7,
+      "disagrees": true
+    },
+    {
+      "ordinal": 16,
+      "okr_start_cm": 16.2,
+      "okr_end_cm": 18.3,
+      "okr_cord_count": 8,
+      "kfg_start_cm": 20.8,
+      "disagrees": true
+    },
+    {
+      "ordinal": 17,
+      "okr_start_cm": 18.3,
+      "okr_end_cm": 20.2,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 20.9,
+      "disagrees": true
+    },
+    {
+      "ordinal": 18,
+      "okr_start_cm": 20.2,
+      "okr_end_cm": 22.3,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 21.0,
+      "disagrees": true
+    },
+    {
+      "ordinal": 19,
+      "okr_start_cm": 22.3,
+      "okr_end_cm": 24.6,
+      "okr_cord_count": 11,
+      "kfg_start_cm": 21.1,
+      "disagrees": true
+    },
+    {
+      "ordinal": 20,
+      "okr_start_cm": 24.6,
+      "okr_end_cm": 24.6,
+      "okr_cord_count": 5,
+      "kfg_start_cm": 21.2,
+      "disagrees": true
+    },
+    {
+      "ordinal": 21,
+      "okr_start_cm": 1,
+      "okr_end_cm": 3.3,
+      "okr_cord_count": 16,
+      "kfg_start_cm": 21.3,
+      "disagrees": true
+    },
+    {
+      "ordinal": 22,
+      "okr_start_cm": 3.3,
+      "okr_end_cm": 5.7,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 21.4,
+      "disagrees": true
+    },
+    {
+      "ordinal": 23,
+      "okr_start_cm": 5.7,
+      "okr_end_cm": 8,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 21.5,
+      "disagrees": true
+    },
+    {
+      "ordinal": 24,
+      "okr_start_cm": 8,
+      "okr_end_cm": 10.1,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 21.6,
+      "disagrees": true
+    },
+    {
+      "ordinal": 25,
+      "okr_start_cm": 12.3,
+      "okr_end_cm": 14.2,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 21.7,
+      "disagrees": true
+    },
+    {
+      "ordinal": 26,
+      "okr_start_cm": 14.2,
+      "okr_end_cm": 16.2,
+      "okr_cord_count": 8,
+      "kfg_start_cm": 21.8,
+      "disagrees": true
+    },
+    {
+      "ordinal": 27,
+      "okr_start_cm": 16.2,
+      "okr_end_cm": 18.3,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 21.9,
+      "disagrees": true
+    },
+    {
+      "ordinal": 28,
+      "okr_start_cm": 18.3,
+      "okr_end_cm": 20.2,
+      "okr_cord_count": 8,
+      "kfg_start_cm": 22.0,
+      "disagrees": true
+    },
+    {
+      "ordinal": 29,
+      "okr_start_cm": 20.2,
+      "okr_end_cm": 22.3,
+      "okr_cord_count": 10,
+      "kfg_start_cm": 22.1,
+      "disagrees": true
+    },
+    {
+      "ordinal": 30,
+      "okr_start_cm": 22.3,
+      "okr_end_cm": 24.6,
+      "okr_cord_count": 7,
+      "kfg_start_cm": 22.3,
+      "disagrees": false
+    },
+    {
+      "ordinal": 31,
+      "okr_start_cm": 25.5,
+      "okr_end_cm": 25.5,
+      "okr_cord_count": 6,
+      "kfg_start_cm": 25.5,
+      "disagrees": false
+    }
+  ],
+  "disagreeing_starts": 19,
+  "conclusion": "The curated one-dimensional group-start sequence differs from the archived database. Several database positions reset along the wooden-bar structure. The exact 16-event curated 0.1-cm spacing match is not admissible evidence of measured musical timing without resolving the geometry and source transformation.",
+  "action": "Keep v1 results as historical exploratory output, flag this candidate, and exclude group-start proxies from the new sound-pattern tests. Do not silently replace curated values with database values."
+}

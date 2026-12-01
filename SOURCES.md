@@ -1,3 +1,11 @@
+<!-- SOUND_PATTERN_UPDATE -->
+## Newly archived primary music sources
+
+The [Real Biblioteca item](https://rbdigital.realbiblioteca.es/s/manuscritos-de-am-rica/item/11272) exposes a [IIIF manifest](https://rbdigital.realbiblioteca.es/files/manifests/II_00343-351.json). All eighteen original music plates E176–E193 are now archived locally, with attribution to Real Biblioteca / Patrimonio Nacional, II/344. The library page asks for permission to publish its images; no images were published or uploaded. Source URLs, SHA256 hashes and the retained reproduction notice are in `data/source_manifest_codex_v2.json`. All twenty works are linked to their original plates in `data/processed/codex_sources_v2.json`, with full-transcription status explicitly false.
+
+Also archived: Carlos Vega, *Colección de música popular peruana* (1979), [university repository record](https://repositorio.uca.edu.ar/handle/123456789/996?mode=full), which records CC BY-NC-SA 4.0; and Diana Fernández Calvo, *La música en el códice del obispo Baltasar Jaime Martínez Compañón* (2013), [university repository record](https://repositorio.uca.edu.ar/handle/123456789/992). The 1979 melodic restorations and the 2013 selected examples are not a complete literal transcription of all manuscript parts. They have not been fed into the interim sound-pattern search. The earlier source/access history follows.
+<!-- END_SOUND_PATTERN_UPDATE -->
+
 # Sources, provenance and access record
 
 Research date: 2026-11-30, America/Chicago. Retrieval timestamps in the machine manifest are UTC and may read 2026-12-01. Do not confuse source date, edition date and download date.

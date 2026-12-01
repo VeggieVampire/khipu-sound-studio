@@ -255,5 +255,8 @@ Review the two modern Tupamaro images and the CPDL score independently, complete
 ''')
     write('data/raw_inventory.json',json.dumps([dict(path=p.relative_to(ROOT).as_posix(),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size) for p in (ROOT/'data/raw').rglob('*') if p.is_file() and '.git' not in p.relative_to(ROOT/'data/raw').parts],indent=2))
     print('Wrote research documentation and raw inventory')
+    if (ROOT/'audio/sound_patterns/manifest.json').exists():
+        from write_sound_review import main as write_sound_review
+        write_sound_review()
 
 if __name__=='__main__':main()

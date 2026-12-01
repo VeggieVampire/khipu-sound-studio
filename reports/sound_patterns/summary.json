@@ -1,0 +1,60 @@
+{
+  "tests": 389,
+  "family_tests": 1761,
+  "previous_timing_tests": 1372,
+  "music_works": [
+    "El Tupamaro",
+    "El Tuppamaro",
+    "Hanacpachap cussicuinin"
+  ],
+  "pitched_note_events": 64,
+  "primary_eight_note_tests": 7,
+  "significant": 0,
+  "rules": {
+    "spacing_to_pitch_level": [
+      "gaps",
+      "pitch_level",
+      0
+    ],
+    "spacing_to_pitch_interval_size": [
+      "gaps",
+      "pitch_interval_size",
+      -1
+    ],
+    "spacing_to_hold": [
+      "gaps",
+      "hold",
+      0
+    ],
+    "turns_to_hold": [
+      "turns",
+      "hold",
+      0
+    ],
+    "knot_type_and_turns_to_hold": [
+      "type_hold",
+      "hold",
+      0
+    ],
+    "knot_twist_to_pitch_direction": [
+      "twist",
+      "pitch_direction",
+      -1
+    ]
+  },
+  "transforms": [
+    "linear",
+    "log",
+    "reciprocal",
+    "rank"
+  ],
+  "caveats": [
+    "Pitches exist only for measures 1–6 of the Hanacpachap modern edition; other works contribute note-hold durations only.",
+    "A correlation match is a shape resemblance, not a decoded pitch scale or reconstructed song.",
+    "A cord is treated as an independent possible verse; no cross-cord concatenation was fitted.",
+    "Color is used for declared sonification instruments, not accepted as a historically established voice label.",
+    "Joint block nulls preserve local gap/type/turn/twist patterns. Short sequences offer few distinct block orders, limiting power.",
+    "Futility stopping reports conservative p=1, not an optional-stopping estimate; the fixed-budget lower bound rules out rejection.",
+    "The full twenty-score transcription is not complete. This is a user-requested pattern check before that work continues."
+  ]
+}

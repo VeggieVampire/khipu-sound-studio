@@ -1,3 +1,11 @@
+<!-- SOUND_PATTERN_UPDATE -->
+## Latest interim audible-pattern check
+
+[Open the listening interface](http://127.0.0.1:8765/interface/sound-patterns.html). The new [pattern review](reports/sound_patterns/REVIEW.md) tests both spacing-to-pitch directions, separate holding rules, tactile knot twists, and cord-as-verse audio with color-assigned instruments. There are 389 new sound-pattern tests and 22 new MIDI/WAV comparison pairs. None passed the stronger controls. Full twenty-score transcriptions remain unfinished; the user requested this match check before further transcription. The original eighteen music plates are now archived, so earlier notes about unavailable facsimiles describe the initial retrieval attempts, not the present archive.
+
+The initial v1 reports below are retained as earlier work. A provenance conflict in the KH0258 group-spacing proxy is documented in `reports/sound_patterns/coordinate_audit.json`; do not treat that exact proxy resemblance as measured musical timing.
+<!-- END_SOUND_PATTERN_UPDATE -->
+
 # Findings from the first implemented screen
 
 Research date: **2026-11-30 (America/Chicago)**. The broader research objective remains unfinished.

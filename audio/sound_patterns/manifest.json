@@ -1,0 +1,2276 @@
+{
+  "label": "Experimental sonification, not authentic reconstructed Inca music",
+  "cases": [
+    {
+      "id": "case_01_KH0679_p35_knot_twist_to_pitch_direction",
+      "khipu": "KH0679",
+      "alias": "MM003",
+      "cord": "p35",
+      "color": "W",
+      "instrument_channel": 5,
+      "instrument_program": 68,
+      "source": "data/raw/fieldguide/KH0679.xlsx",
+      "source_row": 38,
+      "coordinate_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "physical_coordinates_cm": [
+        12.5,
+        13.5,
+        14.5,
+        15.5,
+        16.5,
+        17.5,
+        18.5,
+        19.5
+      ],
+      "source_tokens": [
+        "1S(12.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(19.5,Z),10"
+      ],
+      "note_count": 8,
+      "physical_knot_count": 8,
+      "choice": {
+        "rule": "knot_twist_to_pitch_direction",
+        "feature": "twist",
+        "music_feature": "pitch_direction",
+        "transform": "categorical_direction_mapping",
+        "score": 1.0,
+        "score_kind": "fraction_of_pitch_directions_agreeing",
+        "correlation": null,
+        "twist_mapping": {
+          "S": -1,
+          "Z": 0
+        },
+        "source_start": 0,
+        "reverse": false,
+        "song": "Hanacpachap cussicuinin",
+        "voice": "soprano",
+        "song_source": "data/raw/music/Hanacpachap.pdf",
+        "music_events": [
+          {
+            "id": "hanac:soprano:8",
+            "onset_beats": 12.0,
+            "duration_beats": 3.0,
+            "measure": 4,
+            "beat": 1,
+            "end_measure": 4,
+            "pitch_midi": 74,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:9",
+            "onset_beats": 15.0,
+            "duration_beats": 1.0,
+            "measure": 4,
+            "beat": 4.0,
+            "end_measure": 4,
+            "pitch_midi": 74,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:10",
+            "onset_beats": 16.0,
+            "duration_beats": 1.0,
+            "measure": 5,
+            "beat": 1,
+            "end_measure": 5,
+            "pitch_midi": 72,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:11",
+            "onset_beats": 17.0,
+            "duration_beats": 1.0,
+            "measure": 5,
+            "beat": 2.0,
+            "end_measure": 5,
+            "pitch_midi": 72,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:12",
+            "onset_beats": 18.0,
+            "duration_beats": 1.0,
+            "measure": 5,
+            "beat": 3.0,
+            "end_measure": 5,
+            "pitch_midi": 70,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:13",
+            "onset_beats": 19.0,
+            "duration_beats": 1.0,
+            "measure": 5,
+            "beat": 4.0,
+            "end_measure": 5,
+            "pitch_midi": 70,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:14",
+            "onset_beats": 20.0,
+            "duration_beats": 2.0,
+            "measure": 6,
+            "beat": 1,
+            "end_measure": 6,
+            "pitch_midi": 69,
+            "page": 1
+          },
+          {
+            "id": "hanac:soprano:15",
+            "onset_beats": 22.0,
+            "duration_beats": 2.0,
+            "measure": 6,
+            "beat": 3.0,
+            "end_measure": 6,
+            "pitch_midi": 69,
+            "page": 1
+          }
+        ],
+        "feature_values": [
+          1.0,
+          -1.0,
+          1.0,
+          -1.0,
+          1.0,
+          -1.0,
+          1.0
+        ],
+        "target_values": [
+          0,
+          -1,
+          0,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "measure_start": 4,
+        "measure_end": 6
+      },
+      "audio_rules": "Contour comparison, even onsets; fixed two-semitone steps for tactile changes",
+      "nulls": [
+        {
+          "block_size": 1,
+          "p": 0.02857142857142857,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 35,
+          "possible_orders": 35
+        },
+        {
+          "block_size": 2,
+          "p": 0.25,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 4,
+          "possible_orders": 4
+        },
+        {
+          "block_size": 3,
+          "p": 0.3333333333333333,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 6,
+          "possible_orders": 6
+        }
+      ],
+      "robust_p_estimate": 0.3333333333333333,
+      "p_bonferroni": 1,
+      "family_tests": 1761,
+      "reference_pitches_known": true,
+      "files": {
+        "khipu_isolated": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_isolated": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_historical_isolated.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_historical_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 65,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 65,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_type_holds": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_combined_type_holds.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_combined_type_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_gap_holds": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_combined_gap_holds.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_khipu_combined_gap_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.4,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.4,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_combined": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_historical_combined.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_historical_combined.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 65,
+              "hold_seconds": 1.0499999999999998,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0499999999999998,
+              "pitch_midi": 65,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.4,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.75,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0999999999999996,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.4499999999999997,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.8,
+              "pitch_midi": 60,
+              "hold_seconds": 0.7,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.7,
+              "channel": 5
+            }
+          ]
+        },
+        "shuffled_khipu_isolated": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_shuffled_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_shuffled_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "compare_khipu_then_score_then_shuffle": {
+          "wav": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_compare_khipu_then_score_then_shuffle.wav",
+          "midi": "audio/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction_compare_khipu_then_score_then_shuffle.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.75,
+              "pitch_midi": 65,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.25,
+              "pitch_midi": 65,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.75,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.25,
+              "pitch_midi": 63,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.75,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.25,
+              "pitch_midi": 61,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.75,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 8.25,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 9.5,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 10.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 10.5,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 11.0,
+              "pitch_midi": 58,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 11.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 12.0,
+              "pitch_midi": 54,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 12.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 13.0,
+              "pitch_midi": 56,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        }
+      },
+      "montage_sections": [
+        {
+          "source": "khipu_isolated",
+          "start_seconds": 0.0
+        },
+        {
+          "source": "historical_isolated",
+          "start_seconds": 4.75
+        },
+        {
+          "source": "shuffled_khipu_isolated",
+          "start_seconds": 9.5
+        }
+      ],
+      "warning": "Experimental sonification, not authentic reconstructed Inca music; the historical rhythm reference is partial where its score transcription is partial.",
+      "chart": "reports/sound_patterns/case_01_KH0679_p35_knot_twist_to_pitch_direction.png"
+    },
+    {
+      "id": "case_02_KH0016_p1s1_spacing_to_pitch_level",
+      "khipu": "KH0016",
+      "alias": "AS015",
+      "cord": "p1s1",
+      "color": "W",
+      "instrument_channel": 5,
+      "instrument_program": 68,
+      "source": "data/raw/fieldguide/KH0016.xlsx",
+      "source_row": 3,
+      "coordinate_indices": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "physical_coordinates_cm": [
+        39.0,
+        35.0,
+        27.0,
+        22.5,
+        18.5,
+        14.5,
+        11.0,
+        8.0,
+        4.0
+      ],
+      "source_tokens": [
+        "1S(39.0,U),10",
+        "1S(35.0,U),10",
+        "1S(27.0,U),10",
+        "1S(22.5,U),10",
+        "1S(18.5,U),10",
+        "1S(14.5,U),10",
+        "1S(11.0,U),10",
+        "1S(8.0,U),10",
+        "1S(4.0,U),10"
+      ],
+      "note_count": 8,
+      "physical_knot_count": 9,
+      "choice": {
+        "rule": "spacing_to_pitch_level",
+        "feature": "gaps",
+        "music_feature": "pitch_level",
+        "transform": "linear",
+        "score": 0.9523936380387991,
+        "correlation": -0.9523936380387991,
+        "score_kind": "absolute_correlation",
+        "source_start": 0,
+        "reverse": true,
+        "song": "Hanacpachap cussicuinin",
+        "voice": "bass",
+        "song_source": "data/raw/music/Hanacpachap.pdf",
+        "music_events": [
+          {
+            "id": "hanac:bass:0",
+            "onset_beats": 0,
+            "duration_beats": 3.0,
+            "measure": 1,
+            "beat": 1,
+            "end_measure": 1,
+            "pitch_midi": 50,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:1",
+            "onset_beats": 3.0,
+            "duration_beats": 1.0,
+            "measure": 1,
+            "beat": 4.0,
+            "end_measure": 1,
+            "pitch_midi": 43,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:2",
+            "onset_beats": 4.0,
+            "duration_beats": 1.0,
+            "measure": 2,
+            "beat": 1,
+            "end_measure": 2,
+            "pitch_midi": 50,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:3",
+            "onset_beats": 5.0,
+            "duration_beats": 1.0,
+            "measure": 2,
+            "beat": 2.0,
+            "end_measure": 2,
+            "pitch_midi": 50,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:4",
+            "onset_beats": 6.0,
+            "duration_beats": 1.0,
+            "measure": 2,
+            "beat": 3.0,
+            "end_measure": 2,
+            "pitch_midi": 52,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:5",
+            "onset_beats": 7.0,
+            "duration_beats": 1.0,
+            "measure": 2,
+            "beat": 4.0,
+            "end_measure": 2,
+            "pitch_midi": 52,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:6",
+            "onset_beats": 8.0,
+            "duration_beats": 2.0,
+            "measure": 3,
+            "beat": 1,
+            "end_measure": 3,
+            "pitch_midi": 53,
+            "page": 1
+          },
+          {
+            "id": "hanac:bass:7",
+            "onset_beats": 10.0,
+            "duration_beats": 2.0,
+            "measure": 3,
+            "beat": 3.0,
+            "end_measure": 3,
+            "pitch_midi": 53,
+            "page": 1
+          }
+        ],
+        "feature_values": [
+          4.0,
+          8.0,
+          4.5,
+          4.0,
+          4.0,
+          3.5,
+          3.0,
+          4.0
+        ],
+        "target_values": [
+          50,
+          43,
+          50,
+          50,
+          52,
+          52,
+          53,
+          53
+        ],
+        "measure_start": 1,
+        "measure_end": 3
+      },
+      "audio_rules": "Pitch-level comparison, even onsets; one-octave experimental scale",
+      "nulls": [
+        {
+          "block_size": 1,
+          "p": 0.8130952380952381,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 1680,
+          "possible_orders": 1680
+        },
+        {
+          "block_size": 2,
+          "p": 0.7083333333333334,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 24,
+          "possible_orders": 24
+        },
+        {
+          "block_size": 3,
+          "p": 0.6666666666666666,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 6,
+          "possible_orders": 6
+        }
+      ],
+      "robust_p_estimate": 0.8130952380952381,
+      "p_bonferroni": 1,
+      "family_tests": 1761,
+      "reference_pitches_known": true,
+      "files": {
+        "khipu_isolated": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 68,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 71,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 72,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_isolated": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_historical_isolated.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_historical_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_type_holds": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_combined_type_holds.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_combined_type_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.45161290322580644,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.3548387096774193,
+              "pitch_midi": 68,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.8629032258064515,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.314516129032258,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.7661290322580645,
+              "pitch_midi": 71,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.161290322580645,
+              "pitch_midi": 72,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_gap_holds": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_combined_gap_holds.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_khipu_combined_gap_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.45161290322580644,
+              "pitch_midi": 60,
+              "hold_seconds": 0.7225806451612903,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.3548387096774193,
+              "pitch_midi": 68,
+              "hold_seconds": 0.40645161290322585,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.8629032258064515,
+              "pitch_midi": 70,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.314516129032258,
+              "pitch_midi": 70,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.7661290322580645,
+              "pitch_midi": 71,
+              "hold_seconds": 0.31612903225806444,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.161290322580645,
+              "pitch_midi": 72,
+              "hold_seconds": 0.270967741935484,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.270967741935484,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_combined": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_historical_combined.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_historical_combined.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 67,
+              "hold_seconds": 1.0499999999999998,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0499999999999998,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.4,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.75,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0999999999999996,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.4499999999999997,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.8,
+              "pitch_midi": 70,
+              "hold_seconds": 0.7,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.7,
+              "channel": 5
+            }
+          ]
+        },
+        "shuffled_khipu_isolated": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_shuffled_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_shuffled_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 68,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 71,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 72,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        },
+        "compare_khipu_then_score_then_shuffle": {
+          "wav": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_compare_khipu_then_score_then_shuffle.wav",
+          "midi": "audio/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level_compare_khipu_then_score_then_shuffle.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.0,
+              "pitch_midi": 68,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.5,
+              "pitch_midi": 71,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0,
+              "pitch_midi": 72,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.75,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.25,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.75,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.25,
+              "pitch_midi": 67,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.75,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.25,
+              "pitch_midi": 69,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.75,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 8.25,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 9.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 10.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 10.5,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 11.0,
+              "pitch_midi": 68,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 11.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 12.0,
+              "pitch_midi": 71,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 12.5,
+              "pitch_midi": 72,
+              "hold_seconds": 0.35,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 13.0,
+              "pitch_midi": 70,
+              "hold_seconds": 0.35,
+              "channel": 5
+            }
+          ]
+        }
+      },
+      "montage_sections": [
+        {
+          "source": "khipu_isolated",
+          "start_seconds": 0.0
+        },
+        {
+          "source": "historical_isolated",
+          "start_seconds": 4.75
+        },
+        {
+          "source": "shuffled_khipu_isolated",
+          "start_seconds": 9.5
+        }
+      ],
+      "warning": "Experimental sonification, not authentic reconstructed Inca music; the historical rhythm reference is partial where its score transcription is partial.",
+      "chart": "reports/sound_patterns/case_02_KH0016_p1s1_spacing_to_pitch_level.png"
+    },
+    {
+      "id": "case_03_KH0095_p1_knot_type_and_turns_to_hold",
+      "khipu": "KH0095",
+      "alias": "AS082",
+      "cord": "p1",
+      "color": "W",
+      "instrument_channel": 5,
+      "instrument_program": 68,
+      "source": "data/raw/fieldguide/KH0095.xlsx",
+      "source_row": 2,
+      "coordinate_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "physical_coordinates_cm": [
+        37.5,
+        39.5,
+        41.5,
+        43.0,
+        46.0,
+        49.0,
+        51.0,
+        53.0
+      ],
+      "source_tokens": [
+        "1S(37.5,Z),10",
+        "5L(39.5,Z),5",
+        "1S(41.5,U),10",
+        "3L(43.0,Z),3",
+        "1S(46.0,U),10",
+        "1S(49.0,U),10",
+        "6L(51.0,U),6",
+        "1S(53.0,U),10"
+      ],
+      "note_count": 8,
+      "physical_knot_count": 8,
+      "choice": {
+        "rule": "knot_type_and_turns_to_hold",
+        "feature": "type_hold",
+        "music_feature": "hold",
+        "transform": "linear",
+        "score": 0.9750761808025541,
+        "correlation": 0.9750761808025541,
+        "score_kind": "absolute_correlation",
+        "source_start": 1,
+        "reverse": false,
+        "song": "El Tupamaro",
+        "voice": "violin",
+        "song_source": "data/raw/music/Tupamaro_E188_reproduction.jpg",
+        "music_events": [
+          {
+            "id": "tupamaro_E188:violin:2",
+            "onset_beats": 1.0,
+            "duration_beats": 0.25,
+            "measure": 1,
+            "beat": 2.0,
+            "end_measure": 1,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:3",
+            "onset_beats": 1.25,
+            "duration_beats": 0.75,
+            "measure": 1,
+            "beat": 2.25,
+            "end_measure": 1,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:4",
+            "onset_beats": 2,
+            "duration_beats": 0.25,
+            "measure": 2,
+            "beat": 1,
+            "end_measure": 2,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:5",
+            "onset_beats": 2.25,
+            "duration_beats": 0.25,
+            "measure": 2,
+            "beat": 1.25,
+            "end_measure": 2,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:6",
+            "onset_beats": 2.5,
+            "duration_beats": 0.25,
+            "measure": 2,
+            "beat": 1.5,
+            "end_measure": 2,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:7",
+            "onset_beats": 2.75,
+            "duration_beats": 0.25,
+            "measure": 2,
+            "beat": 1.75,
+            "end_measure": 2,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:8",
+            "onset_beats": 3.0,
+            "duration_beats": 1,
+            "measure": 2,
+            "beat": 2.0,
+            "end_measure": 2,
+            "pitch_midi": null,
+            "page": 1
+          },
+          {
+            "id": "tupamaro_E188:violin:9",
+            "onset_beats": 4,
+            "duration_beats": 0.25,
+            "measure": 3,
+            "beat": 1,
+            "end_measure": 3,
+            "pitch_midi": null,
+            "page": 1
+          }
+        ],
+        "feature_values": [
+          1.0,
+          2.5,
+          1.0,
+          1.5,
+          1.0,
+          1.0,
+          3.0,
+          1.0
+        ],
+        "target_values": [
+          0.25,
+          0.75,
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          1,
+          0.25
+        ],
+        "measure_start": 1,
+        "measure_end": 3
+      },
+      "audio_rules": "Hold-duration-only comparison, one-second onsets; pitches held constant",
+      "nulls": [
+        {
+          "block_size": 1,
+          "p": 0.8305,
+          "method": "fixed_budget_monte_carlo",
+          "draws": 1999,
+          "possible_orders": 119750400
+        },
+        {
+          "block_size": 2,
+          "p": 0.8791666666666667,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 720,
+          "possible_orders": 720
+        },
+        {
+          "block_size": 3,
+          "p": 0.9583333333333334,
+          "method": "exact_joint_bundle_permutation",
+          "draws": 24,
+          "possible_orders": 24
+        }
+      ],
+      "robust_p_estimate": 0.9583333333333334,
+      "p_bonferroni": 1,
+      "family_tests": 1761,
+      "reference_pitches_known": false,
+      "files": {
+        "khipu_isolated": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.1,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6749999999999999,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.2,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.3000000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.32499999999999996,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.4,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.6000000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.700000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_isolated": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_historical_isolated.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_historical_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.1,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6166666666666666,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.2,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.3000000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.4,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.6000000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.700000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_type_holds": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_combined_type_holds.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_combined_type_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2586270696125449,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.45161290322580644,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6465676740313623,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.9032258064516129,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2586270696125449,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.2419354838709677,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3879406044188173,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.9193548387096773,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2586270696125449,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.596774193548387,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2586270696125449,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0483870967741935,
+              "pitch_midi": 60,
+              "hold_seconds": 0.7758812088376346,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2586270696125449,
+              "channel": 5
+            }
+          ]
+        },
+        "khipu_combined_gap_holds": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_combined_gap_holds.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_khipu_combined_gap_holds.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.45161290322580644,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.9032258064516129,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2709677419354839,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.2419354838709677,
+              "pitch_midi": 60,
+              "hold_seconds": 0.5419354838709677,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.9193548387096773,
+              "pitch_midi": 60,
+              "hold_seconds": 0.5419354838709678,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.596774193548387,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.0483870967741935,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.3612903225806452,
+              "channel": 5
+            }
+          ]
+        },
+        "historical_combined": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_historical_combined.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_historical_combined.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 0.2916666666666667,
+              "pitch_midi": 60,
+              "hold_seconds": 0.875,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.1666666666666667,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.4583333333333335,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.75,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.041666666666667,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.3333333333333335,
+              "pitch_midi": 60,
+              "hold_seconds": 1.1666666666666667,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.2916666666666667,
+              "channel": 5
+            }
+          ]
+        },
+        "shuffled_khipu_isolated": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_shuffled_khipu_isolated.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_shuffled_khipu_isolated.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6749999999999999,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.1,
+              "pitch_midi": 60,
+              "hold_seconds": 0.32499999999999996,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.2,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.3000000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.4,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.6000000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.700000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            }
+          ]
+        },
+        "compare_khipu_then_score_then_shuffle": {
+          "wav": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_compare_khipu_then_score_then_shuffle.wav",
+          "midi": "audio/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold_compare_khipu_then_score_then_shuffle.mid",
+          "events": [
+            {
+              "onset_seconds": 0.0,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 1.1,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6749999999999999,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 2.2,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 3.3000000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.32499999999999996,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 4.4,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 5.5,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 6.6000000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 7.700000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 8.750000000000002,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 9.850000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6166666666666666,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 10.950000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 12.050000000000002,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 13.150000000000002,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 14.250000000000002,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 15.350000000000001,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 16.450000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 17.500000000000004,
+              "pitch_midi": 60,
+              "hold_seconds": 0.6749999999999999,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 18.600000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.32499999999999996,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 19.700000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 20.800000000000004,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 21.900000000000006,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 23.000000000000004,
+              "pitch_midi": 60,
+              "hold_seconds": 0.85,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 24.100000000000005,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            },
+            {
+              "onset_seconds": 25.200000000000003,
+              "pitch_midi": 60,
+              "hold_seconds": 0.15,
+              "channel": 5
+            }
+          ]
+        }
+      },
+      "montage_sections": [
+        {
+          "source": "khipu_isolated",
+          "start_seconds": 0.0
+        },
+        {
+          "source": "historical_isolated",
+          "start_seconds": 8.750000000000002
+        },
+        {
+          "source": "shuffled_khipu_isolated",
+          "start_seconds": 17.500000000000004
+        }
+      ],
+      "warning": "Experimental sonification, not authentic reconstructed Inca music; the historical rhythm reference is partial where its score transcription is partial.",
+      "chart": "reports/sound_patterns/case_03_KH0095_p1_knot_type_and_turns_to_hold.png"
+    }
+  ],
+  "verse_demo": {
+    "khipu": "KH0326",
+    "wav": "audio/sound_patterns/verse_fragments_KH0326_color_instruments.wav",
+    "midi": "audio/sound_patterns/verse_fragments_KH0326_color_instruments.mid",
+    "verses": [
+      {
+        "sequence_id": "KH0326:p2:r0",
+        "cord": "p2",
+        "color": "B",
+        "channel": 5,
+        "program": 68,
+        "start_seconds": 0.0,
+        "coordinates_cm": [
+          8.0,
+          16.0
+        ],
+        "events": [
+          [
+            0.0,
+            66,
+            5,
+            0.35
+          ],
+          [
+            1.2,
+            66,
+            5,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p3s1:r0",
+        "cord": "p3s1",
+        "color": "LG",
+        "channel": 0,
+        "program": 73,
+        "start_seconds": 2.0,
+        "coordinates_cm": [
+          3.0,
+          12.0
+        ],
+        "events": [
+          [
+            2.0,
+            66,
+            0,
+            0.35
+          ],
+          [
+            3.3499999999999996,
+            66,
+            0,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p10:r0",
+        "cord": "p10",
+        "color": "W",
+        "channel": 5,
+        "program": 68,
+        "start_seconds": 4.15,
+        "coordinates_cm": [
+          7.0,
+          17.5
+        ],
+        "events": [
+          [
+            4.15,
+            66,
+            5,
+            0.35
+          ],
+          [
+            5.7250000000000005,
+            66,
+            5,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p24:r0",
+        "cord": "p24",
+        "color": "YB",
+        "channel": 5,
+        "program": 68,
+        "start_seconds": 6.525,
+        "coordinates_cm": [
+          7.0,
+          19.0
+        ],
+        "events": [
+          [
+            6.525,
+            66,
+            5,
+            0.35
+          ],
+          [
+            8.325,
+            66,
+            5,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p29:r0",
+        "cord": "p29",
+        "color": "W-RL",
+        "channel": 1,
+        "program": 12,
+        "start_seconds": 9.125,
+        "coordinates_cm": [
+          8.0,
+          20.5
+        ],
+        "events": [
+          [
+            9.125,
+            66,
+            1,
+            0.35
+          ],
+          [
+            11.0,
+            66,
+            1,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p36:r0",
+        "cord": "p36",
+        "color": "W-KB",
+        "channel": 1,
+        "program": 12,
+        "start_seconds": 11.8,
+        "coordinates_cm": [
+          7.5,
+          22.0
+        ],
+        "events": [
+          [
+            11.8,
+            66,
+            1,
+            0.35
+          ],
+          [
+            13.975000000000001,
+            66,
+            1,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p54:r0",
+        "cord": "p54",
+        "color": "LG:AB",
+        "channel": 1,
+        "program": 12,
+        "start_seconds": 14.775,
+        "coordinates_cm": [
+          4.5,
+          20.5
+        ],
+        "events": [
+          [
+            14.775,
+            66,
+            1,
+            0.35
+          ],
+          [
+            17.175,
+            66,
+            1,
+            0.35
+          ]
+        ]
+      },
+      {
+        "sequence_id": "KH0326:p80:r0",
+        "cord": "p80",
+        "color": "RL",
+        "channel": 4,
+        "program": 11,
+        "start_seconds": 17.975,
+        "coordinates_cm": [
+          8.5,
+          20.0
+        ],
+        "events": [
+          [
+            17.975,
+            66,
+            4,
+            0.35
+          ],
+          [
+            19.700000000000003,
+            66,
+            4,
+            0.35
+          ]
+        ]
+      }
+    ],
+    "rule": "Longest eligible measured fragment per cord; choose the first cord for each distinct recorded color, up to eight colors, in source order. Each is a separate possible verse. Color SHA256 first four bytes mod 8 selects the fixed instrument palette; hash collisions can share an instrument. Close spacing maps high in a fixed C4–C5 range; onsets 0.15 seconds/cm, holds 0.35 seconds. The last pitch repeats the preceding gap-derived pitch because there is no following gap; this explicit boundary convention is sonification-only and is not part of the statistical test."
+  },
+  "global_rules": [
+    "One-octave C4–C5 scale for spacing→pitch-level demos; historical pitch clips only transpose globally, with no interval fitting.",
+    "Isolated clips equalize onset times to expose pitch/contour or hold patterns. Combined clips retain timing differences.",
+    "Alternative holds use type/turn weights or 80% of next onset gap. The final next-gap hold repeats the preceding gap, an explicit boundary convention.",
+    "Unknown historical pitches are never reconstructed; such references play one pitch to demonstrate timing/holds only.",
+    "Every audio event and source coordinate is retained in this manifest; shuffled clips use seed 20261130+case index."
+  ]
+}
