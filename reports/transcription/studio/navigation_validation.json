@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "root_cause": "Changing the khipu cleared tracks; cord filters also persisted across objects. The unchanged module URL could reuse an old cached application.",
+  "changes": [
+    "Deterministic first-three compatible measured cords in catalog order,zero offsets,auto cycle",
+    "Cleared cord filters on object load",
+    "Source preview and explicit unavailable message for unresolved khipus",
+    "Versioned application/engine URLs and no-store response headers"
+  ],
+  "browser_checks": {
+    "KH0001": {
+      "cords": [
+        "p12",
+        "p13",
+        "p18"
+      ],
+      "events": 9,
+      "cycle_seconds": 13.6,
+      "playback": "Playing"
+    },
+    "KH0002": {
+      "events": 3,
+      "cycle_seconds": 1,
+      "visible_cords": "31 / 31",
+      "filter": ""
+    },
+    "KH0019": {
+      "playable": false,
+      "source_svg_present": true,
+      "unavailable_reason_visible": true
+    },
+    "KH0442": {
+      "events": 8,
+      "cycle_seconds": 5.95
+    },
+    "app_console_errors": []
+  },
+  "corpus_checked": {
+    "starter_khipus": 633,
+    "inspection_only_khipus": 44
+  },
+  "no_source_data_changed": true,
+  "historical_combination_inferred": false
+}

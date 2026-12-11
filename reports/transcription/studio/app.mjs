@@ -1,4 +1,4 @@
-import {compile,render,wav,extraSamples,eligible,INSTRUMENTS,RATE,VERSION} from './engine.mjs';
+import {compile,render,wav,extraSamples,eligible,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.1';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
 const num=(v,d=0)=>Number.isFinite(Number(v))?Number(v):d;
@@ -30,6 +30,11 @@ async function loadKhipu(id,{settings=null}={}){
  const token=++loadTicket;$('status').textContent=`Loading ${id}…`;
  const k=await get('/api/khipu?id='+encodeURIComponent(id));if(token!==loadTicket)return;
  stop();S.k=k;S.inspect=null;S.settings=settings||{...S.settings,khipu:id,tracks:[],cycle:0};S.settings.khipu=id;S.cache=null;
+ $('cordSearch').value='';$('playableOnly').checked=false;
+ if(!settings){
+  S.settings.tracks=starterTracks(k,S.settings);setReference(null);
+  $('presetNote').textContent=S.settings.tracks.length?`Starter preview: first ${S.settings.tracks.length} playable cords in catalog order, at zero offsets. This is an audition choice; choose any other combination below.`:'No complete cords fit the current playback model. All source cords remain available to inspect.';
+ }
  renderCatalog();$('khipuMeta').textContent=`${k.metadata.Provenance||'Provenance unknown'} · ${k.metadata['Museum Name']||'Museum not recorded'}`;
  $('catalogLink').href=k.metadata['KFG URL']||`https://www.khipufieldguide.com/catalog/${k.id}.html`;$('workbookLink').href='/worktree/'+k.source;
  $('status').textContent=`${k.id} · ${k.cords.length.toLocaleString()} cords · raw source records available`;$('status').classList.remove('error');
@@ -79,7 +84,7 @@ function refresh({tracks=false,library=false}={}){
  if(S.playing){if(S.plan){clearTimeout(timer);timer=setTimeout(()=>startAudio(true).catch(fail),130);}else stop();}
 }
 function renderTimeline(){
- const p=S.plan;if(!p){$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">Add measured cords to see their timing here.</div>';return;}
+ const p=S.plan;if(!p){const any=S.k.cords.some(eligible);$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">'+(any?'Select measured cords below to build a loop. For twist mode, each knot also needs a recorded S/Z twist.':'This khipu has no complete playable cords. Its measurements are missing, grouped or unresolved. Source cords remain visible below and in Collection.')+'</div>';return;}
  const width=1000,left=150,right=26,h=56+50*p.tracks.length,span=p.period,x=t=>left+t/span*(width-left-right);
  let svg=`<svg viewBox="0 0 ${width} ${h}" role="img" aria-label="Strike timeline with measured knot gaps"><rect width="100%" height="100%" fill="#fcfcf5"/>`;
  for(let i=0;i<=8;i++){const t=span*i/8;svg+=`<line x1="${x(t)}" x2="${x(t)}" y1="25" y2="${h-20}" stroke="#e5eadc"/><text x="${x(t)}" y="16" text-anchor="middle" fill="#788373" font-size="11">${t.toFixed(2)}s</text>`;}
@@ -92,12 +97,14 @@ function renderTimeline(){
   const move=e=>setOffset(index,initial+(e.clientX-start)*units),up=()=>{window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',up);};window.addEventListener('pointermove',move);window.addEventListener('pointerup',up,{once:true});});
 }
 function renderPhysical(){
- const cords=S.settings.tracks.map(t=>S.k.cords.find(c=>c.id===t.cord)).filter(Boolean);if(!cords.length){$('selectedDiagram').textContent='Select cords to compare their measured knot depths.';return;}
+ let cords=S.settings.tracks.map(t=>S.k.cords.find(c=>c.id===t.cord)).filter(Boolean);
+ const preview=!cords.length;if(preview)cords=S.k.cords.slice(0,24);
+ if(!cords.length){$('selectedDiagram').textContent='This catalog record contains no cords.';return;}
  const width=Math.max(600,cords.length*120),h=260,max=Math.max(1,...cords.flatMap(c=>c.knots.map(n=>n.position_cm||0)),...cords.map(c=>c.length_cm||0)),y=v=>38+v/max*165;
- let svg=`<svg width="${width}" viewBox="0 0 ${width} ${h}" role="img" aria-label="Selected cords with measured centimeter depths">`;
+ let svg=`<svg width="${width}" viewBox="0 0 ${width} ${h}" role="img" aria-label="Cord source diagram with recorded centimeter depths">`;
  for(let i=0;i<=4;i++){let value=max*i/4;svg+=`<line x1="43" x2="${width-20}" y1="${y(value)}" y2="${y(value)}" stroke="#edf0e6"/><text x="0" y="${y(value)+4}" font-size="10" fill="#788373">${value.toFixed(1)}cm</text>`;}
  cords.forEach((c,i)=>{const x=75+i*(width-100)/Math.max(1,cords.length-1),end=Math.max(c.length_cm||0,...c.knots.map(n=>n.position_cm||0));svg+=`<text x="${x}" y="18" font-size="11" text-anchor="middle" fill="#193c34">${esc(c.id)}</text><line x1="${x}" x2="${x}" y1="38" y2="${y(end)}" stroke="${specimenColor(c.color)}" stroke-width="3"/>`;
- c.knots.forEach((n,j)=>{if(n.position_cm===null)return;svg+=`<circle data-cord="${esc(c.id)}" data-index="${j}" cx="${x}" cy="${y(n.position_cm)}" r="${n.eligible?5:7}" fill="${n.eligible?instrumentColor(c.color):'none'}" stroke="${n.eligible?'#fffef9':'#b54c32'}" stroke-width="2"><title>${esc(n.raw)}</title></circle>`;});svg+=`<text x="${x}" y="234" font-size="10" text-anchor="middle" fill="#738474">${esc(c.color)}</text>`;});svg+='</svg>';$('selectedDiagram').innerHTML=svg;
+ c.knots.forEach((n,j)=>{if(n.position_cm===null)return;svg+=`<circle data-cord="${esc(c.id)}" data-index="${j}" cx="${x}" cy="${y(n.position_cm)}" r="${n.eligible?5:7}" fill="${n.eligible?instrumentColor(c.color):'none'}" stroke="${n.eligible?'#fffef9':'#b54c32'}" stroke-width="2"><title>${esc(n.raw)}</title></circle>`;});svg+=`<text x="${x}" y="234" font-size="10" text-anchor="middle" fill="#738474">${esc(c.color)}</text>`;});svg+='</svg>';$('selectedDiagram').innerHTML=(preview?'<p class="small">Source preview: first '+cords.length+' cords; unresolved records are inspection only. Select measured cords for playback. Open Collection to see every cord.</p>':'')+svg;
  $('selectedDiagram').querySelectorAll('[data-index]').forEach(e=>{e.style.cursor='pointer';e.onclick=()=>inspect(e.dataset.cord,+e.dataset.index);});
 }
 function renderWhole(){

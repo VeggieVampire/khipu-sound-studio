@@ -4,6 +4,12 @@ export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',sha
 const roundFrame=x=>{const lo=Math.floor(x);return x-lo===.5?lo+(lo%2):Math.round(x);};
 const number=(x,fallback)=>Number.isFinite(Number(x))?Number(x):fallback;
 export function eligible(c){return c&&c.knots.length>0&&c.knots.every((n,i,a)=>n.eligible&&['E','L','S'].includes(n.type)&&Number.isFinite(n.position_cm)&&(!i||n.position_cm>a[i-1].position_cm));}
+// Deterministic UI starter, never a fitted or historically synchronized combination.
+export function starterTracks(k,settings,limit=3){
+ return k.cords.filter(c=>eligible(c)&&(settings.mode!=='twist'||c.knots.every(n=>['S','Z'].includes(n.twist)))&&
+  .1+(settings.alignment==='origin'?c.knots.at(-1).position_cm:c.knots.at(-1).position_cm-c.knots[0].position_cm)*settings.secondsPerCm+.9<=180)
+ .slice(0,limit).map(c=>({cord:c.id,offsetMs:0,muted:false}));
+}
 function rng(seed){let s=seed>>>0||1;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)/4294967296;};}
 function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;}
 export function compile(k,settings){

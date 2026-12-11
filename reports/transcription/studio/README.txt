@@ -100,3 +100,14 @@ the committed samples need no Python packages during ordinary playback.
 The browser was checked for live playback, offsets, save/load, source
 inspection, primary score rendering, image previews and absence of app
 console errors. This is a local-only server bound to 127.0.0.1.
+
+Switching khipus (selection fix)
+--------------------------------
+Selecting another khipu clears the previous cord filter and starts with the
+first three compatible complete cords in catalog order (or fewer where
+necessary), with zero offsets and automatic loop length. This starter is
+explicitly an audition choice, not a fitted match or historical ensemble.
+Existing saved/imported arrangements keep their chosen cord list. If no
+cords can play, a source preview and explanation remain visible; Collection
+still shows all cords. On the present corpus,633 khipus have a starter and
+44 have no complete playable ordinary-knot cords. The raw data is unchanged.

@@ -8,5 +8,7 @@
   "shuffle_preserves_gap_multisets": true,
   "unresolved_cords_rejected": true,
   "source_unchanged": true,
+  "starter_khipus": 633,
+  "inspection_only_khipus": 44,
   "playable_complete_cords": 27928
 }

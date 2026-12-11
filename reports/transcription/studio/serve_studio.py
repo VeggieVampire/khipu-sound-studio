@@ -69,6 +69,9 @@ def asset_index(archive):
             if p.exists():items.append(dict(name=name,path=name,root=key,url=urlfile(key,Path(name)),kind='report',bytes=p.stat().st_size))
     return items
 class Handler(SimpleHTTPRequestHandler):
+    def end_headers(self):
+        self.send_header('Cache-Control','no-store')
+        super().end_headers()
     def log_message(self,format,*args):pass
     def json(self,data,status=200):
         body=json.dumps(data,ensure_ascii=False,separators=(',',':')).encode()

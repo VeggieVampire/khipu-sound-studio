@@ -1,7 +1,7 @@
 // Integration checks against previously committed source-linked listening artifacts.
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import {compile,render,wav,eligible,extraSamples} from './engine.mjs';
+import {compile,render,wav,eligible,extraSamples,starterTracks} from './engine.mjs';
 const root=new URL('../../../',import.meta.url),here=new URL('./',import.meta.url);
 const read=async p=>JSON.parse(await fs.readFile(new URL(p,root),'utf8'));
 const corpus=await read('data/processed/khipus.json'),k=corpus.find(x=>x.id==='KH0517');
@@ -34,6 +34,14 @@ assert.equal(JSON.stringify(k),raw,'Source records must remain unchanged.');
 const p=compile(k,{...settings,mode:'twist'});
 assert.deepEqual(p.events.slice(0,4).map(e=>e.rank),[0,0,0,1]); // Z→S ascends.
 assert.deepEqual(p.events.slice(4,8).map(e=>e.rank),[0,1,1,1]);
+let starterObjects=0,noStarterObjects=0;
+for(const object of corpus){
+ const options={...settings,cycle:0},before=JSON.stringify(object);options.tracks=starterTracks(object,options);
+ assert.deepEqual(options.tracks.map(t=>t.cord),object.cords.filter(eligible).slice(0,3).map(c=>c.id));
+ if(options.tracks.length){starterObjects++;assert.ok(compile(object,options).events.length>0);}else noStarterObjects++;
+ assert.equal(JSON.stringify(object),before);
+}
+assert.equal(starterObjects,633);assert.equal(noStarterObjects,44);
 const totalPlayable=corpus.reduce((n,k)=>n+k.cords.filter(eligible).length,0);
-const summary={status:'passed',reference_conditions:variants.length,reference_frames:153248,max_pcm_difference:worst,source_event_frames_identical:true,offsets_preserve_gaps:true,shuffle_preserves_gap_multisets:true,unresolved_cords_rejected:true,source_unchanged:true,playable_complete_cords:totalPlayable};
+const summary={status:'passed',reference_conditions:variants.length,reference_frames:153248,max_pcm_difference:worst,source_event_frames_identical:true,offsets_preserve_gaps:true,shuffle_preserves_gap_multisets:true,unresolved_cords_rejected:true,source_unchanged:true,starter_khipus:starterObjects,inspection_only_khipus:noStarterObjects,playable_complete_cords:totalPlayable};
 await fs.writeFile(new URL('engine_validation.json',here),JSON.stringify(summary,null,2)+'\n');console.log(JSON.stringify(summary));
