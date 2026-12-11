@@ -31,3 +31,12 @@ export function knotSymbol(n,x,y,color='#6c4a32'){
 }
 
 export function playbackColumns(count){const width=Math.max(460,70+count*110);return {width,x:Array.from({length:count},(_,i)=>count===1?width/2:100+i*(width-160)/Math.max(1,count-1))};}
+
+// Follow the displayed, unambiguous source relationships; never infer names.
+export function cordFamily(map,rootId){
+ const byId=new Map(map.nodes.map(n=>[n.id,n])),children=new Map();
+ for(const e of map.edges){if(!children.has(e.parent))children.set(e.parent,[]);children.get(e.parent).push(e.child);}
+ const result=[],seen=new Set();
+ function visit(id){if(seen.has(id))return;seen.add(id);const n=byId.get(id);if(!n||n.ambiguous)return;result.push(n);for(const child of children.get(id)||[])visit(child);}
+ visit(rootId);return result;
+}

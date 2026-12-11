@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "khipu": "KH0275",
+  "checks": {
+    "checkbox_selects_parent_and_child": true,
+    "keyboard_removes_complete_family": true,
+    "unrelated_tracks_preserved": [
+      "p75",
+      "p76"
+    ],
+    "existing_p75_volume_percent": 75,
+    "unresolved_p5_skipped_but_children_selected": [
+      "p5s1",
+      "p5s2"
+    ],
+    "group_playback": "8 events, 9.550 seconds",
+    "browser_errors": []
+  },
+  "final_selection": [
+    "p75",
+    "p76",
+    "p7",
+    "p7s1"
+  ]
+}

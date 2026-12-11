@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "khipus": 677,
+  "families_checked": 44069,
+  "KH0275_p7_family": [
+    "p7",
+    "p7s1"
+  ],
+  "nested_descendants": true,
+  "leaf_selection": true,
+  "missing_and_ambiguous_roots_excluded": true,
+  "cycle_safe": true,
+  "source_unchanged": true
+}
