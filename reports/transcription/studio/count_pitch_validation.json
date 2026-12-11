@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "khipu": "KH0275",
+  "counts": [
+    2,
+    2,
+    3,
+    1
+  ],
+  "frequencies_hz": [
+    247.5,
+    247.5,
+    278.4375,
+    220
+  ],
+  "times_seconds": [
+    2.575,
+    7.3,
+    11.125,
+    8.2
+  ],
+  "spacing_and_attachment_timing_unchanged": true,
+  "color_timbre_preserved": true,
+  "drum_resampling_audible": true,
+  "flute_and_panpipe_supported": true,
+  "missing_counts_rejected": true,
+  "source_unchanged": true
+}

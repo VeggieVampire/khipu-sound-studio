@@ -1,5 +1,5 @@
 import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.7';
-import {compile,render,wav,extraSamples,positionedCord,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.7';
+import {compile,render,wav,extraSamples,positionedCord,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.8';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
 const num=(v,d=0)=>Number.isFinite(Number(v))?Number(v):d;
@@ -15,8 +15,8 @@ function download(blob,name){const url=URL.createObjectURL(blob),a=document.crea
 function safeSettings(x){
  if(!x||!Array.isArray(x.tracks)||new Set(x.tracks.map(t=>t.cord)).size!==x.tracks.length)throw Error('This file does not contain a valid studio setup.');
  const p={};for(const [key,v] of Object.entries(x.palette||{}))if(INSTRUMENTS[v])p[key]=v;
- return {khipu:String(x.khipu),includeUnresolved:true,tracks:x.tracks.map(t=>({cord:String(t.cord),offsetMs:num(t.offsetMs),muted:!!t.muted,model:['drums','twist'].includes(t.model)?t.model:'inherit',instrument:INSTRUMENTS[t.instrument]?t.instrument:'color',volume:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))})),secondsPerCm:num(x.secondsPerCm,.45),cycle:num(x.cycle),
-  alignment:['origin','attachment'].includes(x.alignment)?x.alignment:'first',mode:x.mode==='twist'?'twist':'drums',palette:{AB:'low','W:AB':'high',...p},control:{type:x.control?.type==='shuffle'?'shuffle':'original',seed:num(x.control?.seed,42)}};
+ return {khipu:String(x.khipu),includeUnresolved:true,tracks:x.tracks.map(t=>({cord:String(t.cord),offsetMs:num(t.offsetMs),muted:!!t.muted,model:['drums','twist','count'].includes(t.model)?t.model:'inherit',instrument:INSTRUMENTS[t.instrument]?t.instrument:'color',volume:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))})),secondsPerCm:num(x.secondsPerCm,.45),cycle:num(x.cycle),
+  alignment:['origin','attachment'].includes(x.alignment)?x.alignment:'first',mode:['twist','count'].includes(x.mode)?x.mode:'drums',palette:{AB:'low','W:AB':'high',...p},control:{type:x.control?.type==='shuffle'?'shuffle':'original',seed:num(x.control?.seed,42)}};
 }
 function instrumentColor(c){const instrument=S.settings.palette[c]||'click';return instrument==='low'?'#b96942':instrument==='high'?'#487f9a':instrument==='wood'?'#7c5e40':instrument==='shaker'?'#8a7b39':'#778672';}
 function colorComponents(c){return [...new Set((String(c||'').match(/[A-Z0-9]+/g)||[]).filter(x=>S.colorChart?.colors[x]))];}
@@ -71,10 +71,11 @@ function renderPalette(){
  $('palette').querySelectorAll('select').forEach(s=>{s.value=S.settings.palette[s.dataset.color]||'click';s.onchange=()=>{S.settings.palette[s.dataset.color]=s.value;renderPhysical();refresh();};});
 }
 function trackSoundControls(t,i){
- const c=S.k.cords.find(c=>c.id===t.cord),pitch=(t.model==='twist'||(!['drums','twist'].includes(t.model)&&S.settings.mode==='twist')),hasTwist=c?.knots.every(n=>['S','Z'].includes(n.twist));
+ const c=S.k.cords.find(c=>c.id===t.cord),pitch=(t.model==='twist'||(!['drums','twist','count'].includes(t.model)&&S.settings.mode==='twist')),hasTwist=c?.knots.every(n=>['S','Z'].includes(n.twist));
+ const countPitch=(t.model==='count'||(!['drums','twist','count'].includes(t.model)&&S.settings.mode==='count'));
  const voices=pitch?[['color','Color / simple tone'],['tone','Simple tone'],['flute','Flute'],['panpipe','Panpipe']]:[['color','Use cord color'],...Object.entries(INSTRUMENTS)];
  const value=voices.some(([v])=>v===t.instrument)?t.instrument:'color';
- return '<label class="sr-only">Sound model '+esc(t.cord)+'</label><select aria-label="Sound model for '+esc(t.cord)+'" data-sound-model="'+i+'">'+[['inherit','Default ('+(S.settings.mode==='twist'?'twist':'strikes')+')'],['drums','Strikes / fixed notes'],['twist',hasTwist?'Twist pitch':'Twist unavailable']].map(([v,text])=>'<option value="'+v+'" '+((t.model||'inherit')===v?'selected':'')+' '+(v==='twist'&&!hasTwist?'disabled':'')+'>'+text+'</option>').join('')+'</select><select aria-label="Instrument for '+esc(t.cord)+'" data-track-instrument="'+i+'">'+voices.map(([v,text])=>'<option value="'+v+'" '+(value===v?'selected':'')+'>'+text+'</option>').join('')+'</select>'+((pitch||['flute','panpipe','tone'].includes(value))?'<small class="sound-note">'+(pitch?'S/Z controls pitch':'Repeats one note')+'</small>':'<small class="sound-note">One entry, one strike</small>');
+ return '<label class="sr-only">Sound model '+esc(t.cord)+'</label><select aria-label="Sound model for '+esc(t.cord)+'" data-sound-model="'+i+'">'+[['inherit','Default ('+(S.settings.mode==='count'?'turn/count pitch':S.settings.mode==='twist'?'twist':'strikes')+')'],['drums','Strikes / fixed notes'],['count','Turn/count → pitch'],['twist',hasTwist?'Twist pitch':'Twist unavailable']].map(([v,text])=>'<option value="'+v+'" '+((t.model||'inherit')===v?'selected':'')+' '+(v==='twist'&&!hasTwist?'disabled':'')+'>'+text+'</option>').join('')+'</select><select aria-label="Instrument for '+esc(t.cord)+'" data-track-instrument="'+i+'">'+voices.map(([v,text])=>'<option value="'+v+'" '+(value===v?'selected':'')+'>'+text+'</option>').join('')+'</select>'+((pitch||countPitch||['flute','panpipe','tone'].includes(value))?'<small class="sound-note">'+(countPitch?'Count 1 = 220 Hz; each +1 raises pitch ×9/8':pitch?'S/Z controls pitch':'Repeats one note')+'</small>':'<small class="sound-note">One entry, one strike</small>');
 }
 
 function trackVolumeControls(t,i,vertical=false){
@@ -207,7 +208,7 @@ function tick(){
  requestAnimationFrame(tick);
 }
 
-function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
+function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude and turn/count pitch mapping (1 = 220 Hz, each +1 multiplies frequency by 9/8) are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
  $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();S.saved.push({...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString()});try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);toast('Arrangement saved in this browser.');};
@@ -257,6 +258,7 @@ async function init(){
   $('clearTracks').onclick=()=>{S.settings.tracks=[];refresh({tracks:true,library:true});renderWhole();};$('inspectSelected').onclick=()=>inspect(S.inspect||S.settings.tracks[0]?.cord);$('collectionSource').onclick=()=>inspect();$('chooseWhole').onclick=()=>changeView('collection');
   $('collectionKhipu').onchange=()=>loadKhipu($('collectionKhipu').value).catch(fail);
   $('mapClear').onclick=()=>{S.settings.tracks=[];refresh({tracks:true,library:true});renderWhole();};
+  $('mapCountPitch').onclick=()=>{S.settings.mode='count';S.settings.control.type='original';S.settings.cycle=0;for(const t of S.settings.tracks){t.model='inherit';t.instrument='color';}syncControls();refresh({tracks:true});renderWhole();toast(S.plan?'Turn/count now selects pitch; spacing and color instruments are retained.':'A selected cord is missing a usable count. See Compose for details.');};
   $('mapAttachment').onclick=()=>{S.settings.alignment='attachment';$('alignment').value='attachment';S.settings.cycle=0;$('cycle').value=0;refresh();renderWhole();toast(S.plan?'Playback now follows recorded parent attachment depths.':'Exact playback needs recorded attachment depths for every selected child. See Compose for details.');};
   $('mapPlay').onclick=()=>startAudio(false).catch(fail);$('mapZoom').oninput=()=>{S.mapScale=num($('mapZoom').value,100)/100;applyMapZoom();};
   $('mapLengthScale').oninput=()=>{S.mapLengthScale=num($('mapLengthScale').value,1);try{localStorage.setItem('khipuStudio:cordScale',JSON.stringify(S.mapLengthScale));}catch{}renderWhole();};

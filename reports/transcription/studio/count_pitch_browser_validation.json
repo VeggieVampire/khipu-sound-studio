@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "khipu": "KH0275",
+  "mode": "count",
+  "instrument": "color",
+  "tracks": 5,
+  "events": 10,
+  "period_seconds": 12.025,
+  "alignment": "attachment",
+  "playback_started": true
+}

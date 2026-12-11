@@ -22,10 +22,11 @@ export function compile(k,settings){
  const shift=Math.max(0,...active.map(t=>-number(t.offsetMs,0)/1000));let events=[],tracks=[];
  for(const t of active){
   const c=k.cords.find(c=>c.id===t.cord);if(!(settings.includeUnresolved?positionedCord(c):eligible(c)))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
-  const mode=['drums','twist'].includes(t.model)?t.model:settings.mode;
+  const mode=['drums','twist','count'].includes(t.model)?t.model:settings.mode;
   const chosenInstrument=INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click');
   const instrument=mode==='twist'&&!TONAL_VOICES.includes(chosenInstrument)?'tone':chosenInstrument;
   if(mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
+  if(mode==='count'&&c.knots.some(n=>!Number.isInteger(n.count_or_turns)||n.count_or_turns<1||220*Math.pow(9/8,n.count_or_turns-1)>20000))throw Error(c.id+': turn/count pitch needs a recorded positive integer in the audible range.');
   let gaps=c.knots.slice(1).map((n,i)=>n.position_cm-c.knots[i].position_cm);
   if(settings.control?.type==='shuffle'){
    const random=rng(number(settings.control.seed,42)^hash(c.id));gaps=gaps.slice();for(let i=gaps.length-1;i>0;i--){let j=Math.floor(random()*(i+1));[gaps[i],gaps[j]]=[gaps[j],gaps[i]];}
@@ -34,9 +35,10 @@ export function compile(k,settings){
   let relative=settings.alignment==='attachment'?originCm+c.knots[0].position_cm:settings.alignment==='origin'?c.knots[0].position_cm:0,rank=0;const times=[];
   for(let i=0;i<c.knots.length;i++){
    if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
+   if(mode==='count')rank=c.knots[i].count_or_turns-1;
    const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
    events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
-    position:c.knots[i].position_cm,time:when,...(!c.knots[i].eligible?{uncertain:true,interpretation:'one sound per positioned source entry; group not expanded'}:{}),mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))});
+    position:c.knots[i].position_cm,time:when,...(!c.knots[i].eligible?{uncertain:true,interpretation:'one sound per positioned source entry; group not expanded'}:{}),mode,instrument,rank,...(mode==='count'?{countOrTurns:c.knots[i].count_or_turns,pitchMapping:'220 Hz × (9/8)^(count−1)'}:{}),frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))});
   }
   tracks.push({cord:c.id,color:c.color,mode,times,...(origins?{originCm,originTime:.1+shift+number(t.offsetMs,0)/1000+originCm*speed}: {})});
  }
@@ -46,7 +48,7 @@ export function compile(k,settings){
  if(period>180)throw Error('This loop exceeds 180 seconds. Reduce seconds/cm or select a shorter cord set.');
  const frames=roundFrame(period*RATE);
  for(let i=0;i<events.length;i++){
-  const e=events[i],next=events.slice(i+1).find(n=>n.cord===e.cord);e.duration=next?next.time-e.time:.6;e.frame=roundFrame(e.time*RATE);
+  const e=events[i],next=events.slice(i+1).find(n=>n.cord===e.cord&&n.time>e.time);e.duration=next?next.time-e.time:.6;e.frame=roundFrame(e.time*RATE);
  }
  return {events,tracks,period:frames/RATE,frames,mode:new Set(events.map(e=>e.mode)).size>1?'mixed':events[0].mode,control:settings.control?.type||'original',secondsPerCm:speed,alignment:settings.alignment,commonShift:shift};
 }
@@ -79,9 +81,9 @@ export function render(plan,samples){
  // A fixed unity-level reference preserves balance instead of normalizing quiet cords back up.
  const mix=new Float64Array(plan.frames),reference=new Float64Array(plan.frames);
  for(const e of plan.events){
-  let sample;const pitched=(e.mode||plan.mode)==='twist';
-  if(pitched||TONAL_VOICES.includes(e.instrument))sample=tonalVoice(e.instrument,pitched?e.frequency:220,e.duration,e.id);
-  else sample=samples[e.instrument]||samples.click;
+  let sample;const pitched=['twist','count'].includes(e.mode||plan.mode);
+  if((pitched&&e.mode!=='count')||TONAL_VOICES.includes(e.instrument))sample=tonalVoice(e.instrument,pitched?e.frequency:220,e.duration,e.id);
+  else {sample=samples[e.instrument]||samples.click;if(e.mode==='count'){const ratio=e.frequency/220,shifted=new Float64Array(Math.max(1,Math.ceil(sample.length/ratio)));for(let j=0;j<shifted.length;j++){const at=j*ratio,i=Math.floor(at),f=at-i;shifted[j]=(sample[i]||0)*(1-f)+(sample[i+1]||0)*f;}sample=shifted;}}
   const level=e.gain??1;
   for(let i=0;i<sample.length;i++){const frame=(e.frame+i)%plan.frames;reference[frame]+=sample[i];mix[frame]+=sample[i]*level;}
  }
