@@ -1,0 +1,362 @@
+{
+  "type": "Hypothetical audification scenario, not recovered khipu music",
+  "date": "2026-12-11",
+  "sample_rate": 44100,
+  "fixed_direction_rule": "S to Z descending; Z to S ascending; unchanged repeated",
+  "measured_timing": "Relative physical gaps preserved exactly; one global scale makes first-to-last onset span equal to paired song. This is listening-speed normalization, not the previous first-gap search scale.",
+  "assumed_pitch_magnitude": "Every rise multiplies frequency by9/8; fall by8/9. Assumed constant step, no magnitude recovered from knots.",
+  "assumed_start_pitch": "Same initial playback frequency as the paired score excerpt, chosen solely for comparison.",
+  "assumed_note_holding": "Continue until next knot instruction; final note one arbitrary quarter beat. Short synthesis release separates attacks.",
+  "playback": "Soft synthetic tones,96 quarter beats/minute; score frequencies use A4=440Hz equal temperament. Neither historical tuning nor instrument identified.",
+  "mismatch_indexing": "Direction mismatch indices are1-based transitions; timing mismatch indices are1-based note onsets after global span normalization.",
+  "listening_order": "A/B files: song first,0.8second silence,then khipu. Stereo files: song left,khipu right,aligned start/end-note onsets.",
+  "validation": "Raw knot tokens/coordinates and twists checked; fixed signs, relative gaps, strict song eligibility, finite/nonclipping samples and WAV format checked.",
+  "inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Bayle del Chimo vs KH0360 p29",
+      "source_score": "data/transcriptions/search_v1/E179a_passage01/events.json",
+      "score_sha256": "39385d3a54b9105361ba8c7a0d4dad7dfe805f5c76dbd682598689e3db91e2f2",
+      "candidate_path": "reports/transcription/E179a_passage01/best_five.json",
+      "candidate_sha256": "727fa628b87df7e40b448e563d38543abd78f9541b260372c8c227eee7d2f352",
+      "candidate_id": "E179a-P01-01",
+      "song_event_ids": [
+        "E179a:violin:sourcebar02:e1",
+        "E179a:violin:sourcebar02:e2",
+        "E179a:violin:sourcebar02:e3",
+        "E179a:violin:sourcebar02:e4",
+        "E179a:violin:sourcebar03:e1"
+      ],
+      "song_pitches": [
+        "E5",
+        "E5",
+        "F#5",
+        "G5",
+        "F#5"
+      ],
+      "song_onsets_quarters": [
+        "0",
+        "3/2",
+        "2",
+        "3",
+        "4"
+      ],
+      "song_durations_quarters": [
+        "3/2",
+        "1/2",
+        "1",
+        "1",
+        "1"
+      ],
+      "song_direction": [
+        0,
+        1,
+        1,
+        -1
+      ],
+      "khipu": "KH0360",
+      "cord": "p29",
+      "source_workbook": "data/raw/fieldguide/KH0360.xlsx",
+      "source_workbook_sha256": "0c2b2615ed61f05c5fb116f55a4471613bb9952b3549742f010f9edeb2e58bf3",
+      "source_row": 31,
+      "source_event_ids": [
+        "p29:token1",
+        "p29:token2",
+        "p29:token3",
+        "p29:token4",
+        "p29:token5"
+      ],
+      "source_tokens": [
+        "1E(5.0,S),1",
+        "1E(5.4,S),1",
+        "2L(6.0,Z),2",
+        "1E(7.0,S),1",
+        "5L(8.0,Z),5"
+      ],
+      "physical_coordinates_cm": [
+        "5",
+        "27/5",
+        "6",
+        "7",
+        "8"
+      ],
+      "physical_gaps_cm": [
+        "2/5",
+        "3/5",
+        "1",
+        "1"
+      ],
+      "twists": [
+        "S",
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "khipu_direction": [
+        0,
+        -1,
+        1,
+        -1
+      ],
+      "khipu_relative_pitch_ranks": [
+        0,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "khipu_frequencies_hz": [
+        659.2551138257398,
+        659.2551138257398,
+        586.0045456228798,
+        659.2551138257398,
+        586.0045456228798
+      ],
+      "khipu_onsets_quarters": [
+        "0",
+        "8/15",
+        "4/3",
+        "8/3",
+        "4"
+      ],
+      "khipu_duration_quarters": [
+        "8/15",
+        "4/5",
+        "4/3",
+        "4/3",
+        "1"
+      ],
+      "global_quarters_per_cm": "4/3",
+      "direction_mismatches": [
+        2
+      ],
+      "timing_mismatches": [
+        2,
+        3,
+        4
+      ],
+      "source_values_preserved": true,
+      "ab_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/chimo_song_then_khipu.wav",
+        "seconds": 8.049977324263038,
+        "channels": 1,
+        "peak": 0.46867320740030605,
+        "sha256": "2b5e3b6d78590768c23fe9fd8c12149412cbed91be30403a1c26677a9d35f59b"
+      },
+      "stereo_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/chimo_song_left_khipu_right.wav",
+        "seconds": 3.6249886621315195,
+        "channels": 2,
+        "peak": 0.46867320740030605,
+        "sha256": "3b6b52a40c00e465c8ed6cbe75b2271e6a9edafd81537d1e6a3337886d452dae"
+      },
+      "khipu_only_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/chimo_khipu_only.wav",
+        "seconds": 3.6249886621315195,
+        "channels": 1,
+        "peak": 0.4686732069171374,
+        "sha256": "f7b3c7dd93d76803fc78fc496a8d4134fb4dc458ceb1b8f2d5d1e36bd74c031c"
+      }
+    },
+    {
+      "title": "El Tupamaro vs KH0679 p35",
+      "source_score": "data/transcriptions/search_v1/E188/events.json",
+      "score_sha256": "51faeb0dd4b1973a2d5ccf4a5d30d75c6f95091e1dba69b113134e562e78ad36",
+      "candidate_path": "reports/transcription/tupamaro_comparisons/candidates.json",
+      "candidate_sha256": "171cdee08a2030a4ad080147d1d00656e13e778854b526e39e42dca197650432",
+      "candidate_id": "Tupamaro-09",
+      "song_event_ids": [
+        "E188:violin:m4:e4",
+        "E188:violin:m4:e5",
+        "E188:violin:m5:e1",
+        "E188:violin:m5:e2",
+        "E188:violin:m5:e3",
+        "E188:violin:m5:e4",
+        "E188:violin:m6:e1",
+        "E188:violin:m6:e2"
+      ],
+      "song_pitches": [
+        "F#5",
+        "E5",
+        "B5",
+        "G5",
+        "B5",
+        "G5",
+        "A5",
+        "F#5"
+      ],
+      "song_onsets_quarters": [
+        "0",
+        "1/4",
+        "5/4",
+        "3/2",
+        "9/4",
+        "5/2",
+        "13/4",
+        "7/2"
+      ],
+      "song_durations_quarters": [
+        "1/4",
+        "1",
+        "1/4",
+        "3/4",
+        "1/4",
+        "3/4",
+        "1/4",
+        "1/4"
+      ],
+      "song_direction": [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "khipu": "KH0679",
+      "cord": "p35",
+      "source_workbook": "data/raw/fieldguide/KH0679.xlsx",
+      "source_workbook_sha256": "b3f9695bf5362c3c270bac8cd83114c7afcc6812b0aef5d5c119bc42a42df891",
+      "source_row": 38,
+      "source_event_ids": [
+        "p35:token0",
+        "p35:token1",
+        "p35:token2",
+        "p35:token3",
+        "p35:token4",
+        "p35:token5",
+        "p35:token6",
+        "p35:token7"
+      ],
+      "source_tokens": [
+        "1S(12.5,S),10",
+        "1S(13.5,Z),10",
+        "1S(14.5,S),10",
+        "1S(15.5,Z),10",
+        "1S(16.5,S),10",
+        "1S(17.5,Z),10",
+        "1S(18.5,S),10",
+        "1S(19.5,Z),10"
+      ],
+      "physical_coordinates_cm": [
+        "25/2",
+        "27/2",
+        "29/2",
+        "31/2",
+        "33/2",
+        "35/2",
+        "37/2",
+        "39/2"
+      ],
+      "physical_gaps_cm": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "twists": [
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z",
+        "S",
+        "Z"
+      ],
+      "khipu_direction": [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "khipu_relative_pitch_ranks": [
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1,
+        0,
+        -1
+      ],
+      "khipu_frequencies_hz": [
+        739.9888454232688,
+        657.7678625984611,
+        739.9888454232688,
+        657.7678625984611,
+        739.9888454232688,
+        657.7678625984611,
+        739.9888454232688,
+        657.7678625984611
+      ],
+      "khipu_onsets_quarters": [
+        "0",
+        "1/2",
+        "1",
+        "3/2",
+        "2",
+        "5/2",
+        "3",
+        "7/2"
+      ],
+      "khipu_duration_quarters": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "global_quarters_per_cm": "1/2",
+      "direction_mismatches": [],
+      "timing_mismatches": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "source_values_preserved": true,
+      "ab_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/tupamaro_song_then_khipu.wav",
+        "seconds": 6.956235827664399,
+        "channels": 1,
+        "peak": 0.46867320695176273,
+        "sha256": "490ada92f22a5600bd4097f66ffe914a7bd5d2405683bf7725576ad65d7ec970"
+      },
+      "stereo_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/tupamaro_song_left_khipu_right.wav",
+        "seconds": 3.3124943310657597,
+        "channels": 2,
+        "peak": 0.46867320695176273,
+        "sha256": "2c596842cfdea948ba15d4bcad73917723cf58c8ad0c07dfc2076c1b379eca3a"
+      },
+      "khipu_only_audio": {
+        "path": "reports/transcription/audio/2026-12-11/khipu_comparisons/tupamaro_khipu_only.wav",
+        "seconds": 3.3124943310657597,
+        "channels": 1,
+        "peak": 0.46867320695176273,
+        "sha256": "ab857b1fb2d1b250b924861b2a4bdd9457f4a9d48a0858cdaec7aa11c9106db4"
+      }
+    }
+  ]
+}
