@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "khipu": "KH0275",
+  "cord": "p34",
+  "source_entry": "2S(6.5,Z),20",
+  "event_count": 2,
+  "first_event_seconds": 3.025,
+  "one_sound_per_source_entry": true,
+  "uncertainty_exported": true,
+  "no_group_expansion": true,
+  "strict_mode_retained": true,
+  "source_unchanged": true
+}

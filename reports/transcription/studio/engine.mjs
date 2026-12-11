@@ -1,3 +1,4 @@
+import {recordedOrigins} from './layout.mjs?v=2.5';
 export const RATE=44100,VERSION='color-drum-studio/1.0';
 export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',shaker:'Shaker',click:'Neutral click',tone:'Simple tone',flute:'Flute',panpipe:'Panpipe'};
 // Python renderer uses ties-to-even for sample frames. Preserve its rounding.
@@ -5,6 +6,7 @@ export const TONAL_VOICES=['tone','flute','panpipe'];
 const roundFrame=x=>{const lo=Math.floor(x);return x-lo===.5?lo+(lo%2):Math.round(x);};
 const number=(x,fallback)=>Number.isFinite(Number(x))?Number(x):fallback;
 export function eligible(c){return c&&c.knots.length>0&&c.knots.every((n,i,a)=>n.eligible&&['E','L','S'].includes(n.type)&&Number.isFinite(n.position_cm)&&(!i||n.position_cm>a[i-1].position_cm));}
+export function positionedCord(c){return !!c&&c.knots.length>0&&c.knots.every((n,i,a)=>Number.isFinite(n.position_cm)&&n.position_cm>=0&&(!i||n.position_cm>=a[i-1].position_cm));}
 // Deterministic UI starter, never a fitted or historically synchronized combination.
 export function starterTracks(k,settings,limit=3){
  return k.cords.filter(c=>eligible(c)&&(settings.mode!=='twist'||c.knots.every(n=>['S','Z'].includes(n.twist)))&&
@@ -16,9 +18,10 @@ function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0)
 export function compile(k,settings){
  const speed=number(settings.secondsPerCm,.45);if(speed<=0||speed>3)throw Error('Seconds per centimeter must be between 0 and 3.');
  const active=settings.tracks.filter(t=>!t.muted);if(!active.length)throw Error('Add at least one measured cord to listen.');
+ const origins=settings.alignment==='attachment'?recordedOrigins(k.cords):null;
  const shift=Math.max(0,...active.map(t=>-number(t.offsetMs,0)/1000));let events=[],tracks=[];
  for(const t of active){
-  const c=k.cords.find(c=>c.id===t.cord);if(!eligible(c))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
+  const c=k.cords.find(c=>c.id===t.cord);if(!(settings.includeUnresolved?positionedCord(c):eligible(c)))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
   const mode=['drums','twist'].includes(t.model)?t.model:settings.mode;
   const chosenInstrument=INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click');
   const instrument=mode==='twist'&&!TONAL_VOICES.includes(chosenInstrument)?'tone':chosenInstrument;
@@ -27,14 +30,15 @@ export function compile(k,settings){
   if(settings.control?.type==='shuffle'){
    const random=rng(number(settings.control.seed,42)^hash(c.id));gaps=gaps.slice();for(let i=gaps.length-1;i>0;i--){let j=Math.floor(random()*(i+1));[gaps[i],gaps[j]]=[gaps[j],gaps[i]];}
   }
-  let relative=settings.alignment==='origin'?c.knots[0].position_cm:0,rank=0;const times=[];
+  const originCm=origins?origins.get(c.id):0;if(origins&&!Number.isFinite(originCm))throw Error(c.id+': parent attachment depth is missing or ambiguous; exact physical playback is unavailable.');
+  let relative=settings.alignment==='attachment'?originCm+c.knots[0].position_cm:settings.alignment==='origin'?c.knots[0].position_cm:0,rank=0;const times=[];
   for(let i=0;i<c.knots.length;i++){
    if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
    const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
    events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
-    position:c.knots[i].position_cm,time:when,mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))});
+    position:c.knots[i].position_cm,time:when,...(!c.knots[i].eligible?{uncertain:true,interpretation:'one sound per positioned source entry; group not expanded'}:{}),mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))});
   }
-  tracks.push({cord:c.id,color:c.color,mode,times});
+  tracks.push({cord:c.id,color:c.color,mode,times,...(origins?{originCm,originTime:.1+shift+number(t.offsetMs,0)/1000+originCm*speed}: {})});
  }
  let last=Math.max(...events.map(e=>e.time)),period=number(settings.cycle,0);
  if(!period)period=last+.9;

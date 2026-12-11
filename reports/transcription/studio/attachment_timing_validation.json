@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "KH0275_p7s1": {
+    "attachment_cm": 15.5,
+    "knot_cm": 2.5,
+    "total_depth_cm": 18,
+    "time_seconds": 8.2,
+    "lead_in_seconds": 0.1,
+    "seconds_per_cm": 0.45
+  },
+  "nested_ancestors": true,
+  "unselected_ancestors": true,
+  "manual_offset_retained": true,
+  "unknown_attachments_blocked": true,
+  "cycle_safe": true,
+  "known_origins": 50321,
+  "unknown_origins": 11116
+}

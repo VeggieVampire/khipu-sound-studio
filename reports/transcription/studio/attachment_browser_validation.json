@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "alignment": "attachment",
+  "KH0275": {
+    "p7s1_time_seconds": 8.2,
+    "p34_unresolved_entry_included": true,
+    "p34_event_times_seconds": [
+      3.025,
+      7.3
+    ]
+  },
+  "playback": "10 events, 12.025 seconds",
+  "uncertain_symbol_retained": true
+}

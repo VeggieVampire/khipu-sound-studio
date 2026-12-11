@@ -40,3 +40,12 @@ export function cordFamily(map,rootId){
  function visit(id){if(seen.has(id))return;seen.add(id);const n=byId.get(id);if(!n||n.ambiguous)return;result.push(n);for(const child of children.get(id)||[])visit(child);}
  visit(rootId);return result;
 }
+
+export function recordedOrigins(cords){
+ const by=new Map(),children=new Map(),out=new Map(),visiting=new Set();
+ for(const c of cords){if(!by.has(c.id))by.set(c.id,[]);by.get(c.id).push(c);if(!children.has(c.parent))children.set(c.parent,[]);children.get(c.parent).push(c);}
+ function origin(id){if(out.has(id))return out.get(id);const records=by.get(id);if(!records||records.length!==1||visiting.has(id))return null;visiting.add(id);const c=records[0];let depth=null;
+ if(c.parent==='primary')depth=0;else {const parents=by.get(c.parent);if(parents?.length===1){const base=origin(c.parent),at=attachmentDepthCm(parents[0],(children.get(c.parent)||[]).length);if(base!==null&&at!==null)depth=base+at;}}
+ visiting.delete(id);out.set(id,depth);return depth;}
+ for(const id of by.keys())origin(id);return out;
+}
