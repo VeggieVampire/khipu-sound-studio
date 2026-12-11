@@ -1,0 +1,28 @@
+{
+  "type": "User-requested listening loops, not additional encoded events",
+  "records": [
+    {
+      "source": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_one_after_another.wav",
+      "source_sha256": "f87918a08c0d5cca7c3817d635c87bce4cccfc1527daebac4aede3cfc44739d6",
+      "output": "reports/transcription/audio/2026-12-11/KH0517_six_cords/loops/six_cords_one_after_another_looped.wav",
+      "sha256": "c6ef7872078499f793d228693e15ff338f428f3c4f124c076423c3ec16e31dcf",
+      "cycles": 4,
+      "seconds": 74.69995464852607,
+      "channels": 1,
+      "cycle_pcm_identical": true,
+      "additional_boundary_silence_seconds": 0
+    },
+    {
+      "source": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_together.wav",
+      "source_sha256": "e89f6559751ded8a615011f9a3450144c8861530a1bb699c8aa1e5dd534571cb",
+      "output": "reports/transcription/audio/2026-12-11/KH0517_six_cords/loops/six_cords_together_looped.wav",
+      "sha256": "43fec9659b64b633b8ed8c8493dba12ae57dc1e6faa1e0080f5c84f93a7046a8",
+      "cycles": 24,
+      "seconds": 72.59972789115646,
+      "channels": 2,
+      "cycle_pcm_identical": true,
+      "additional_boundary_silence_seconds": 0
+    }
+  ],
+  "validation": "Every repeated PCM block equals the original; frame counts, rate and channels checked. No added gaps, crossfades, pitch or timing modifications."
+}
