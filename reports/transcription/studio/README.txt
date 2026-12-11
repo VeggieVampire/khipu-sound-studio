@@ -111,3 +111,13 @@ Existing saved/imported arrangements keep their chosen cord list. If no
 cords can play, a source preview and explanation remain visible; Collection
 still shows all cords. On the present corpus,633 khipus have a starter and
 44 have no complete playable ordinary-knot cords. The raw data is unchanged.
+
+Vertical playback view
+----------------------
+Playback now follows hanging cords from top to bottom. A horizontal playhead
+moves downward and sounding knots light on both the time-scaled cord view
+and original centimeter-depth diagram. Drum highlights last0.20seconds;
+twist tones remain lit for their sound duration. Visuals follow the Web Audio
+clock, including phase offsets and loop wraps. Play brings the animation
+into view. Drag a cord label vertically to change its starting offset.
+The display orientation and highlights do not change events or audio.

@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "model": "Preferred KH0517 trio,12 events,3.475second cycle",
+  "checks": {
+    "same_cord_knots_share_x": true,
+    "knot_y_increases_with_time": true,
+    "horizontal_playhead_moves_down": true,
+    "observed_playhead_y": [
+      78.02850281896012,
+      170.21476299853836
+    ],
+    "sounding_knot_observed_in_both_views": {
+      "cord": "p181s1s1",
+      "index": 1
+    },
+    "stop_clears_highlights": true,
+    "play_scrolls_animation_into_view": {
+      "top": 226.359375,
+      "bottom": 666.359375,
+      "viewport_height": 893
+    },
+    "console_errors": []
+  },
+  "audio_policy": "No event times,source positions,drum samples,mastering or pitch rules changed. Web Audio clock drives visual phase;0.20second drum highlight is a visual emphasis only."
+}

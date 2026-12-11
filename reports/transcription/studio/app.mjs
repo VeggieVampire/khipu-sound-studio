@@ -1,4 +1,4 @@
-import {compile,render,wav,extraSamples,eligible,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.1';
+import {compile,render,wav,extraSamples,eligible,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.3';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
 const num=(v,d=0)=>Number.isFinite(Number(v))?Number(v):d;
@@ -85,16 +85,17 @@ function refresh({tracks=false,library=false}={}){
 }
 function renderTimeline(){
  const p=S.plan;if(!p){const any=S.k.cords.some(eligible);$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">'+(any?'Select measured cords below to build a loop. For twist mode, each knot also needs a recorded S/Z twist.':'This khipu has no complete playable cords. Its measurements are missing, grouped or unresolved. Source cords remain visible below and in Collection.')+'</div>';return;}
- const width=1000,left=150,right=26,h=56+50*p.tracks.length,span=p.period,x=t=>left+t/span*(width-left-right);
- let svg=`<svg viewBox="0 0 ${width} ${h}" role="img" aria-label="Strike timeline with measured knot gaps"><rect width="100%" height="100%" fill="#fcfcf5"/>`;
- for(let i=0;i<=8;i++){const t=span*i/8;svg+=`<line x1="${x(t)}" x2="${x(t)}" y1="25" y2="${h-20}" stroke="#e5eadc"/><text x="${x(t)}" y="16" text-anchor="middle" fill="#788373" font-size="11">${t.toFixed(2)}s</text>`;}
- p.tracks.forEach((track,i)=>{const y=48+i*50,color=instrumentColor(track.color),index=S.settings.tracks.findIndex(t=>t.cord===track.cord);svg+=`<g class="handle" data-drag="${index}"><rect x="10" y="${y-15}" width="125" height="30" rx="6" fill="#edf1e5"/><text x="19" y="${y+4}" font-size="12" fill="#385548">⠿ ${esc(track.cord)}</text></g><line x1="${left}" x2="${width-right}" y1="${y}" y2="${y}" stroke="#d5ddcc"/>`;
-  const es=p.events.filter(e=>e.cord===track.cord);svg+=`<path d="M${es.map(e=>`${x(e.time)},${y}`).join(' L')}" stroke="${color}" stroke-width="3" fill="none" opacity=".3"/>`;
-  es.forEach(e=>svg+=`<circle class="knot" data-cord="${esc(track.cord)}" data-knot="${e.index}" cx="${x(e.time)}" cy="${y}" r="7" fill="${S.settings.control.type==='shuffle'?'#82659b':color}"><title>${esc(e.raw)} · ${e.time.toFixed(3)}s</title></circle>`);
- });svg+=`<line id="playhead" class="playhead" x1="${left}" x2="${left}" y1="24" y2="${h-18}" style="display:${S.playing?'':'none'}"/></svg>`;$('timeline').innerHTML=svg;
+ const width=Math.max(460,70+p.tracks.length*110),top=78,bottom=390,h=438,span=p.period,y=t=>top+t/span*(bottom-top);
+ let svg=`<svg viewBox="0 0 ${width} ${h}" style="min-width:${width}px;height:438px" role="img" aria-label="Vertical cord playback, time moves from top to bottom"><rect width="100%" height="100%" fill="#fcfcf5"/><text id="playingTime" x="12" y="20" font-size="11" fill="#60766a">${S.playing?'Playing':'Ready'} · top → bottom</text>`;
+ for(let i=0;i<=6;i++){const t=span*i/6;svg+=`<line x1="52" x2="${width-18}" y1="${y(t)}" y2="${y(t)}" stroke="#e5eadc"/><text x="6" y="${y(t)+4}" fill="#788373" font-size="10">${t.toFixed(2)}s</text>`;}
+ svg+=`<line x1="52" x2="${width-18}" y1="${top}" y2="${top}" stroke="#9eab90" stroke-width="5"/>`;
+ p.tracks.forEach((track,i)=>{const x=p.tracks.length===1?width/2:100+i*(width-160)/Math.max(1,p.tracks.length-1),color=instrumentColor(track.color),index=S.settings.tracks.findIndex(t=>t.cord===track.cord),es=p.events.filter(e=>e.cord===track.cord);
+ svg+=`<g class="handle" data-drag="${index}"><rect x="${x-46}" y="33" width="92" height="30" rx="6" fill="#edf1e5"/><text x="${x}" y="52" text-anchor="middle" font-size="11" fill="#385548">↕ ${esc(track.cord)}</text></g><line class="playback-cord" x1="${x}" x2="${x}" y1="${top}" y2="${Math.min(bottom+12,y(es.at(-1).time)+22)}" stroke="${specimenColor(track.color)}" stroke-width="4"/><text x="${x}" y="425" text-anchor="middle" font-size="10" fill="#788373">${esc(track.color)}</text>`;
+ es.forEach(e=>svg+=`<circle class="knot" data-cord="${esc(track.cord)}" data-knot="${e.index}" data-time="${e.time}" cx="${x}" cy="${y(e.time)}" r="8" fill="${S.settings.control.type==='shuffle'?'#82659b':color}"><title>${esc(e.raw)} · ${e.time.toFixed(3)}s</title></circle>`);
+ });svg+=`<line id="playhead" class="playhead" x1="52" x2="${width-18}" y1="${top}" y2="${top}" style="display:${S.playing?'':'none'}"/></svg>`;$('timeline').innerHTML=svg;
  $('timeline').querySelectorAll('[data-knot]').forEach(e=>e.onclick=()=>inspect(e.dataset.cord,+e.dataset.knot));
- $('timeline').querySelectorAll('[data-drag]').forEach(handle=>handle.onpointerdown=ev=>{ev.preventDefault();const index=+handle.dataset.drag,initial=S.settings.tracks[index].offsetMs,start=ev.clientX,rect=$('timeline').getBoundingClientRect(),units=width/rect.width*span/(width-left-right)*1000;
-  const move=e=>setOffset(index,initial+(e.clientX-start)*units),up=()=>{window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',up);};window.addEventListener('pointermove',move);window.addEventListener('pointerup',up,{once:true});});
+ $('timeline').querySelectorAll('[data-drag]').forEach(handle=>handle.onpointerdown=ev=>{ev.preventDefault();const index=+handle.dataset.drag,initial=S.settings.tracks[index].offsetMs,start=ev.clientY,rect=$('timeline').querySelector('svg').getBoundingClientRect(),units=h/rect.height*span/(bottom-top)*1000;
+  const move=e=>setOffset(index,initial+(e.clientY-start)*units),up=()=>{window.removeEventListener('pointermove',move);window.removeEventListener('pointerup',up);};window.addEventListener('pointermove',move);window.addEventListener('pointerup',up,{once:true});});
 }
 function renderPhysical(){
  let cords=S.settings.tracks.map(t=>S.k.cords.find(c=>c.id===t.cord)).filter(Boolean);
@@ -134,10 +135,20 @@ async function startAudio(keepPhase=false){
  const now=S.ctx.currentTime+.02,old=S.source,oldGain=S.sourceGain;let phase=keepPhase&&S.playing?(now-S.anchor)%S.period:0;phase=Math.max(0,phase)%audio.plan.period;
  gain.gain.setValueAtTime(old?0:1,now);if(old){gain.gain.linearRampToValueAtTime(1,now+.03);oldGain.gain.cancelScheduledValues(now);oldGain.gain.setValueAtTime(1,now);oldGain.gain.linearRampToValueAtTime(0,now+.03);try{old.stop(now+.04);}catch{}}
  source.start(now,phase);S.source=source;S.sourceGain=gain;S.anchor=now-phase;S.period=audio.plan.period;S.playing=true;source.onended=()=>{if(S.source===source)stop();};
- $('referenceAudio').pause();document.querySelectorAll('#scoreAudio audio,#assetPreview audio').forEach(a=>a.pause());$('play').textContent='↻ Restart loop';$('playbackStatus').textContent=`Playing · ${S.plan.events.length} events · ${S.period.toFixed(3)}s${S.plan.control==='shuffle'?' · shuffled control':''}`;renderTimeline();
+ $('referenceAudio').pause();document.querySelectorAll('#scoreAudio audio,#assetPreview audio').forEach(a=>a.pause());$('play').textContent='↻ Restart loop';$('playbackStatus').textContent=`Playing · ${S.plan.events.length} events · ${S.period.toFixed(3)}s${S.plan.control==='shuffle'?' · shuffled control':''}`;renderTimeline();if(!keepPhase)$('timeline').scrollIntoView({behavior:'smooth',block:'center'});
 }
-function stop(){ticket++;clearTimeout(timer);if(S.source){try{S.source.stop();S.source.disconnect();}catch{}}S.source=null;S.sourceGain=null;S.playing=false;$('play').textContent='▶ Play loop';$('playbackStatus').textContent='Ready';const p=$('playhead');if(p)p.style.display='none';}
-function tick(){if(S.playing&&S.ctx){const e=$('playhead');if(e){const phase=Math.max(0,S.ctx.currentTime-S.anchor)%S.period,x=150+phase/S.period*824;e.style.display='';e.setAttribute('x1',x);e.setAttribute('x2',x);}}requestAnimationFrame(tick);}
+function stop(){ticket++;clearTimeout(timer);if(S.source){try{S.source.stop();S.source.disconnect();}catch{}}S.source=null;S.sourceGain=null;S.playing=false;$('play').textContent='▶ Play loop';$('playbackStatus').textContent='Ready';const p=$('playhead');if(p)p.style.display='none';document.querySelectorAll('.sounding').forEach(n=>n.classList.remove('sounding'));if($('playingTime'))$('playingTime').textContent='Ready · top → bottom';}
+function tick(){
+ if(S.playing&&S.ctx&&S.plan){
+  const phase=Math.max(0,S.ctx.currentTime-S.anchor)%S.period,e=$('playhead'),y=78+phase/S.period*312;
+  if(e){e.style.display='';e.setAttribute('y1',y);e.setAttribute('y2',y);}
+  const label=$('playingTime');if(label)label.textContent=phase.toFixed(2)+'s · top → bottom';
+  const active=new Set(S.plan.events.filter(e=>{const age=(phase-e.time+S.period)%S.period;return age<Math.min(S.plan.mode==='twist'?e.duration*.97:.20,S.period*.8);}).map(e=>e.cord+':'+e.index));
+  document.querySelectorAll('#timeline [data-knot],#selectedDiagram [data-index]').forEach(n=>n.classList.toggle('sounding',active.has(n.dataset.cord+':'+(n.dataset.knot??n.dataset.index))));
+ }
+ requestAnimationFrame(tick);
+}
+
 function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
