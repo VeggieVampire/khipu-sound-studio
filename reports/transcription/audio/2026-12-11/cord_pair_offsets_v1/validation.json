@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "pair_count": 4,
+  "conditions": 20,
+  "source_intervals_preserved": true,
+  "relationships_checked": true,
+  "repeated_reel_segments_pcm_identical": true,
+  "source_samples_unchanged": true,
+  "clipped_samples": 0,
+  "listener_outcomes_not_assumed": true
+}

@@ -1,0 +1,3032 @@
+[
+  {
+    "variant_id": "neighbor_0275_minus450ms",
+    "pair_id": "neighbor_0275",
+    "label": "KH0275 p75 + p76; B offset -0.450s",
+    "khipu": "KH0275",
+    "cord_a": "p75",
+    "cord_b": "p76",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        74,
+        75
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "-9/20",
+    "second_cord_offset_ms": -450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/20",
+    "cycle_seconds": "229/40",
+    "cycle_frames": 252472,
+    "track_sources": [
+      {
+        "cord": "p75",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 99,
+        "sequence_id": "KH0275:p75:r0",
+        "source_event_ids": [
+          "p75:token0",
+          "p75:token1"
+        ],
+        "raw_tokens": [
+          "1S(5.5,Z),10",
+          "2L(10.0,Z),2"
+        ],
+        "positions_cm": [
+          "11/2",
+          "10"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "81/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p76",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 100,
+        "sequence_id": "KH0275:p76:r0",
+        "source_event_ids": [
+          "p76:token0",
+          "p76:token1"
+        ],
+        "raw_tokens": [
+          "1S(4.5,Z),10",
+          "2L(14.0,Z),2"
+        ],
+        "positions_cm": [
+          "9/2",
+          "14"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token0",
+        "raw_token": "1S(5.5,Z),10",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token1",
+        "raw_token": "2L(10.0,Z),2",
+        "color": "AB",
+        "onset_seconds": "103/40",
+        "onset_frame": 113558,
+        "position_cm": "10",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token0",
+        "raw_token": "1S(4.5,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token1",
+        "raw_token": "2L(14.0,Z),2",
+        "color": "W:AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "14",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0275_minus450ms.wav",
+      "filename": "neighbor_0275_minus450ms.wav",
+      "sha256": "63202996834d92adb63ffee1c87c715eeefe0e1644909b52e7313edf7f033987",
+      "seconds": 5.724988662131519,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0275_minus225ms",
+    "pair_id": "neighbor_0275",
+    "label": "KH0275 p75 + p76; B offset -0.225s",
+    "khipu": "KH0275",
+    "cord_a": "p75",
+    "cord_b": "p76",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        74,
+        75
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "-9/40",
+    "second_cord_offset_ms": -225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/40",
+    "cycle_seconds": "229/40",
+    "cycle_frames": 252472,
+    "track_sources": [
+      {
+        "cord": "p75",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 99,
+        "sequence_id": "KH0275:p75:r0",
+        "source_event_ids": [
+          "p75:token0",
+          "p75:token1"
+        ],
+        "raw_tokens": [
+          "1S(5.5,Z),10",
+          "2L(10.0,Z),2"
+        ],
+        "positions_cm": [
+          "11/2",
+          "10"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "81/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p76",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 100,
+        "sequence_id": "KH0275:p76:r0",
+        "source_event_ids": [
+          "p76:token0",
+          "p76:token1"
+        ],
+        "raw_tokens": [
+          "1S(4.5,Z),10",
+          "2L(14.0,Z),2"
+        ],
+        "positions_cm": [
+          "9/2",
+          "14"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token0",
+        "raw_token": "1S(5.5,Z),10",
+        "color": "AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token1",
+        "raw_token": "2L(10.0,Z),2",
+        "color": "AB",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "position_cm": "10",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token0",
+        "raw_token": "1S(4.5,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token1",
+        "raw_token": "2L(14.0,Z),2",
+        "color": "W:AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "14",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0275_minus225ms.wav",
+      "filename": "neighbor_0275_minus225ms.wav",
+      "sha256": "f3237d2cc9d6880a0141e2d2c3e6679b137d821ab5d8ce21a17d2fae45de5878",
+      "seconds": 5.724988662131519,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0275_zero000ms",
+    "pair_id": "neighbor_0275",
+    "label": "KH0275 p75 + p76; B offset +0.000s",
+    "khipu": "KH0275",
+    "cord_a": "p75",
+    "cord_b": "p76",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        74,
+        75
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "0",
+    "second_cord_offset_ms": 0,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "229/40",
+    "cycle_frames": 252472,
+    "track_sources": [
+      {
+        "cord": "p75",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 99,
+        "sequence_id": "KH0275:p75:r0",
+        "source_event_ids": [
+          "p75:token0",
+          "p75:token1"
+        ],
+        "raw_tokens": [
+          "1S(5.5,Z),10",
+          "2L(10.0,Z),2"
+        ],
+        "positions_cm": [
+          "11/2",
+          "10"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "81/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p76",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 100,
+        "sequence_id": "KH0275:p76:r0",
+        "source_event_ids": [
+          "p76:token0",
+          "p76:token1"
+        ],
+        "raw_tokens": [
+          "1S(4.5,Z),10",
+          "2L(14.0,Z),2"
+        ],
+        "positions_cm": [
+          "9/2",
+          "14"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token0",
+        "raw_token": "1S(5.5,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token1",
+        "raw_token": "2L(10.0,Z),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "10",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token0",
+        "raw_token": "1S(4.5,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token1",
+        "raw_token": "2L(14.0,Z),2",
+        "color": "W:AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "14",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0275_zero000ms.wav",
+      "filename": "neighbor_0275_zero000ms.wav",
+      "sha256": "f6af3daf1a5e3bf548c07d873a77d2de4a7272a4151022d77d6eea3f1ccd3d73",
+      "seconds": 5.724988662131519,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0275_plus225ms",
+    "pair_id": "neighbor_0275",
+    "label": "KH0275 p75 + p76; B offset +0.225s",
+    "khipu": "KH0275",
+    "cord_a": "p75",
+    "cord_b": "p76",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        74,
+        75
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "9/40",
+    "second_cord_offset_ms": 225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "229/40",
+    "cycle_frames": 252472,
+    "track_sources": [
+      {
+        "cord": "p75",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 99,
+        "sequence_id": "KH0275:p75:r0",
+        "source_event_ids": [
+          "p75:token0",
+          "p75:token1"
+        ],
+        "raw_tokens": [
+          "1S(5.5,Z),10",
+          "2L(10.0,Z),2"
+        ],
+        "positions_cm": [
+          "11/2",
+          "10"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "81/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p76",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 100,
+        "sequence_id": "KH0275:p76:r0",
+        "source_event_ids": [
+          "p76:token0",
+          "p76:token1"
+        ],
+        "raw_tokens": [
+          "1S(4.5,Z),10",
+          "2L(14.0,Z),2"
+        ],
+        "positions_cm": [
+          "9/2",
+          "14"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token0",
+        "raw_token": "1S(5.5,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token1",
+        "raw_token": "2L(10.0,Z),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "10",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token0",
+        "raw_token": "1S(4.5,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token1",
+        "raw_token": "2L(14.0,Z),2",
+        "color": "W:AB",
+        "onset_seconds": "23/5",
+        "onset_frame": 202860,
+        "position_cm": "14",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0275_plus225ms.wav",
+      "filename": "neighbor_0275_plus225ms.wav",
+      "sha256": "524a4fbc9dce00f24c2749e01b4ebf59487ebbb9995a900a423fcc8513e41756",
+      "seconds": 5.724988662131519,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0275_plus450ms",
+    "pair_id": "neighbor_0275",
+    "label": "KH0275 p75 + p76; B offset +0.450s",
+    "khipu": "KH0275",
+    "cord_a": "p75",
+    "cord_b": "p76",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        74,
+        75
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "9/20",
+    "second_cord_offset_ms": 450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "229/40",
+    "cycle_frames": 252472,
+    "track_sources": [
+      {
+        "cord": "p75",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 99,
+        "sequence_id": "KH0275:p75:r0",
+        "source_event_ids": [
+          "p75:token0",
+          "p75:token1"
+        ],
+        "raw_tokens": [
+          "1S(5.5,Z),10",
+          "2L(10.0,Z),2"
+        ],
+        "positions_cm": [
+          "11/2",
+          "10"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "81/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p76",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 100,
+        "sequence_id": "KH0275:p76:r0",
+        "source_event_ids": [
+          "p76:token0",
+          "p76:token1"
+        ],
+        "raw_tokens": [
+          "1S(4.5,Z),10",
+          "2L(14.0,Z),2"
+        ],
+        "positions_cm": [
+          "9/2",
+          "14"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token0",
+        "raw_token": "1S(5.5,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p75",
+        "source_event_id": "p75:token1",
+        "raw_token": "2L(10.0,Z),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "10",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token0",
+        "raw_token": "1S(4.5,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p76",
+        "source_event_id": "p76:token1",
+        "raw_token": "2L(14.0,Z),2",
+        "color": "W:AB",
+        "onset_seconds": "193/40",
+        "onset_frame": 212782,
+        "position_cm": "14",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0275_plus450ms.wav",
+      "filename": "neighbor_0275_plus450ms.wav",
+      "sha256": "2c27a2f45169c74a31951c5018da3ef7d1888fdb4d173d2f92e8c76e593790b8",
+      "seconds": 5.724988662131519,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0500_minus450ms",
+    "pair_id": "neighbor_0500",
+    "label": "KH0500 p134 + p135; B offset -0.450s",
+    "khipu": "KH0500",
+    "cord_a": "p134",
+    "cord_b": "p135",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        133,
+        134
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "-9/20",
+    "second_cord_offset_ms": -450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/20",
+    "cycle_seconds": "53/8",
+    "cycle_frames": 292162,
+    "track_sources": [
+      {
+        "cord": "p134",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 136,
+        "sequence_id": "KH0500:p134:r0",
+        "source_event_ids": [
+          "p134:token0",
+          "p134:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "9L(16.5,S),9"
+        ],
+        "positions_cm": [
+          "7",
+          "33/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p135",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 137,
+        "sequence_id": "KH0500:p135:r0",
+        "source_event_ids": [
+          "p135:token0",
+          "p135:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "4L(18.5,S),4"
+        ],
+        "positions_cm": [
+          "7",
+          "37/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "207/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token1",
+        "raw_token": "9L(16.5,S),9",
+        "color": "AB",
+        "onset_seconds": "193/40",
+        "onset_frame": 212782,
+        "position_cm": "33/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token1",
+        "raw_token": "4L(18.5,S),4",
+        "color": "W:AB",
+        "onset_seconds": "211/40",
+        "onset_frame": 232628,
+        "position_cm": "37/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0500_minus450ms.wav",
+      "filename": "neighbor_0500_minus450ms.wav",
+      "sha256": "379e5f7e488ea89f0b2ec002137e2c0f03e07e1f2ee81783512abb753bba8b7b",
+      "seconds": 6.6249886621315195,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0500_minus225ms",
+    "pair_id": "neighbor_0500",
+    "label": "KH0500 p134 + p135; B offset -0.225s",
+    "khipu": "KH0500",
+    "cord_a": "p134",
+    "cord_b": "p135",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        133,
+        134
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "-9/40",
+    "second_cord_offset_ms": -225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/40",
+    "cycle_seconds": "53/8",
+    "cycle_frames": 292162,
+    "track_sources": [
+      {
+        "cord": "p134",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 136,
+        "sequence_id": "KH0500:p134:r0",
+        "source_event_ids": [
+          "p134:token0",
+          "p134:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "9L(16.5,S),9"
+        ],
+        "positions_cm": [
+          "7",
+          "33/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p135",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 137,
+        "sequence_id": "KH0500:p135:r0",
+        "source_event_ids": [
+          "p135:token0",
+          "p135:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "4L(18.5,S),4"
+        ],
+        "positions_cm": [
+          "7",
+          "37/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "207/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token1",
+        "raw_token": "9L(16.5,S),9",
+        "color": "AB",
+        "onset_seconds": "23/5",
+        "onset_frame": 202860,
+        "position_cm": "33/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token1",
+        "raw_token": "4L(18.5,S),4",
+        "color": "W:AB",
+        "onset_seconds": "211/40",
+        "onset_frame": 232628,
+        "position_cm": "37/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0500_minus225ms.wav",
+      "filename": "neighbor_0500_minus225ms.wav",
+      "sha256": "4676790b205435be6586059fdd734aac0cf09952140fb89661d006e0ff046159",
+      "seconds": 6.6249886621315195,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0500_zero000ms",
+    "pair_id": "neighbor_0500",
+    "label": "KH0500 p134 + p135; B offset +0.000s",
+    "khipu": "KH0500",
+    "cord_a": "p134",
+    "cord_b": "p135",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        133,
+        134
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "0",
+    "second_cord_offset_ms": 0,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "53/8",
+    "cycle_frames": 292162,
+    "track_sources": [
+      {
+        "cord": "p134",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 136,
+        "sequence_id": "KH0500:p134:r0",
+        "source_event_ids": [
+          "p134:token0",
+          "p134:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "9L(16.5,S),9"
+        ],
+        "positions_cm": [
+          "7",
+          "33/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p135",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 137,
+        "sequence_id": "KH0500:p135:r0",
+        "source_event_ids": [
+          "p135:token0",
+          "p135:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "4L(18.5,S),4"
+        ],
+        "positions_cm": [
+          "7",
+          "37/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "207/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token1",
+        "raw_token": "9L(16.5,S),9",
+        "color": "AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "33/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token1",
+        "raw_token": "4L(18.5,S),4",
+        "color": "W:AB",
+        "onset_seconds": "211/40",
+        "onset_frame": 232628,
+        "position_cm": "37/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0500_zero000ms.wav",
+      "filename": "neighbor_0500_zero000ms.wav",
+      "sha256": "ca1a56e489d99e06c59022af4d976260726c7c7b75d5de7b74b830c511174e46",
+      "seconds": 6.6249886621315195,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0500_plus225ms",
+    "pair_id": "neighbor_0500",
+    "label": "KH0500 p134 + p135; B offset +0.225s",
+    "khipu": "KH0500",
+    "cord_a": "p134",
+    "cord_b": "p135",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        133,
+        134
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "9/40",
+    "second_cord_offset_ms": 225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "53/8",
+    "cycle_frames": 292162,
+    "track_sources": [
+      {
+        "cord": "p134",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 136,
+        "sequence_id": "KH0500:p134:r0",
+        "source_event_ids": [
+          "p134:token0",
+          "p134:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "9L(16.5,S),9"
+        ],
+        "positions_cm": [
+          "7",
+          "33/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p135",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 137,
+        "sequence_id": "KH0500:p135:r0",
+        "source_event_ids": [
+          "p135:token0",
+          "p135:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "4L(18.5,S),4"
+        ],
+        "positions_cm": [
+          "7",
+          "37/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "207/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token1",
+        "raw_token": "9L(16.5,S),9",
+        "color": "AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "33/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token1",
+        "raw_token": "4L(18.5,S),4",
+        "color": "W:AB",
+        "onset_seconds": "11/2",
+        "onset_frame": 242550,
+        "position_cm": "37/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0500_plus225ms.wav",
+      "filename": "neighbor_0500_plus225ms.wav",
+      "sha256": "79eb0ce542221b4b2a9b18283a99f5e5dd26fe5b8e84196d1e74e9be71b2b110",
+      "seconds": 6.6249886621315195,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "neighbor_0500_plus450ms",
+    "pair_id": "neighbor_0500",
+    "label": "KH0500 p134 + p135; B offset +0.450s",
+    "khipu": "KH0500",
+    "cord_a": "p134",
+    "cord_b": "p135",
+    "relationship": "neighbor",
+    "relationship_evidence": {
+      "shared_parent": "primary",
+      "catalog_sibling_indices": [
+        133,
+        134
+      ],
+      "limitation": "Catalog-consecutive siblings; no measured lateral attachment distance inferred."
+    },
+    "second_cord_offset_seconds": "9/20",
+    "second_cord_offset_ms": 450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "53/8",
+    "cycle_frames": 292162,
+    "track_sources": [
+      {
+        "cord": "p134",
+        "parent": "primary",
+        "color": "AB",
+        "source_row": 136,
+        "sequence_id": "KH0500:p134:r0",
+        "source_event_ids": [
+          "p134:token0",
+          "p134:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "9L(16.5,S),9"
+        ],
+        "positions_cm": [
+          "7",
+          "33/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "171/40"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p135",
+        "parent": "primary",
+        "color": "W:AB",
+        "source_row": 137,
+        "sequence_id": "KH0500:p135:r0",
+        "source_event_ids": [
+          "p135:token0",
+          "p135:token1"
+        ],
+        "raw_tokens": [
+          "1S(7.0,Z),10",
+          "4L(18.5,S),4"
+        ],
+        "positions_cm": [
+          "7",
+          "37/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "207/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 4,
+    "events": [
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p134",
+        "source_event_id": "p134:token1",
+        "raw_token": "9L(16.5,S),9",
+        "color": "AB",
+        "onset_seconds": "35/8",
+        "onset_frame": 192938,
+        "position_cm": "33/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token0",
+        "raw_token": "1S(7.0,Z),10",
+        "color": "W:AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p135",
+        "source_event_id": "p135:token1",
+        "raw_token": "4L(18.5,S),4",
+        "color": "W:AB",
+        "onset_seconds": "229/40",
+        "onset_frame": 252472,
+        "position_cm": "37/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/neighbor_0500_plus450ms.wav",
+      "filename": "neighbor_0500_plus450ms.wav",
+      "sha256": "177822737f83f42309a055423813413533f20c33edb6289512fa276e31bb31cc",
+      "seconds": 6.6249886621315195,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_181_minus450ms",
+    "pair_id": "family_181",
+    "label": "KH0517 p181s1 + p181s1s1; B offset -0.450s",
+    "khipu": "KH0517",
+    "cord_a": "p181s1",
+    "cord_b": "p181s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p181s1",
+      "child": "p181s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "-9/20",
+    "second_cord_offset_ms": -450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/20",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "track_sources": [
+      {
+        "cord": "p181s1",
+        "parent": "p181",
+        "color": "W:AB",
+        "source_row": 185,
+        "sequence_id": "KH0517:p181s1:r0",
+        "source_event_ids": [
+          "p181s1:token0",
+          "p181s1:token1",
+          "p181s1:token2",
+          "p181s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "1E(3.0,Z),1",
+          "1E(4.0,Z),1",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "3",
+          "4",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p181s1s1",
+        "parent": "p181s1",
+        "color": "AB",
+        "source_row": 186,
+        "sequence_id": "KH0517:p181s1s1:r0",
+        "source_event_ids": [
+          "p181s1s1:token0",
+          "p181s1s1:token1",
+          "p181s1s1:token2",
+          "p181s1s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "4L(3.5,S),4",
+          "2L(5.0,S),2",
+          "2L(6.0,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "7/2",
+          "5",
+          "6"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/10",
+          "63/40",
+          "81/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token1",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token2",
+        "raw_token": "1E(4.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "4",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "W:AB",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token1",
+        "raw_token": "4L(3.5,S),4",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token2",
+        "raw_token": "2L(5.0,S),2",
+        "color": "AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "5",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token3",
+        "raw_token": "2L(6.0,S),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "6",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_minus450ms.wav",
+      "filename": "family_181_minus450ms.wav",
+      "sha256": "b2592552fa345d88fe19a70b9953057d7bb67f4df2712c1cf42118250dc98f63",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_181_minus225ms",
+    "pair_id": "family_181",
+    "label": "KH0517 p181s1 + p181s1s1; B offset -0.225s",
+    "khipu": "KH0517",
+    "cord_a": "p181s1",
+    "cord_b": "p181s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p181s1",
+      "child": "p181s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "-9/40",
+    "second_cord_offset_ms": -225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/40",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "track_sources": [
+      {
+        "cord": "p181s1",
+        "parent": "p181",
+        "color": "W:AB",
+        "source_row": 185,
+        "sequence_id": "KH0517:p181s1:r0",
+        "source_event_ids": [
+          "p181s1:token0",
+          "p181s1:token1",
+          "p181s1:token2",
+          "p181s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "1E(3.0,Z),1",
+          "1E(4.0,Z),1",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "3",
+          "4",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p181s1s1",
+        "parent": "p181s1",
+        "color": "AB",
+        "source_row": 186,
+        "sequence_id": "KH0517:p181s1s1:r0",
+        "source_event_ids": [
+          "p181s1s1:token0",
+          "p181s1s1:token1",
+          "p181s1s1:token2",
+          "p181s1s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "4L(3.5,S),4",
+          "2L(5.0,S),2",
+          "2L(6.0,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "7/2",
+          "5",
+          "6"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/10",
+          "63/40",
+          "81/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token1",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token2",
+        "raw_token": "1E(4.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "4",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "W:AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token1",
+        "raw_token": "4L(3.5,S),4",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token2",
+        "raw_token": "2L(5.0,S),2",
+        "color": "AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "5",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token3",
+        "raw_token": "2L(6.0,S),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "6",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_minus225ms.wav",
+      "filename": "family_181_minus225ms.wav",
+      "sha256": "f76ee2c45d21301ce4d17870e1266db98ffe10d685e058490a1a65633e8ddd45",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_181_zero000ms",
+    "pair_id": "family_181",
+    "label": "KH0517 p181s1 + p181s1s1; B offset +0.000s",
+    "khipu": "KH0517",
+    "cord_a": "p181s1",
+    "cord_b": "p181s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p181s1",
+      "child": "p181s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "0",
+    "second_cord_offset_ms": 0,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "track_sources": [
+      {
+        "cord": "p181s1",
+        "parent": "p181",
+        "color": "W:AB",
+        "source_row": 185,
+        "sequence_id": "KH0517:p181s1:r0",
+        "source_event_ids": [
+          "p181s1:token0",
+          "p181s1:token1",
+          "p181s1:token2",
+          "p181s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "1E(3.0,Z),1",
+          "1E(4.0,Z),1",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "3",
+          "4",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p181s1s1",
+        "parent": "p181s1",
+        "color": "AB",
+        "source_row": 186,
+        "sequence_id": "KH0517:p181s1s1:r0",
+        "source_event_ids": [
+          "p181s1s1:token0",
+          "p181s1s1:token1",
+          "p181s1s1:token2",
+          "p181s1s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "4L(3.5,S),4",
+          "2L(5.0,S),2",
+          "2L(6.0,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "7/2",
+          "5",
+          "6"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/10",
+          "63/40",
+          "81/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token1",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token2",
+        "raw_token": "1E(4.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "4",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token1",
+        "raw_token": "4L(3.5,S),4",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token2",
+        "raw_token": "2L(5.0,S),2",
+        "color": "AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "5",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token3",
+        "raw_token": "2L(6.0,S),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "6",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_zero000ms.wav",
+      "filename": "family_181_zero000ms.wav",
+      "sha256": "8d2770b93f43a250d089b5984bdf15e3469630e6ff664a6aa4de43ca0e3fa192",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_181_plus225ms",
+    "pair_id": "family_181",
+    "label": "KH0517 p181s1 + p181s1s1; B offset +0.225s",
+    "khipu": "KH0517",
+    "cord_a": "p181s1",
+    "cord_b": "p181s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p181s1",
+      "child": "p181s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "9/40",
+    "second_cord_offset_ms": 225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "track_sources": [
+      {
+        "cord": "p181s1",
+        "parent": "p181",
+        "color": "W:AB",
+        "source_row": 185,
+        "sequence_id": "KH0517:p181s1:r0",
+        "source_event_ids": [
+          "p181s1:token0",
+          "p181s1:token1",
+          "p181s1:token2",
+          "p181s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "1E(3.0,Z),1",
+          "1E(4.0,Z),1",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "3",
+          "4",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p181s1s1",
+        "parent": "p181s1",
+        "color": "AB",
+        "source_row": 186,
+        "sequence_id": "KH0517:p181s1s1:r0",
+        "source_event_ids": [
+          "p181s1s1:token0",
+          "p181s1s1:token1",
+          "p181s1s1:token2",
+          "p181s1s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "4L(3.5,S),4",
+          "2L(5.0,S),2",
+          "2L(6.0,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "7/2",
+          "5",
+          "6"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/10",
+          "63/40",
+          "81/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token1",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token2",
+        "raw_token": "1E(4.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "4",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token1",
+        "raw_token": "4L(3.5,S),4",
+        "color": "AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token2",
+        "raw_token": "2L(5.0,S),2",
+        "color": "AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "5",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token3",
+        "raw_token": "2L(6.0,S),2",
+        "color": "AB",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "position_cm": "6",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_plus225ms.wav",
+      "filename": "family_181_plus225ms.wav",
+      "sha256": "465401202d666444d0319bddafde73840cd714324b91ef52d4790edbe10022d5",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_181_plus450ms",
+    "pair_id": "family_181",
+    "label": "KH0517 p181s1 + p181s1s1; B offset +0.450s",
+    "khipu": "KH0517",
+    "cord_a": "p181s1",
+    "cord_b": "p181s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p181s1",
+      "child": "p181s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "9/20",
+    "second_cord_offset_ms": 450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "track_sources": [
+      {
+        "cord": "p181s1",
+        "parent": "p181",
+        "color": "W:AB",
+        "source_row": 185,
+        "sequence_id": "KH0517:p181s1:r0",
+        "source_event_ids": [
+          "p181s1:token0",
+          "p181s1:token1",
+          "p181s1:token2",
+          "p181s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "1E(3.0,Z),1",
+          "1E(4.0,Z),1",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "3",
+          "4",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p181s1s1",
+        "parent": "p181s1",
+        "color": "AB",
+        "source_row": 186,
+        "sequence_id": "KH0517:p181s1s1:r0",
+        "source_event_ids": [
+          "p181s1s1:token0",
+          "p181s1s1:token1",
+          "p181s1s1:token2",
+          "p181s1s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(1.5,Z),1",
+          "4L(3.5,S),4",
+          "2L(5.0,S),2",
+          "2L(6.0,S),2"
+        ],
+        "positions_cm": [
+          "3/2",
+          "7/2",
+          "5",
+          "6"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/10",
+          "63/40",
+          "81/40"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token1",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token2",
+        "raw_token": "1E(4.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "4",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1",
+        "source_event_id": "p181s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token0",
+        "raw_token": "1E(1.5,Z),1",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "3/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token1",
+        "raw_token": "4L(3.5,S),4",
+        "color": "AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token2",
+        "raw_token": "2L(5.0,S),2",
+        "color": "AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "5",
+        "velocity": 1
+      },
+      {
+        "cord": "p181s1s1",
+        "source_event_id": "p181s1s1:token3",
+        "raw_token": "2L(6.0,S),2",
+        "color": "AB",
+        "onset_seconds": "103/40",
+        "onset_frame": 113558,
+        "position_cm": "6",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_plus450ms.wav",
+      "filename": "family_181_plus450ms.wav",
+      "sha256": "1e592339c5b0255a6fbd2ce5273233d1657e7bd7cdfa4510e3b5115305ce3e5c",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_182_minus450ms",
+    "pair_id": "family_182",
+    "label": "KH0517 p182s1 + p182s1s1; B offset -0.450s",
+    "khipu": "KH0517",
+    "cord_a": "p182s1",
+    "cord_b": "p182s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p182s1",
+      "child": "p182s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "-9/20",
+    "second_cord_offset_ms": -450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/20",
+    "cycle_seconds": "13/4",
+    "cycle_frames": 143325,
+    "track_sources": [
+      {
+        "cord": "p182s1",
+        "parent": "p182",
+        "color": "W:AB",
+        "source_row": 188,
+        "sequence_id": "KH0517:p182s1:r0",
+        "source_event_ids": [
+          "p182s1:token0",
+          "p182s1:token1",
+          "p182s1:token2",
+          "p182s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(3.0,Z),1",
+          "1E(4.5,Z),1",
+          "1E(5.5,Z),1",
+          "1E(7.0,Z),1"
+        ],
+        "positions_cm": [
+          "3",
+          "9/2",
+          "11/2",
+          "7"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p182s1s1",
+        "parent": "p182s1",
+        "color": "AB",
+        "source_row": 189,
+        "sequence_id": "KH0517:p182s1s1:r0",
+        "source_event_ids": [
+          "p182s1s1:token0",
+          "p182s1s1:token1",
+          "p182s1s1:token2",
+          "p182s1s1:token3"
+        ],
+        "raw_tokens": [
+          "2L(2.5,S),2",
+          "2L(3.5,S),2",
+          "2L(4.5,S),2",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "5/2",
+          "7/2",
+          "9/2",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/20",
+          "9/10",
+          "27/20"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token0",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token1",
+        "raw_token": "1E(4.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token2",
+        "raw_token": "1E(5.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token3",
+        "raw_token": "1E(7.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token0",
+        "raw_token": "2L(2.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "5/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token1",
+        "raw_token": "2L(3.5,S),2",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token2",
+        "raw_token": "2L(4.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "11/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_182_minus450ms.wav",
+      "filename": "family_182_minus450ms.wav",
+      "sha256": "24cb918424ebaeaca0c984311ba1deb214f58429efda69cec8587f825e266501",
+      "seconds": 3.25,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_182_minus225ms",
+    "pair_id": "family_182",
+    "label": "KH0517 p182s1 + p182s1s1; B offset -0.225s",
+    "khipu": "KH0517",
+    "cord_a": "p182s1",
+    "cord_b": "p182s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p182s1",
+      "child": "p182s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "-9/40",
+    "second_cord_offset_ms": -225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "9/40",
+    "cycle_seconds": "13/4",
+    "cycle_frames": 143325,
+    "track_sources": [
+      {
+        "cord": "p182s1",
+        "parent": "p182",
+        "color": "W:AB",
+        "source_row": 188,
+        "sequence_id": "KH0517:p182s1:r0",
+        "source_event_ids": [
+          "p182s1:token0",
+          "p182s1:token1",
+          "p182s1:token2",
+          "p182s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(3.0,Z),1",
+          "1E(4.5,Z),1",
+          "1E(5.5,Z),1",
+          "1E(7.0,Z),1"
+        ],
+        "positions_cm": [
+          "3",
+          "9/2",
+          "11/2",
+          "7"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p182s1s1",
+        "parent": "p182s1",
+        "color": "AB",
+        "source_row": 189,
+        "sequence_id": "KH0517:p182s1s1:r0",
+        "source_event_ids": [
+          "p182s1s1:token0",
+          "p182s1s1:token1",
+          "p182s1s1:token2",
+          "p182s1s1:token3"
+        ],
+        "raw_tokens": [
+          "2L(2.5,S),2",
+          "2L(3.5,S),2",
+          "2L(4.5,S),2",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "5/2",
+          "7/2",
+          "9/2",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/20",
+          "9/10",
+          "27/20"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token0",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token1",
+        "raw_token": "1E(4.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token2",
+        "raw_token": "1E(5.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token3",
+        "raw_token": "1E(7.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token0",
+        "raw_token": "2L(2.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "5/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token1",
+        "raw_token": "2L(3.5,S),2",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token2",
+        "raw_token": "2L(4.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "11/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_182_minus225ms.wav",
+      "filename": "family_182_minus225ms.wav",
+      "sha256": "a98c3c5a950fc22872f8ea445f935ac573de1c106a9709d6b88959128a18c1cd",
+      "seconds": 3.25,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_182_zero000ms",
+    "pair_id": "family_182",
+    "label": "KH0517 p182s1 + p182s1s1; B offset +0.000s",
+    "khipu": "KH0517",
+    "cord_a": "p182s1",
+    "cord_b": "p182s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p182s1",
+      "child": "p182s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "0",
+    "second_cord_offset_ms": 0,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "13/4",
+    "cycle_frames": 143325,
+    "track_sources": [
+      {
+        "cord": "p182s1",
+        "parent": "p182",
+        "color": "W:AB",
+        "source_row": 188,
+        "sequence_id": "KH0517:p182s1:r0",
+        "source_event_ids": [
+          "p182s1:token0",
+          "p182s1:token1",
+          "p182s1:token2",
+          "p182s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(3.0,Z),1",
+          "1E(4.5,Z),1",
+          "1E(5.5,Z),1",
+          "1E(7.0,Z),1"
+        ],
+        "positions_cm": [
+          "3",
+          "9/2",
+          "11/2",
+          "7"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p182s1s1",
+        "parent": "p182s1",
+        "color": "AB",
+        "source_row": 189,
+        "sequence_id": "KH0517:p182s1s1:r0",
+        "source_event_ids": [
+          "p182s1s1:token0",
+          "p182s1s1:token1",
+          "p182s1s1:token2",
+          "p182s1s1:token3"
+        ],
+        "raw_tokens": [
+          "2L(2.5,S),2",
+          "2L(3.5,S),2",
+          "2L(4.5,S),2",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "5/2",
+          "7/2",
+          "9/2",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/20",
+          "9/10",
+          "27/20"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token0",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token1",
+        "raw_token": "1E(4.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token2",
+        "raw_token": "1E(5.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token3",
+        "raw_token": "1E(7.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token0",
+        "raw_token": "2L(2.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "5/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token1",
+        "raw_token": "2L(3.5,S),2",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token2",
+        "raw_token": "2L(4.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "11/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_182_zero000ms.wav",
+      "filename": "family_182_zero000ms.wav",
+      "sha256": "df7205594b1bd192ff0942caf014cb4dcedd72957d1bcb1b33db4d370df6c908",
+      "seconds": 3.25,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_182_plus225ms",
+    "pair_id": "family_182",
+    "label": "KH0517 p182s1 + p182s1s1; B offset +0.225s",
+    "khipu": "KH0517",
+    "cord_a": "p182s1",
+    "cord_b": "p182s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p182s1",
+      "child": "p182s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "9/40",
+    "second_cord_offset_ms": 225,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "13/4",
+    "cycle_frames": 143325,
+    "track_sources": [
+      {
+        "cord": "p182s1",
+        "parent": "p182",
+        "color": "W:AB",
+        "source_row": 188,
+        "sequence_id": "KH0517:p182s1:r0",
+        "source_event_ids": [
+          "p182s1:token0",
+          "p182s1:token1",
+          "p182s1:token2",
+          "p182s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(3.0,Z),1",
+          "1E(4.5,Z),1",
+          "1E(5.5,Z),1",
+          "1E(7.0,Z),1"
+        ],
+        "positions_cm": [
+          "3",
+          "9/2",
+          "11/2",
+          "7"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p182s1s1",
+        "parent": "p182s1",
+        "color": "AB",
+        "source_row": 189,
+        "sequence_id": "KH0517:p182s1s1:r0",
+        "source_event_ids": [
+          "p182s1s1:token0",
+          "p182s1s1:token1",
+          "p182s1s1:token2",
+          "p182s1s1:token3"
+        ],
+        "raw_tokens": [
+          "2L(2.5,S),2",
+          "2L(3.5,S),2",
+          "2L(4.5,S),2",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "5/2",
+          "7/2",
+          "9/2",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/20",
+          "9/10",
+          "27/20"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token0",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token1",
+        "raw_token": "1E(4.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token2",
+        "raw_token": "1E(5.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token3",
+        "raw_token": "1E(7.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token0",
+        "raw_token": "2L(2.5,S),2",
+        "color": "AB",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "position_cm": "5/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token1",
+        "raw_token": "2L(3.5,S),2",
+        "color": "AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token2",
+        "raw_token": "2L(4.5,S),2",
+        "color": "AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "AB",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "position_cm": "11/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_182_plus225ms.wav",
+      "filename": "family_182_plus225ms.wav",
+      "sha256": "bedb67b951180e49df040084befb5b612f410988ec4f88ad6a9a9119d8f6ba6f",
+      "seconds": 3.25,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  },
+  {
+    "variant_id": "family_182_plus450ms",
+    "pair_id": "family_182",
+    "label": "KH0517 p182s1 + p182s1s1; B offset +0.450s",
+    "khipu": "KH0517",
+    "cord_a": "p182s1",
+    "cord_b": "p182s1s1",
+    "relationship": "parent_child",
+    "relationship_evidence": {
+      "parent": "p182s1",
+      "child": "p182s1s1",
+      "field": "child.parent"
+    },
+    "second_cord_offset_seconds": "9/20",
+    "second_cord_offset_ms": 450,
+    "meaning": "Negative:B starts before A. Positive:B starts after A. Zero:first knots together.",
+    "global_playback_shift_seconds": "0",
+    "cycle_seconds": "13/4",
+    "cycle_frames": 143325,
+    "track_sources": [
+      {
+        "cord": "p182s1",
+        "parent": "p182",
+        "color": "W:AB",
+        "source_row": 188,
+        "sequence_id": "KH0517:p182s1:r0",
+        "source_event_ids": [
+          "p182s1:token0",
+          "p182s1:token1",
+          "p182s1:token2",
+          "p182s1:token3"
+        ],
+        "raw_tokens": [
+          "1E(3.0,Z),1",
+          "1E(4.5,Z),1",
+          "1E(5.5,Z),1",
+          "1E(7.0,Z),1"
+        ],
+        "positions_cm": [
+          "3",
+          "9/2",
+          "11/2",
+          "7"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "27/40",
+          "9/8",
+          "9/5"
+        ],
+        "notes": null
+      },
+      {
+        "cord": "p182s1s1",
+        "parent": "p182s1",
+        "color": "AB",
+        "source_row": 189,
+        "sequence_id": "KH0517:p182s1s1:r0",
+        "source_event_ids": [
+          "p182s1s1:token0",
+          "p182s1s1:token1",
+          "p182s1s1:token2",
+          "p182s1s1:token3"
+        ],
+        "raw_tokens": [
+          "2L(2.5,S),2",
+          "2L(3.5,S),2",
+          "2L(4.5,S),2",
+          "2L(5.5,S),2"
+        ],
+        "positions_cm": [
+          "5/2",
+          "7/2",
+          "9/2",
+          "11/2"
+        ],
+        "relative_onsets_seconds": [
+          "0",
+          "9/20",
+          "9/10",
+          "27/20"
+        ],
+        "notes": null
+      }
+    ],
+    "event_count": 8,
+    "events": [
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token0",
+        "raw_token": "1E(3.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "position_cm": "3",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token1",
+        "raw_token": "1E(4.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "31/40",
+        "onset_frame": 34178,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token2",
+        "raw_token": "1E(5.5,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "49/40",
+        "onset_frame": 54023,
+        "position_cm": "11/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1",
+        "source_event_id": "p182s1:token3",
+        "raw_token": "1E(7.0,Z),1",
+        "color": "W:AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "7",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token0",
+        "raw_token": "2L(2.5,S),2",
+        "color": "AB",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "position_cm": "5/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token1",
+        "raw_token": "2L(3.5,S),2",
+        "color": "AB",
+        "onset_seconds": "1",
+        "onset_frame": 44100,
+        "position_cm": "7/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token2",
+        "raw_token": "2L(4.5,S),2",
+        "color": "AB",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "position_cm": "9/2",
+        "velocity": 1
+      },
+      {
+        "cord": "p182s1s1",
+        "source_event_id": "p182s1s1:token3",
+        "raw_token": "2L(5.5,S),2",
+        "color": "AB",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "position_cm": "11/2",
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_182_plus450ms.wav",
+      "filename": "family_182_plus450ms.wav",
+      "sha256": "462e4e2f5f838541c33c1280975496465c0beabefda480ad862d4c0423fbef47",
+      "seconds": 3.25,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated",
+    "statistical_status": "Exploratory listening condition; no inference or best-match selection."
+  }
+]
