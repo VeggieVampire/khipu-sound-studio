@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-11",
+  "type": "Score-transcription listening illustrations; not decoded khipu music",
+  "sample_rate": 44100,
+  "tempo_quarters_per_minute": 96,
+  "playback_pitch": "12-tone equal temperament, A4=440Hz; listening convention, not historical tuning claim",
+  "timbre": "Soft synthetic harmonic tone; no historical instrument identification",
+  "articulation": "97 percent note gate with brief attack/release; relative onset positions preserved",
+  "repeat": "Each excerpt played twice, with listening pauses; no historical repeat inferred",
+  "uncertainty": "Unresolved terminal Chimo rest duration excluded. No missing or ambiguous pitch/timing filled. Exact historical tuning, tempo, timbre and performance remain unknown.",
+  "clips": [
+    {
+      "path": "reports/transcription/audio/2026-12-11/bayle_del_chimo.wav",
+      "seconds": 7.949977324263038,
+      "peak": 0.46867320740030605,
+      "rms": 0.2798039787592573,
+      "sha256": "f8a187483a9748b61cd82b11bb97e6149a98cdeb43c38d144e22d84f499ce2cc",
+      "title": "Bayle del Chimo: primary bar2 and bar3 first note",
+      "input": "data/transcriptions/search_v1/E179a_passage01/events.json",
+      "input_sha256": "39385d3a54b9105361ba8c7a0d4dad7dfe805f5c76dbd682598689e3db91e2f2",
+      "event_ids": [
+        "E179a:violin:sourcebar02:e1",
+        "E179a:violin:sourcebar02:e2",
+        "E179a:violin:sourcebar02:e3",
+        "E179a:violin:sourcebar02:e4",
+        "E179a:violin:sourcebar03:e1"
+      ],
+      "pitches": [
+        "E5",
+        "E5",
+        "F#5",
+        "G5",
+        "F#5"
+      ],
+      "durations_quarters": [
+        "3/2",
+        "1/2",
+        "1",
+        "1",
+        "1"
+      ],
+      "validation": "All notes satisfy strict joint pitch/timing eligibility; WAV frames, rate, finite samples and nonclipping peak verified."
+    },
+    {
+      "path": "reports/transcription/audio/2026-12-11/tupamaro.wav",
+      "seconds": 6.3874829931972785,
+      "peak": 0.4686732060149694,
+      "rms": 0.26242026255439693,
+      "sha256": "1a7ed8bd0aae2f97b743931e5bbe710cc06abe890d5dbafe729bb081872de882",
+      "title": "El Tupamaro: violin m4\u20136 selected eight-note passage",
+      "input": "data/transcriptions/search_v1/E188/events.json",
+      "input_sha256": "51faeb0dd4b1973a2d5ccf4a5d30d75c6f95091e1dba69b113134e562e78ad36",
+      "event_ids": [
+        "E188:violin:m4:e4",
+        "E188:violin:m4:e5",
+        "E188:violin:m5:e1",
+        "E188:violin:m5:e2",
+        "E188:violin:m5:e3",
+        "E188:violin:m5:e4",
+        "E188:violin:m6:e1",
+        "E188:violin:m6:e2"
+      ],
+      "pitches": [
+        "F#5",
+        "E5",
+        "B5",
+        "G5",
+        "B5",
+        "G5",
+        "A5",
+        "F#5"
+      ],
+      "durations_quarters": [
+        "1/4",
+        "1",
+        "1/4",
+        "3/4",
+        "1/4",
+        "3/4",
+        "1/4",
+        "1/4"
+      ],
+      "validation": "All notes satisfy strict joint pitch/timing eligibility; WAV frames, rate, finite samples and nonclipping peak verified."
+    }
+  ],
+  "combined": {
+    "path": "reports/transcription/audio/2026-12-11/both_passages.wav",
+    "seconds": 15.337460317460318,
+    "peak": 0.46867320740030605,
+    "rms": 0.26317337910641436,
+    "sha256": "2ae91d9a2a8e10e0a32d1b09fdcd8a15faa8859d21ff664e2d06d4ec6a80c5b1"
+  }
+}
