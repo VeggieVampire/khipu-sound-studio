@@ -1,0 +1,4304 @@
+[
+  {
+    "event_id": "E188:violin:m1:e1",
+    "part": "violin",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.15,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m1:e2",
+    "part": "violin",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.30625,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "B4"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m1:e3",
+    "part": "violin",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.775,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m1:e4",
+    "part": "violin",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.93125,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "B4"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m2:e1",
+    "part": "violin",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 1.4,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m2:e2",
+    "part": "violin",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 1.55625,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m2:e3",
+    "part": "violin",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 1.7125,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m2:e4",
+    "part": "violin",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 1.86875,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m2:e5",
+    "part": "violin",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 2.025,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m3:e1",
+    "part": "violin",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 2.65,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m3:e2",
+    "part": "violin",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 2.80625,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "B4"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m3:e3",
+    "part": "violin",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 3.275,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m3:e4",
+    "part": "violin",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 3.43125,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "B4"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e1",
+    "part": "violin",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 3.9,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e2",
+    "part": "violin",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 4.05625,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e3",
+    "part": "violin",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 4.2125,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e4",
+    "part": "violin",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 4.36875,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m4:e5",
+    "part": "violin",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 4.525,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m5:e1",
+    "part": "violin",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.15,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "B5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m5:e2",
+    "part": "violin",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.30625,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m5:e3",
+    "part": "violin",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.775,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "B5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m5:e4",
+    "part": "violin",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.93125,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m6:e1",
+    "part": "violin",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 6.4,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m6:e2",
+    "part": "violin",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 6.55625,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m6:e3",
+    "part": "violin",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 6.7125,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m6:e4",
+    "part": "violin",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 6.86875,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m6:e5",
+    "part": "violin",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 7.025,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m7:e1",
+    "part": "violin",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 7.65,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m7:e2",
+    "part": "violin",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 7.80625,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m7:e3",
+    "part": "violin",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 8.275,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m7:e4",
+    "part": "violin",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 8.43125,
+    "duration_seconds": 0.46875,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "3/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e1",
+    "part": "violin",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 8.9,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e2",
+    "part": "violin",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 9.05625,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e3",
+    "part": "violin",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 9.2125,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e4",
+    "part": "violin",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 9.36875,
+    "duration_seconds": 0.15625,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/4",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m8:e5",
+    "part": "violin",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 9.525,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m9:e1",
+    "part": "violin",
+    "measure": 9,
+    "kind": "rest",
+    "onset_seconds": 10.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m9:e2",
+    "part": "violin",
+    "measure": 9,
+    "kind": "note",
+    "onset_seconds": 11.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m9:e3",
+    "part": "violin",
+    "measure": 9,
+    "kind": "note",
+    "onset_seconds": 11.4,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m9:e4",
+    "part": "violin",
+    "measure": 9,
+    "kind": "note",
+    "onset_seconds": 11.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m10:e1",
+    "part": "violin",
+    "measure": 10,
+    "kind": "chord",
+    "onset_seconds": 12.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m10:e2",
+    "part": "violin",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 12.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m10:e3",
+    "part": "violin",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 13.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m10:e4",
+    "part": "violin",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 13.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m11:e1",
+    "part": "violin",
+    "measure": 11,
+    "kind": "chord",
+    "onset_seconds": 13.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m11:e2",
+    "part": "violin",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 14.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m11:e3",
+    "part": "violin",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 15.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m11:e4",
+    "part": "violin",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 15.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m12:e1",
+    "part": "violin",
+    "measure": 12,
+    "kind": "chord",
+    "onset_seconds": 15.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m12:e2",
+    "part": "violin",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 16.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m12:e3",
+    "part": "violin",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 17.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m12:e4",
+    "part": "violin",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 17.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m13:e1",
+    "part": "violin",
+    "measure": 13,
+    "kind": "chord",
+    "onset_seconds": 17.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m13:e2",
+    "part": "violin",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 18.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m13:e3",
+    "part": "violin",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 18.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m13:e4",
+    "part": "violin",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 19.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m14:e1",
+    "part": "violin",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 19.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m14:e2",
+    "part": "violin",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 20.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m14:e3",
+    "part": "violin",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 20.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "C#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m14:e4",
+    "part": "violin",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 21.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m15:e1",
+    "part": "violin",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 21.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m15:e2",
+    "part": "violin",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m15:e3",
+    "part": "violin",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m15:e4",
+    "part": "violin",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m16:e1",
+    "part": "violin",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 23.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m16:e2",
+    "part": "violin",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m16:e3",
+    "part": "violin",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "C#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m16:e4",
+    "part": "violin",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m17:e1",
+    "part": "violin",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 25.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m17:e2",
+    "part": "violin",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m17:e3",
+    "part": "violin",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.4,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m17:e4",
+    "part": "violin",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m18:e1",
+    "part": "violin",
+    "measure": 18,
+    "kind": "chord",
+    "onset_seconds": 27.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m18:e2",
+    "part": "violin",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 27.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m18:e3",
+    "part": "violin",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m18:e4",
+    "part": "violin",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m19:e1",
+    "part": "violin",
+    "measure": 19,
+    "kind": "chord",
+    "onset_seconds": 28.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m19:e2",
+    "part": "violin",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 29.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m19:e3",
+    "part": "violin",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m19:e4",
+    "part": "violin",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m20:e1",
+    "part": "violin",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 30.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m20:e2",
+    "part": "violin",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 31.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m20:e3",
+    "part": "violin",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m20:e4",
+    "part": "violin",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e1",
+    "part": "violin",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 32.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m21:e2",
+    "part": "violin",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e3",
+    "part": "violin",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m21:e4",
+    "part": "violin",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 34.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e1",
+    "part": "violin",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 34.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m22:e2",
+    "part": "violin",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e3",
+    "part": "violin",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m22:e4",
+    "part": "violin",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 36.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e1",
+    "part": "violin",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 36.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m23:e2",
+    "part": "violin",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e3",
+    "part": "violin",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m23:e4",
+    "part": "violin",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e1",
+    "part": "violin",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 38.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m24:e2",
+    "part": "violin",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e3",
+    "part": "violin",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m24:e4",
+    "part": "violin",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e1",
+    "part": "violin",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 40.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m25:e2",
+    "part": "violin",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e3",
+    "part": "violin",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.4,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m25:e4",
+    "part": "violin",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e1",
+    "part": "violin",
+    "measure": 26,
+    "kind": "chord",
+    "onset_seconds": 42.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m26:e2",
+    "part": "violin",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 42.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e3",
+    "part": "violin",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m26:e4",
+    "part": "violin",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e1",
+    "part": "violin",
+    "measure": 27,
+    "kind": "chord",
+    "onset_seconds": 43.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m27:e2",
+    "part": "violin",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 44.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e3",
+    "part": "violin",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m27:e4",
+    "part": "violin",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e1",
+    "part": "violin",
+    "measure": 28,
+    "kind": "chord",
+    "onset_seconds": 45.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m28:e2",
+    "part": "violin",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 46.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e3",
+    "part": "violin",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m28:e4",
+    "part": "violin",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e1",
+    "part": "violin",
+    "measure": 29,
+    "kind": "chord",
+    "onset_seconds": 47.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "D4",
+      "B4",
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m29:e2",
+    "part": "violin",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e3",
+    "part": "violin",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m29:e4",
+    "part": "violin",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 49.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e1",
+    "part": "violin",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 49.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m30:e2",
+    "part": "violin",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e3",
+    "part": "violin",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m30:e4",
+    "part": "violin",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 51.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e1",
+    "part": "violin",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 51.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m31:e2",
+    "part": "violin",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e3",
+    "part": "violin",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m31:e4",
+    "part": "violin",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e1",
+    "part": "violin",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 53.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E4"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m32:e2",
+    "part": "violin",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e3",
+    "part": "violin",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m32:e4",
+    "part": "violin",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:violin:m33:e1",
+    "part": "violin",
+    "measure": 33,
+    "kind": "note",
+    "onset_seconds": 55.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:violin:m33:e2",
+    "part": "violin",
+    "measure": 33,
+    "kind": "rest",
+    "onset_seconds": 56.0875,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m17:e1",
+    "part": "voice",
+    "measure": 17,
+    "kind": "rest",
+    "onset_seconds": 25.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m17:e2",
+    "part": "voice",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m17:e3",
+    "part": "voice",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.4,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m17:e4",
+    "part": "voice",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 26.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e1",
+    "part": "voice",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 27.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m18:e2",
+    "part": "voice",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 27.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e3",
+    "part": "voice",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m18:e4",
+    "part": "voice",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e1",
+    "part": "voice",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 28.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m19:e2",
+    "part": "voice",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 29.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e3",
+    "part": "voice",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m19:e4",
+    "part": "voice",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e1",
+    "part": "voice",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 30.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m20:e2",
+    "part": "voice",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 31.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e3",
+    "part": "voice",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m20:e4",
+    "part": "voice",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e1",
+    "part": "voice",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 32.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m21:e2",
+    "part": "voice",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e3",
+    "part": "voice",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m21:e4",
+    "part": "voice",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 34.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e1",
+    "part": "voice",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 34.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m22:e2",
+    "part": "voice",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e3",
+    "part": "voice",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m22:e4",
+    "part": "voice",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 36.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e1",
+    "part": "voice",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 36.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m23:e2",
+    "part": "voice",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e3",
+    "part": "voice",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m23:e4",
+    "part": "voice",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e1",
+    "part": "voice",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 38.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m24:e2",
+    "part": "voice",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e3",
+    "part": "voice",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m24:e4",
+    "part": "voice",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e1",
+    "part": "voice",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 40.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m25:e2",
+    "part": "voice",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e3",
+    "part": "voice",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.4,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m25:e4",
+    "part": "voice",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 41.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e1",
+    "part": "voice",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 42.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m26:e2",
+    "part": "voice",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 42.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e3",
+    "part": "voice",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m26:e4",
+    "part": "voice",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e1",
+    "part": "voice",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 43.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m27:e2",
+    "part": "voice",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 44.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e3",
+    "part": "voice",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m27:e4",
+    "part": "voice",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e1",
+    "part": "voice",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 45.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m28:e2",
+    "part": "voice",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 46.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e3",
+    "part": "voice",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m28:e4",
+    "part": "voice",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e1",
+    "part": "voice",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 47.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m29:e2",
+    "part": "voice",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e3",
+    "part": "voice",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m29:e4",
+    "part": "voice",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 49.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e1",
+    "part": "voice",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 49.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m30:e2",
+    "part": "voice",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e3",
+    "part": "voice",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m30:e4",
+    "part": "voice",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 51.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e1",
+    "part": "voice",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 51.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m31:e2",
+    "part": "voice",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e3",
+    "part": "voice",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m31:e4",
+    "part": "voice",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#4"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e1",
+    "part": "voice",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 53.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E4"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m32:e2",
+    "part": "voice",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "A5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e3",
+    "part": "voice",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "G5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m32:e4",
+    "part": "voice",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "F#5"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:voice:m33:e1",
+    "part": "voice",
+    "measure": 33,
+    "kind": "note",
+    "onset_seconds": 55.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E5"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:voice:m33:e2",
+    "part": "voice",
+    "measure": 33,
+    "kind": "rest",
+    "onset_seconds": 56.0875,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m1:e1",
+    "part": "bass",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.15,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m1:e2",
+    "part": "bass",
+    "measure": 1,
+    "kind": "note",
+    "onset_seconds": 0.775,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m2:e1",
+    "part": "bass",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 1.4,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "B3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m2:e2",
+    "part": "bass",
+    "measure": 2,
+    "kind": "note",
+    "onset_seconds": 2.025,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m3:e1",
+    "part": "bass",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 2.65,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m3:e2",
+    "part": "bass",
+    "measure": 3,
+    "kind": "note",
+    "onset_seconds": 3.275,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m4:e1",
+    "part": "bass",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 3.9,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "B3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m4:e2",
+    "part": "bass",
+    "measure": 4,
+    "kind": "note",
+    "onset_seconds": 4.525,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m5:e1",
+    "part": "bass",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.15,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m5:e2",
+    "part": "bass",
+    "measure": 5,
+    "kind": "note",
+    "onset_seconds": 5.775,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m6:e1",
+    "part": "bass",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 6.4,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m6:e2",
+    "part": "bass",
+    "measure": 6,
+    "kind": "note",
+    "onset_seconds": 7.025,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m7:e1",
+    "part": "bass",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 7.65,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m7:e2",
+    "part": "bass",
+    "measure": 7,
+    "kind": "note",
+    "onset_seconds": 8.275,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m8:e1",
+    "part": "bass",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 8.9,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m8:e2",
+    "part": "bass",
+    "measure": 8,
+    "kind": "note",
+    "onset_seconds": 9.525,
+    "duration_seconds": 0.625,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m9:e1",
+    "part": "bass",
+    "measure": 9,
+    "kind": "rest",
+    "onset_seconds": 10.15,
+    "duration_seconds": 1.875,
+    "edition_pitches": [],
+    "edition_duration_quarters": "2",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m10:e1",
+    "part": "bass",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 12.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m10:e2",
+    "part": "bass",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 12.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m10:e3",
+    "part": "bass",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 13.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m10:e4",
+    "part": "bass",
+    "measure": 10,
+    "kind": "note",
+    "onset_seconds": 13.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m11:e1",
+    "part": "bass",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 13.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m11:e2",
+    "part": "bass",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 14.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m11:e3",
+    "part": "bass",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 15.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m11:e4",
+    "part": "bass",
+    "measure": 11,
+    "kind": "note",
+    "onset_seconds": 15.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e1",
+    "part": "bass",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 15.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m12:e2",
+    "part": "bass",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 16.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e3",
+    "part": "bass",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 17.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m12:e4",
+    "part": "bass",
+    "measure": 12,
+    "kind": "note",
+    "onset_seconds": 17.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e1",
+    "part": "bass",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 17.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m13:e2",
+    "part": "bass",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 18.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e3",
+    "part": "bass",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 18.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m13:e4",
+    "part": "bass",
+    "measure": 13,
+    "kind": "note",
+    "onset_seconds": 19.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e1",
+    "part": "bass",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 19.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m14:e2",
+    "part": "bass",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 20.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e3",
+    "part": "bass",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 20.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m14:e4",
+    "part": "bass",
+    "measure": 14,
+    "kind": "note",
+    "onset_seconds": 21.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e1",
+    "part": "bass",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 21.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m15:e2",
+    "part": "bass",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e3",
+    "part": "bass",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m15:e4",
+    "part": "bass",
+    "measure": 15,
+    "kind": "note",
+    "onset_seconds": 22.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e1",
+    "part": "bass",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 23.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m16:e2",
+    "part": "bass",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e3",
+    "part": "bass",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m16:e4",
+    "part": "bass",
+    "measure": 16,
+    "kind": "note",
+    "onset_seconds": 24.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m17:e1",
+    "part": "bass",
+    "measure": 17,
+    "kind": "note",
+    "onset_seconds": 25.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m17:e2",
+    "part": "bass",
+    "measure": 17,
+    "kind": "rest",
+    "onset_seconds": 26.0875,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m18:e1",
+    "part": "bass",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 27.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m18:e2",
+    "part": "bass",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 27.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m18:e3",
+    "part": "bass",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m18:e4",
+    "part": "bass",
+    "measure": 18,
+    "kind": "note",
+    "onset_seconds": 28.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e1",
+    "part": "bass",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 28.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m19:e2",
+    "part": "bass",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 29.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e3",
+    "part": "bass",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m19:e4",
+    "part": "bass",
+    "measure": 19,
+    "kind": "note",
+    "onset_seconds": 30.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e1",
+    "part": "bass",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 30.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m20:e2",
+    "part": "bass",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 31.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e3",
+    "part": "bass",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m20:e4",
+    "part": "bass",
+    "measure": 20,
+    "kind": "note",
+    "onset_seconds": 32.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e1",
+    "part": "bass",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 32.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m21:e2",
+    "part": "bass",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e3",
+    "part": "bass",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 33.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m21:e4",
+    "part": "bass",
+    "measure": 21,
+    "kind": "note",
+    "onset_seconds": 34.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e1",
+    "part": "bass",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 34.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m22:e2",
+    "part": "bass",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e3",
+    "part": "bass",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 35.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m22:e4",
+    "part": "bass",
+    "measure": 22,
+    "kind": "note",
+    "onset_seconds": 36.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e1",
+    "part": "bass",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 36.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m23:e2",
+    "part": "bass",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e3",
+    "part": "bass",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m23:e4",
+    "part": "bass",
+    "measure": 23,
+    "kind": "note",
+    "onset_seconds": 37.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e1",
+    "part": "bass",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 38.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m24:e2",
+    "part": "bass",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e3",
+    "part": "bass",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m24:e4",
+    "part": "bass",
+    "measure": 24,
+    "kind": "note",
+    "onset_seconds": 39.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m25:e1",
+    "part": "bass",
+    "measure": 25,
+    "kind": "note",
+    "onset_seconds": 40.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m25:e2",
+    "part": "bass",
+    "measure": 25,
+    "kind": "rest",
+    "onset_seconds": 41.0875,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m26:e1",
+    "part": "bass",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 42.025,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m26:e2",
+    "part": "bass",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 42.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m26:e3",
+    "part": "bass",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.275,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m26:e4",
+    "part": "bass",
+    "measure": 26,
+    "kind": "note",
+    "onset_seconds": 43.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e1",
+    "part": "bass",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 43.9,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m27:e2",
+    "part": "bass",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 44.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e3",
+    "part": "bass",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.15,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m27:e4",
+    "part": "bass",
+    "measure": 27,
+    "kind": "note",
+    "onset_seconds": 45.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e1",
+    "part": "bass",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 45.775,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "G3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m28:e2",
+    "part": "bass",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 46.7125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e3",
+    "part": "bass",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.025,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m28:e4",
+    "part": "bass",
+    "measure": 28,
+    "kind": "note",
+    "onset_seconds": 47.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "D3"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e1",
+    "part": "bass",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 47.65,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m29:e2",
+    "part": "bass",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.5875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e3",
+    "part": "bass",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 48.9,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m29:e4",
+    "part": "bass",
+    "measure": 29,
+    "kind": "note",
+    "onset_seconds": 49.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e1",
+    "part": "bass",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 49.525,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m30:e2",
+    "part": "bass",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.4625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e3",
+    "part": "bass",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 50.775,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m30:e4",
+    "part": "bass",
+    "measure": 30,
+    "kind": "note",
+    "onset_seconds": 51.0875,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e1",
+    "part": "bass",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 51.4,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m31:e2",
+    "part": "bass",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.3375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e3",
+    "part": "bass",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.65,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m31:e4",
+    "part": "bass",
+    "measure": 31,
+    "kind": "note",
+    "onset_seconds": 52.9625,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e1",
+    "part": "bass",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 53.275,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m32:e2",
+    "part": "bass",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.2125,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e3",
+    "part": "bass",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.525,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m32:e4",
+    "part": "bass",
+    "measure": 32,
+    "kind": "note",
+    "onset_seconds": 54.8375,
+    "duration_seconds": 0.3125,
+    "edition_pitches": [
+      "B2"
+    ],
+    "edition_duration_quarters": "1/3",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": false
+  },
+  {
+    "event_id": "E188:bass:m33:e1",
+    "part": "bass",
+    "measure": 33,
+    "kind": "note",
+    "onset_seconds": 55.15,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [
+      "E3"
+    ],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": true,
+    "strict_rhythm_eligible": true
+  },
+  {
+    "event_id": "E188:bass:m33:e2",
+    "part": "bass",
+    "measure": 33,
+    "kind": "rest",
+    "onset_seconds": 56.0875,
+    "duration_seconds": 0.9375,
+    "edition_pitches": [],
+    "edition_duration_quarters": "1",
+    "strict_pitch_eligible": false,
+    "strict_rhythm_eligible": true
+  }
+]
