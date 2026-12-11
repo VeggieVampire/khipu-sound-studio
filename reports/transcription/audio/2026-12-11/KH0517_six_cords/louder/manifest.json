@@ -1,0 +1,71 @@
+{
+  "process": "One constant gain per source file; peak normalized to95percent full scale. No compression, pitch, tempo or channel-balance change.",
+  "validation": "Scalar amplitude mapping checked within half an int16 quantization step; WAV frames/channels/rate checked; all loop blocks equal normalized source; zero clipped samples.",
+  "records": [
+    {
+      "source": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_one_after_another.wav",
+      "source_sha256": "f87918a08c0d5cca7c3817d635c87bce4cccfc1527daebac4aede3cfc44739d6",
+      "gain_factor": 2.4781983918477826,
+      "gain_db": 7.882721416393075,
+      "peak_before": 0.3833429975280007,
+      "peak_after": 0.9500106814783166,
+      "rms_before": 0.202910607427785,
+      "rms_after": 0.5028527366910864,
+      "cycles": 4,
+      "single_cycle": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/louder/six_cords_one_after_another_louder.wav",
+        "seconds": 18.67498866213152,
+        "sha256": "6df5a9a192176e64a4bc8dc6bad120f74bc71e5d669a3c2e0c743eec899cdd23"
+      },
+      "loop": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/louder/six_cords_one_after_another_looped_louder.wav",
+        "seconds": 74.69995464852607,
+        "sha256": "add73b551e9347b64754da77de81de77ff182d0ab7b25c2613deab3125958c38"
+      },
+      "clipped_samples": 0,
+      "timing_and_pitch_unchanged": true
+    },
+    {
+      "source": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_together.wav",
+      "source_sha256": "e89f6559751ded8a615011f9a3450144c8861530a1bb699c8aa1e5dd534571cb",
+      "gain_factor": 4.261863362541073,
+      "gain_db": 12.591990438086082,
+      "peak_before": 0.22290719321268349,
+      "peak_after": 0.9500106814783166,
+      "rms_before": 0.07874173913135811,
+      "rms_after": 0.33558651316086363,
+      "cycles": 24,
+      "single_cycle": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/louder/six_cords_together_louder.wav",
+        "seconds": 3.0249886621315194,
+        "sha256": "14abae1bd99e02157efe75a1afbe5f0eca16ca39f2da7eac3db6a5aeae38f228"
+      },
+      "loop": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/louder/six_cords_together_looped_louder.wav",
+        "seconds": 72.59972789115646,
+        "sha256": "5636292e133a4a766003daa0b06a091620248e973ab2b0511f1649bbb36d5593"
+      },
+      "clipped_samples": 0,
+      "timing_and_pitch_unchanged": true
+    },
+    {
+      "source": "reports/transcription/audio/2026-12-11/KH0517_six_cords/three_parent_child_pairs.wav",
+      "source_sha256": "61e8d3d28b975127ca04d59ea393ef14556f89551072c2caaa90cc7e95bbc0d8",
+      "gain_factor": 2.4781983918477826,
+      "gain_db": 7.882721416393075,
+      "peak_before": 0.3833429975280007,
+      "peak_after": 0.9500106814783166,
+      "rms_before": 0.20250444055802905,
+      "rms_after": 0.5018461746162934,
+      "cycles": 1,
+      "single_cycle": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/louder/three_parent_child_pairs_louder.wav",
+        "seconds": 9.37498866213152,
+        "sha256": "1f98c669c55e033f1fdbe9b9b041ade77abd1e8be24704f157d374ba7ed32967"
+      },
+      "loop": null,
+      "clipped_samples": 0,
+      "timing_and_pitch_unchanged": true
+    }
+  ]
+}
