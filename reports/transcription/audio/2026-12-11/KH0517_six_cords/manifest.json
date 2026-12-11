@@ -1,0 +1,565 @@
+{
+  "type": "Independent khipu audification scenario; no music score inputs",
+  "khipu": "KH0517",
+  "alias": "UR278",
+  "selection": "Six complete recorded subsidiary cords around p180\u2013p182; selected for measured coverage, not a song match.",
+  "cord_count": 6,
+  "knot_event_count": 24,
+  "whole_khipu": false,
+  "fixed_rules": {
+    "timing": "Physical gaps control relative onset spacing.",
+    "descending": "S to Z",
+    "ascending": "Z to S",
+    "repeat": "Unchanged knot twist repeats pitch."
+  },
+  "playback_assumptions": {
+    "starting_frequency_hz": 220,
+    "pitch_step_ratio": "9/8",
+    "seconds_per_cm": "9/20",
+    "final_note_hold_seconds": "3/5",
+    "starting_pitch_reset": "Each cord begins at220Hz. Chosen independently of any score.",
+    "color": "AB and W:AB use different synthetic timbres. Historical instrument identities unknown; no color-dependent pitch offsets.",
+    "holds": "Hold until next instruction, with short attack/release. Final hold is arbitrary.",
+    "sequence": "Cords follow listed catalog order with0.6second listening pauses, not encoded pauses.",
+    "simultaneous": "First knots aligned for audition; cross-cord synchronization unknown. Stereo panning is a listening aid.",
+    "parent_child_view": "Three recorded parent/child pairs played successively; parent left,child right. This is not a tested complementary decoding.",
+    "loops": 0
+  },
+  "song_alignment_used": false,
+  "song_pitches_used": false,
+  "song_timing_used": false,
+  "counts_used_as_pitch_magnitudes": false,
+  "records": [
+    {
+      "cord": "p180s1",
+      "parent": "p180",
+      "source_row": 182,
+      "color": "AB",
+      "sequence_id": "KH0517:p180s1:r0",
+      "source_event_ids": [
+        "p180s1:token0",
+        "p180s1:token1",
+        "p180s1:token2",
+        "p180s1:token3"
+      ],
+      "raw_tokens": [
+        "2L(1.5,S),2",
+        "2L(2.5,S),2",
+        "2L(3.5,S),2",
+        "2L(4.5,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "5/2",
+        "7/2",
+        "9/2"
+      ],
+      "twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "pitch_ranks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequencies_hz": [
+        220.0,
+        220.0,
+        220.0,
+        220.0
+      ],
+      "onsets_seconds": [
+        "0",
+        "9/20",
+        "9/10",
+        "27/20"
+      ],
+      "durations_seconds": [
+        "9/20",
+        "9/20",
+        "9/20",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "turn_counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "sequential_clip_start_seconds": 0.0,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p180s1.wav",
+        "seconds": 2.35,
+        "channels": 1,
+        "peak": 0.383348484483053,
+        "sha256": "28b5e59b4197e661d98cc1cc0a95d02b9374951151d7bed80e15a5b9c2cbebe6"
+      }
+    },
+    {
+      "cord": "p180s1s1",
+      "parent": "p180s1",
+      "source_row": 183,
+      "color": "AB",
+      "sequence_id": "KH0517:p180s1s1:r0",
+      "source_event_ids": [
+        "p180s1s1:token0",
+        "p180s1s1:token1",
+        "p180s1s1:token2",
+        "p180s1s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.0,Z),1",
+        "1E(2.0,Z),1",
+        "1E(3.0,Z),1",
+        "2L(4.0,S),2"
+      ],
+      "positions_cm": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "twists": [
+        "Z",
+        "Z",
+        "Z",
+        "S"
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "pitch_ranks": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "frequencies_hz": [
+        220.0,
+        220.0,
+        220.0,
+        247.5
+      ],
+      "onsets_seconds": [
+        "0",
+        "9/20",
+        "9/10",
+        "27/20"
+      ],
+      "durations_seconds": [
+        "9/20",
+        "9/20",
+        "9/20",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "E",
+        "E",
+        "E",
+        "L"
+      ],
+      "turn_counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "sequential_clip_start_seconds": 2.95,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p180s1s1.wav",
+        "seconds": 2.35,
+        "channels": 1,
+        "peak": 0.3833484927750307,
+        "sha256": "b5c2780b175ef13620e664d754ecdf6d4d32b1f3e57dd7c967401e31ddeae354"
+      }
+    },
+    {
+      "cord": "p181s1",
+      "parent": "p181",
+      "source_row": 185,
+      "color": "W:AB",
+      "sequence_id": "KH0517:p181s1:r0",
+      "source_event_ids": [
+        "p181s1:token0",
+        "p181s1:token1",
+        "p181s1:token2",
+        "p181s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "1E(3.0,Z),1",
+        "1E(4.0,Z),1",
+        "2L(5.5,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "3",
+        "4",
+        "11/2"
+      ],
+      "twists": [
+        "Z",
+        "Z",
+        "Z",
+        "S"
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "pitch_ranks": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "frequencies_hz": [
+        220.0,
+        220.0,
+        220.0,
+        247.5
+      ],
+      "onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "durations_seconds": [
+        "27/40",
+        "9/20",
+        "27/40",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "E",
+        "E",
+        "E",
+        "L"
+      ],
+      "turn_counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "sequential_clip_start_seconds": 5.9,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p181s1.wav",
+        "seconds": 2.8,
+        "channels": 1,
+        "peak": 0.342771182939573,
+        "sha256": "d330d3059e72d69aec2fdbb01e249ab0c81d90681d66094a7e43ad00eae0b4f1"
+      }
+    },
+    {
+      "cord": "p181s1s1",
+      "parent": "p181s1",
+      "source_row": 186,
+      "color": "AB",
+      "sequence_id": "KH0517:p181s1s1:r0",
+      "source_event_ids": [
+        "p181s1s1:token0",
+        "p181s1s1:token1",
+        "p181s1s1:token2",
+        "p181s1s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "4L(3.5,S),4",
+        "2L(5.0,S),2",
+        "2L(6.0,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "7/2",
+        "5",
+        "6"
+      ],
+      "twists": [
+        "Z",
+        "S",
+        "S",
+        "S"
+      ],
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "pitch_ranks": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "frequencies_hz": [
+        220.0,
+        247.5,
+        247.5,
+        247.5
+      ],
+      "onsets_seconds": [
+        "0",
+        "9/10",
+        "63/40",
+        "81/40"
+      ],
+      "durations_seconds": [
+        "9/10",
+        "27/40",
+        "9/20",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "E",
+        "L",
+        "L",
+        "L"
+      ],
+      "turn_counts": [
+        1,
+        4,
+        2,
+        2
+      ],
+      "sequential_clip_start_seconds": 9.3,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p181s1s1.wav",
+        "seconds": 3.0249886621315194,
+        "channels": 1,
+        "peak": 0.3833484927750307,
+        "sha256": "2b27214c0ed3ea325d3b6f8676154f02ab011dfd96e01797f9c59e113e835f70"
+      }
+    },
+    {
+      "cord": "p182s1",
+      "parent": "p182",
+      "source_row": 188,
+      "color": "W:AB",
+      "sequence_id": "KH0517:p182s1:r0",
+      "source_event_ids": [
+        "p182s1:token0",
+        "p182s1:token1",
+        "p182s1:token2",
+        "p182s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(3.0,Z),1",
+        "1E(4.5,Z),1",
+        "1E(5.5,Z),1",
+        "1E(7.0,Z),1"
+      ],
+      "positions_cm": [
+        "3",
+        "9/2",
+        "11/2",
+        "7"
+      ],
+      "twists": [
+        "Z",
+        "Z",
+        "Z",
+        "Z"
+      ],
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "pitch_ranks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequencies_hz": [
+        220.0,
+        220.0,
+        220.0,
+        220.0
+      ],
+      "onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "durations_seconds": [
+        "27/40",
+        "9/20",
+        "27/40",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "E",
+        "E",
+        "E",
+        "E"
+      ],
+      "turn_counts": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "sequential_clip_start_seconds": 12.92498866213152,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p182s1.wav",
+        "seconds": 2.8,
+        "channels": 1,
+        "peak": 0.342771182939573,
+        "sha256": "79f6274a461107687c39a25c2d270d6740ea15817317d91f9f339d371d02be13"
+      }
+    },
+    {
+      "cord": "p182s1s1",
+      "parent": "p182s1",
+      "source_row": 189,
+      "color": "AB",
+      "sequence_id": "KH0517:p182s1s1:r0",
+      "source_event_ids": [
+        "p182s1s1:token0",
+        "p182s1s1:token1",
+        "p182s1s1:token2",
+        "p182s1s1:token3"
+      ],
+      "raw_tokens": [
+        "2L(2.5,S),2",
+        "2L(3.5,S),2",
+        "2L(4.5,S),2",
+        "2L(5.5,S),2"
+      ],
+      "positions_cm": [
+        "5/2",
+        "7/2",
+        "9/2",
+        "11/2"
+      ],
+      "twists": [
+        "S",
+        "S",
+        "S",
+        "S"
+      ],
+      "direction": [
+        0,
+        0,
+        0
+      ],
+      "pitch_ranks": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "frequencies_hz": [
+        220.0,
+        220.0,
+        220.0,
+        220.0
+      ],
+      "onsets_seconds": [
+        "0",
+        "9/20",
+        "9/10",
+        "27/20"
+      ],
+      "durations_seconds": [
+        "9/20",
+        "9/20",
+        "9/20",
+        "3/5"
+      ],
+      "complete_recorded_cord": true,
+      "notes": null,
+      "knot_types": [
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "turn_counts": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "sequential_clip_start_seconds": 16.32498866213152,
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/p182s1s1.wav",
+        "seconds": 2.35,
+        "channels": 1,
+        "peak": 0.383348484483053,
+        "sha256": "28b5e59b4197e661d98cc1cc0a95d02b9374951151d7bed80e15a5b9c2cbebe6"
+      }
+    }
+  ],
+  "outputs": {
+    "sequential": {
+      "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_one_after_another.wav",
+      "seconds": 18.67498866213152,
+      "channels": 1,
+      "peak": 0.3833484927750307,
+      "sha256": "f87918a08c0d5cca7c3817d635c87bce4cccfc1527daebac4aede3cfc44739d6"
+    },
+    "together": {
+      "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/six_cords_together.wav",
+      "seconds": 3.0249886621315194,
+      "channels": 2,
+      "peak": 0.22291926585685595,
+      "sha256": "e89f6559751ded8a615011f9a3450144c8861530a1bb699c8aa1e5dd534571cb"
+    },
+    "pairs": {
+      "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/three_parent_child_pairs.wav",
+      "seconds": 9.37498866213152,
+      "channels": 2,
+      "peak": 0.3833484927750307,
+      "sha256": "61e8d3d28b975127ca04d59ea393ef14556f89551072c2caaa90cc7e95bbc0d8"
+    }
+  },
+  "inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/raw/fieldguide/KH0517.xlsx",
+      "sha256": "71896cdf07aa59f38144efe31a1ecb01eaea70ac9761a083cb64aeff2e03d8b8"
+    }
+  ],
+  "validation": "All24 raw knot records matched sequence tokens/coordinates; complete cords/no missing S/Z; fixed signs and constant physical time scale checked; no clipping/NaNs and WAV frames/rate/channels checked.",
+  "limitation": "This makes the rules audible. Starting pitch, interval size, absolute speed, timbre and cross-cord scheduling are unverified playback assumptions."
+}
