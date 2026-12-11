@@ -21,7 +21,8 @@ export function layoutKhipu(cords,{rowStep=225,pixelsPerCm=null}={}){
  roots.forEach(id=>place(id,0));for(const c of records)if(!visited.has(c.id))place(c.id,0);
  return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*rowStep+100,...nodes.map(n=>n.y+rowStep+40))};
 }
-export function knotSymbol(n,x,y,color='#6c4a32'){
+export function knotSymbol(n,x,y,color='#6c4a32',showCount=false){
+ if(showCount){const value=Number(n.count_or_turns),known=n.count_or_turns!==null&&n.count_or_turns!==''&&Number.isFinite(value)&&value>0,label=known?String(value):'?',kind=n.type==='L'?'turns':'count';return knotSymbol(n,x,y,color)+`<text class="knot-count" data-knot-count="${known?value:''}" x="${x+11}" y="${y+3}" font-size="10" font-weight="600" fill="#324d3d" stroke="#fffdf7" stroke-width="3" paint-order="stroke" pointer-events="none"><title>Recorded ${kind}: ${label}${!n.eligible?' · uncertain source entry':''}</title>${label}</text>`;}
  const base=`fill="${color}" stroke="#392e24" stroke-width="1"`;
  if(!n.eligible)return `<path d="M${x},${y-7}l7,7l-7,7l-7,-7z" fill="#fff9ef" stroke="#a23f32" stroke-width="2"/>`;
  if(n.type==='E')return `<path d="M${x},${y}c-11,-12 -11,12 0,0c11,-12 11,12 0,0" fill="none" stroke="${color}" stroke-width="4"/>`;

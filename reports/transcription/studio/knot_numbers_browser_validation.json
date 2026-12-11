@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "KH0275": {
+    "p7": [
+      2,
+      2,
+      3
+    ],
+    "p7s1": [
+      1
+    ],
+    "p34_uncertain": [
+      2,
+      1
+    ]
+  },
+  "timeline_label_count": 10,
+  "p7s1_time_seconds": 8.2,
+  "visual_labels_verified": true,
+  "knot_positions_unchanged": true
+}
