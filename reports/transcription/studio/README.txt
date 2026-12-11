@@ -199,3 +199,6 @@ heights remain schematic. The visual scale is a browser view preference,
 independent of musical timing, and is remembered separately.
 KH0275/p75 was checked at two visual scales: its32cm length and knot depths
 5.5cm/10cm remain exact. Enlarged knot symbols are centered at those depths.
+
+Parent/child clarity (2026-12-11)
+Each cord now occupies a separate horizontal slot. Arrows branch sideways from a parent to its child. A single source Position group is used only when its child count matches the recorded children and its depth is within the parent length; ambiguous or missing depths remain schematic. KH0275 p7 -> p7s1 is recorded at 15.5 cm from p7’s top. The child remains 12 cm long with its figure-eight knot 2.5 cm from its own top. Cord/knot scale and audio rules are unchanged.

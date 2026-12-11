@@ -8,5 +8,9 @@
   "known_KH0517_family_connected": true,
   "knot_type_symbols_distinct": true,
   "thirty_simultaneous_cords_compile": true,
-  "source_unchanged": true
+  "source_unchanged": true,
+  "no_self_edges": true,
+  "child_branches_sideways": true,
+  "unambiguous_attachment_depths_preserved": true,
+  "KH0275_p7_child_attachment_cm": 15.5
 }

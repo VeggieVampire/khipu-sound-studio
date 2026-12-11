@@ -1,19 +1,25 @@
-// Topology only: never infer physical attachment heights from cord names.
-export function layoutKhipu(cords,{rowStep=225}={}){
+// Exact attachment depths are used only where the parent Position field is unambiguous.
+export function attachmentDepthCm(parent,childCount){
+ const raw=String(parent.raw?.Position??'').replace(/\s/g,''),m=raw.match(/^\((\d+):(\d*\.?\d+)\)$/);
+ if(!m||Number(m[1])!==childCount||childCount<1)return null;
+ const depth=Number(m[2]);if(!Number.isFinite(depth)||depth<0||(Number.isFinite(parent.length_cm)&&depth>parent.length_cm))return null;
+ return depth;
+}
+export function layoutKhipu(cords,{rowStep=225,pixelsPerCm=null}={}){
  const counts=new Map();cords.forEach(c=>counts.set(c.id,(counts.get(c.id)||0)+1));
  const records=cords.map((c,i)=>({id:counts.get(c.id)>1?c.id+'#row'+(c.source_row??i):c.id,cordId:c.id,sourceIndex:i,ambiguous:counts.get(c.id)>1,parent:c.parent}));
  const byId=new Map(records.map(c=>[c.id,c])),children=new Map(records.map(c=>[c.id,[]])),roots=[];
  for(const c of records){if(c.parent!==c.id&&counts.get(c.parent)===1&&byId.has(c.parent))children.get(c.parent).push(c.id);else roots.push(c.id);}
-
  const visited=new Set(),nodes=[],edges=[];let slot=0,maxDepth=0;
- function place(id,depth,parent=null){
-  if(visited.has(id))return null;visited.add(id);maxDepth=Math.max(maxDepth,depth);
-  const descendants=children.get(id).map(child=>place(child,depth+1,id)).filter(Boolean);
-  const x=descendants.length?(descendants[0].x+descendants.at(-1).x)/2:70+slot++*82;
-  const node={id,cordId:byId.get(id).cordId,sourceIndex:byId.get(id).sourceIndex,ambiguous:byId.get(id).ambiguous,x,y:80+depth*rowStep,depth,parent};nodes.push(node);if(parent)edges.push({parent,child:id});return node;
+ function place(id,depth,parent=null,y=80,attachment=null){
+  if(visited.has(id))return;visited.add(id);maxDepth=Math.max(maxDepth,depth);
+  const record=byId.get(id),x=70+slot++*82,node={...record,x,y,depth,parent,attachmentDepthCm:attachment};nodes.push(node);
+  if(parent)edges.push({parent,child:id,attachmentDepthCm:attachment});
+  const kids=children.get(id),at=attachmentDepthCm(cords[record.sourceIndex],kids.length);
+  for(const child of kids)place(child,depth+1,id,at!==null&&pixelsPerCm!==null?y+at*pixelsPerCm:y+rowStep,at);
  }
  roots.forEach(id=>place(id,0));for(const c of records)if(!visited.has(c.id))place(c.id,0);
- return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*rowStep+100)};
+ return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*rowStep+100,...nodes.map(n=>n.y+rowStep+40))};
 }
 export function knotSymbol(n,x,y,color='#6c4a32'){
  const base=`fill="${color}" stroke="#392e24" stroke-width="1"`;
