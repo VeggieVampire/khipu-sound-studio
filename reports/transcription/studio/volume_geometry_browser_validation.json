@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "volume_checks": {
+    "mixed_KH0517_volumes_percent": [
+      56,
+      140,
+      35
+    ],
+    "live_playback": "12events,3.475seconds",
+    "map_compose_values_synchronized": true,
+    "levels_persist_after_reload": true,
+    "KH0275_p75_map_level_percent": 75,
+    "up_arrow_increases_volume": true
+  },
+  "geometry_checks": {
+    "khipu": "KH0275",
+    "cord": "p75",
+    "source_length_cm": 32,
+    "source_knot_depths_cm": [
+      5.5,
+      10
+    ],
+    "at_visual_scale_1": {
+      "pixels_per_cm": 6,
+      "cord_line_pixels": 192,
+      "recovered_knot_depths_cm": [
+        5.5,
+        10
+      ]
+    },
+    "at_visual_scale_1_25": {
+      "pixels_per_cm": 7.5,
+      "recovered_knot_depths_cm": [
+        5.5,
+        10
+      ]
+    },
+    "visual_scale_control_retained": true
+  },
+  "app_console_errors": [],
+  "raw_data_unchanged": true
+}

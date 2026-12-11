@@ -32,7 +32,7 @@ export function compile(k,settings){
    if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
    const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
    events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
-    position:c.knots[i].position_cm,time:when,mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:1});
+    position:c.knots[i].position_cm,time:when,mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:Math.max(0,Math.min(2,typeof t.volume==='number'&&Number.isFinite(t.volume)?t.volume:1))});
   }
   tracks.push({cord:c.id,color:c.color,mode,times});
  }
@@ -72,19 +72,21 @@ export function tonalVoice(voice,frequency,duration,seed='wind'){
  return sample;
 }
 export function render(plan,samples){
- const mix=new Float64Array(plan.frames);
+ // A fixed unity-level reference preserves balance instead of normalizing quiet cords back up.
+ const mix=new Float64Array(plan.frames),reference=new Float64Array(plan.frames);
  for(const e of plan.events){
-  let sample;
-  const pitched=(e.mode||plan.mode)==='twist';
+  let sample;const pitched=(e.mode||plan.mode)==='twist';
   if(pitched||TONAL_VOICES.includes(e.instrument))sample=tonalVoice(e.instrument,pitched?e.frequency:220,e.duration,e.id);
   else sample=samples[e.instrument]||samples.click;
-  for(let i=0;i<sample.length;i++)mix[(e.frame+i)%plan.frames]+=sample[i];
+  const level=e.gain??1;
+  for(let i=0;i<sample.length;i++){const frame=(e.frame+i)%plan.frames;reference[frame]+=sample[i];mix[frame]+=sample[i]*level;}
  }
- let peak=0;for(const v of mix)peak=Math.max(peak,Math.abs(v));if(!peak)throw Error('There are no audible events in this selection.');
- let after=0;for(let i=0;i<mix.length;i++){mix[i]=Math.tanh(mix[i]*3/peak);after=Math.max(after,Math.abs(mix[i]));}
- const gain=.95/after;for(let i=0;i<mix.length;i++)mix[i]*=gain;
+ let peak=0;for(const v of reference)peak=Math.max(peak,Math.abs(v));if(!peak)throw Error('There are no audible events in this selection.');
+ let after=0;for(const v of reference)after=Math.max(after,Math.abs(Math.tanh(v*3/peak)));
+ const gain=.95/after;for(let i=0;i<mix.length;i++)mix[i]=Math.tanh(mix[i]*3/peak)*gain;
  return mix;
 }
+
 export function wav(samples){
  const b=new ArrayBuffer(44+samples.length*2),v=new DataView(b);const text=(at,s)=>[...s].forEach((c,i)=>v.setUint8(at+i,c.charCodeAt(0)));
  text(0,'RIFF');v.setUint32(4,b.byteLength-8,true);text(8,'WAVE');text(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);text(36,'data');v.setUint32(40,samples.length*2,true);

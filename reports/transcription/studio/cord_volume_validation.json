@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "lowering_one_cord_reduces_its_level": true,
+  "other_cord_level_unchanged": true,
+  "all_zero_is_silence": true,
+  "boost_is_bounded": true,
+  "default_is_100_percent": true,
+  "source_frames_unchanged": true
+}

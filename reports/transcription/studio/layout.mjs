@@ -1,5 +1,5 @@
 // Topology only: never infer physical attachment heights from cord names.
-export function layoutKhipu(cords){
+export function layoutKhipu(cords,{rowStep=225}={}){
  const counts=new Map();cords.forEach(c=>counts.set(c.id,(counts.get(c.id)||0)+1));
  const records=cords.map((c,i)=>({id:counts.get(c.id)>1?c.id+'#row'+(c.source_row??i):c.id,cordId:c.id,sourceIndex:i,ambiguous:counts.get(c.id)>1,parent:c.parent}));
  const byId=new Map(records.map(c=>[c.id,c])),children=new Map(records.map(c=>[c.id,[]])),roots=[];
@@ -10,10 +10,10 @@ export function layoutKhipu(cords){
   if(visited.has(id))return null;visited.add(id);maxDepth=Math.max(maxDepth,depth);
   const descendants=children.get(id).map(child=>place(child,depth+1,id)).filter(Boolean);
   const x=descendants.length?(descendants[0].x+descendants.at(-1).x)/2:70+slot++*82;
-  const node={id,cordId:byId.get(id).cordId,sourceIndex:byId.get(id).sourceIndex,ambiguous:byId.get(id).ambiguous,x,y:80+depth*225,depth,parent};nodes.push(node);if(parent)edges.push({parent,child:id});return node;
+  const node={id,cordId:byId.get(id).cordId,sourceIndex:byId.get(id).sourceIndex,ambiguous:byId.get(id).ambiguous,x,y:80+depth*rowStep,depth,parent};nodes.push(node);if(parent)edges.push({parent,child:id});return node;
  }
  roots.forEach(id=>place(id,0));for(const c of records)if(!visited.has(c.id))place(c.id,0);
- return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*225+100)};
+ return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*rowStep+100)};
 }
 export function knotSymbol(n,x,y,color='#6c4a32'){
  const base=`fill="${color}" stroke="#392e24" stroke-width="1"`;

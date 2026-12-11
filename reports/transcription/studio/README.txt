@@ -177,3 +177,25 @@ reading is inferred. Existing event-relative sustain/release choices apply.
 Knot spacing, start offsets, raw source values and drum samples are unchanged.
 Instrument choices persist in saved setups, JSON exports and restored drafts.
 Wind synthesis is identified as wind-voice/1.0 in exported setups.
+
+Cord volume and measured geometry
+----------------------------------
+Each cord now has a0–200percent level.100percent preserves the original
+recipe;0percent is silent. Compose uses a separate vertical volume fader
+(up=louder) beside the vertical offset fader (down=later). Whole khipu
+offers numeric volume controls on its selected-cord cards. Changes work
+during playback, sync between views, and persist in setups/exports/drafts.
+The unity-level reference used for mastering stays fixed during level
+changes, so lowering a cord is not canceled by automatic peak boosting.
+All25 original100percent drum reference cycles remain PCM-identical.
+
+Cord visual scale is retained and scales both length and knot position.
+At1x and100percent zoom, one recorded centimeter equals6display pixels.
+Every knot is located at cord_origin + recorded_position_cm * pixels_per_cm.
+Cord ends use recorded_length_cm * the same scale. Labels retain original
+centimeters; missing lengths stay unknown. Cards now end below their own
+measured contents rather than a large uniform empty rectangle. Connection
+heights remain schematic. The visual scale is a browser view preference,
+independent of musical timing, and is remembered separately.
+KH0275/p75 was checked at two visual scales: its32cm length and knot depths
+5.5cm/10cm remain exact. Enlarged knot symbols are centered at those depths.
