@@ -1,0 +1,262 @@
+{
+  "source": "https://khipufieldguide.com/sketchbook/brezine_colors.html",
+  "colors": {
+    "W": {
+      "hex": "#f4f4f4",
+      "name": "White"
+    },
+    "PK": {
+      "hex": "#ee9086",
+      "name": "Unknown Urton Color"
+    },
+    "RM": {
+      "hex": "#ab343a",
+      "name": "Moderate Red"
+    },
+    "VR": {
+      "hex": "#4f0014",
+      "name": "Vivid Deep Red"
+    },
+    "SR": {
+      "hex": "#bf2233",
+      "name": "Strong Red"
+    },
+    "0R": {
+      "hex": "#c34d0a",
+      "name": "Deep Orange"
+    },
+    "R": {
+      "hex": "#9b2f1f",
+      "name": "Dark Reddish Orange"
+    },
+    "R0": {
+      "hex": "#b85d43",
+      "name": "Gray Reddish Orange"
+    },
+    "SB": {
+      "hex": "#b15124",
+      "name": "Brownish Orange"
+    },
+    "YY": {
+      "hex": "#ffdb8b",
+      "name": "Pale Yellow"
+    },
+    "0Y": {
+      "hex": "#c37629",
+      "name": "Dark Orange Yellow"
+    },
+    "SY": {
+      "hex": "#e59e1f",
+      "name": "Strong Yellow"
+    },
+    "PG": {
+      "hex": "#8d917a",
+      "name": "Pale Green"
+    },
+    "GG": {
+      "hex": "#575e4e",
+      "name": "Grayish Green"
+    },
+    "0D": {
+      "hex": "#27261a",
+      "name": "Dark Grayish Olive Green"
+    },
+    "DG": {
+      "hex": "#232c16",
+      "name": "Dark Olive Green"
+    },
+    "GR": {
+      "hex": "#49423d",
+      "name": "Dark Green"
+    },
+    "VG": {
+      "hex": "#16251c",
+      "name": "Vivid Dark Green"
+    },
+    "YG": {
+      "hex": "#313830",
+      "name": "Dark Grayish Green"
+    },
+    "BL": {
+      "hex": "#919192",
+      "name": "Pale Blue"
+    },
+    "BG": {
+      "hex": "#4a545c",
+      "name": "Grayish Blue"
+    },
+    "LC": {
+      "hex": "#2c3337",
+      "name": "Dark Grayish Blue"
+    },
+    "GL": {
+      "hex": "#30626b",
+      "name": "Moderate Greenish Blue"
+    },
+    "TG": {
+      "hex": "#013a33",
+      "name": "Dark Bluish Green"
+    },
+    "PB": {
+      "hex": "#002f55",
+      "name": "Deep Blue"
+    },
+    "VB": {
+      "hex": "#022027",
+      "name": "Vivid Dark Greenish Blue"
+    },
+    "AB": {
+      "hex": "#a86540",
+      "name": "Light Brown"
+    },
+    "0B": {
+      "hex": "#64400f",
+      "name": "Moderate Olive Brown"
+    },
+    "BB": {
+      "hex": "#3f2512",
+      "name": "Dark Yellowish Brown"
+    },
+    "BY": {
+      "hex": "#b48764",
+      "name": "Light Grayish Yellowish Brown"
+    },
+    "B": {
+      "hex": "#7d512d",
+      "name": "Moderate Yellowish Brown"
+    },
+    "BD": {
+      "hex": "#3d2b1f",
+      "name": "Dark Grayish Yellowish Brown"
+    },
+    "GB": {
+      "hex": "#966a57",
+      "name": "Light Grayish Reddish Brown"
+    },
+    "BS": {
+      "hex": "#753313",
+      "name": "Strong Brown"
+    },
+    "CB": {
+      "hex": "#32221a",
+      "name": "Dark Grayish Brown"
+    },
+    "RL": {
+      "hex": "#aa6651",
+      "name": "Light Reddish Brown"
+    },
+    "EB": {
+      "hex": "#785840",
+      "name": "Grayish Yellowish Brown"
+    },
+    "DB": {
+      "hex": "#4d220e",
+      "name": "Deep Brown"
+    },
+    "YB": {
+      "hex": "#bb8b54",
+      "name": "Light Yellowish Brown"
+    },
+    "FR": {
+      "hex": "#7f180d",
+      "name": "Strong Reddish Brown"
+    },
+    "HB": {
+      "hex": "#5a3d30",
+      "name": "Grayish Brown"
+    },
+    "LB": {
+      "hex": "#593315",
+      "name": "Deep Yellowish Brown"
+    },
+    "KB": {
+      "hex": "#38170c",
+      "name": "Dark Brown"
+    },
+    "MB": {
+      "hex": "#673923",
+      "name": "Moderate Brown"
+    },
+    "PR": {
+      "hex": "#490005",
+      "name": "Deep Reddish Brown"
+    },
+    "NB": {
+      "hex": "#95500c",
+      "name": "Strong Yellowish Brown"
+    },
+    "RD": {
+      "hex": "#5e3830",
+      "name": "Grayish Reddish Brown"
+    },
+    "RB": {
+      "hex": "#712f26",
+      "name": "Moderate Reddish Brown"
+    },
+    "0G": {
+      "hex": "#8b734b",
+      "name": "Light Grayish Olive"
+    },
+    "G": {
+      "hex": "#48442d",
+      "name": "Grayish Olive Green"
+    },
+    "0L": {
+      "hex": "#2b2517",
+      "name": "Dark Grayish Olive"
+    },
+    "G0": {
+      "hex": "#52442c",
+      "name": "Grayish Olive"
+    },
+    "D0": {
+      "hex": "#362c12",
+      "name": "Dark Olive"
+    },
+    "LG": {
+      "hex": "#baaf96",
+      "name": "Light Greenish Gray"
+    },
+    "LA": {
+      "hex": "#7d746d",
+      "name": "Bluish Gray"
+    },
+    "GA": {
+      "hex": "#503d33",
+      "name": "Brownish Gray"
+    },
+    "MG": {
+      "hex": "#817066",
+      "name": "Medium Gray"
+    },
+    "GY": {
+      "hex": "#4d4234",
+      "name": "Olive Gray"
+    },
+    "RG": {
+      "hex": "#7a7666",
+      "name": "Greenish Gray"
+    },
+    "KG": {
+      "hex": "#45433b",
+      "name": "Dark Greenish Gray"
+    },
+    "LD": {
+      "hex": "#464544",
+      "name": "Dark Bluish Gray"
+    },
+    "0K": {
+      "hex": "#121910",
+      "name": "Olive Black"
+    },
+    "FB": {
+      "hex": "#140f0b",
+      "name": "Brownish Black"
+    },
+    "LK": {
+      "hex": "#131313",
+      "name": "Black"
+    }
+  },
+  "interpretation": "Chart RGB values; mixed constructions are schematic component patterns,not photographs."
+}

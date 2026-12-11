@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "catalog_objects": 677,
+  "source_records": 61441,
+  "recorded_parent_links": 17368,
+  "duplicate_name_records_preserved": 4,
+  "browser": "ChatGPT in-app browser",
+  "browser_checks": {
+    "KH0517_cards": 322,
+    "KH0517_parent_links": 24,
+    "parent_child_edge": "p181s1 → p181s1s1",
+    "selected_cords": [
+      "p181s1",
+      "p181s1s1",
+      "p182s1",
+      "p182s1s1"
+    ],
+    "events": 16,
+    "playback": "Playing",
+    "cycle_seconds": 3.025,
+    "knot_legend": [
+      "E figure-eight",
+      "L long/turns",
+      "S single",
+      "unresolved group"
+    ],
+    "source_lengths": {
+      "p181": 57,
+      "p181s1": 34
+    },
+    "shared_scale_pixels_per_cm": 2.0163934426229506,
+    "p181s1_line_pixels": 68.55737704918033,
+    "fit_and_focus_controls": true,
+    "app_console_errors": []
+  },
+  "source_colors": {
+    "url": "https://khipufieldguide.com/sketchbook/brezine_colors.html",
+    "archived_html_sha256": "db311b29efad5a4f11b5c6f49a15df31dfc967687fe0baf08cf0ea4a8cf38820",
+    "codes": 64
+  },
+  "limits": "No fixed cord-count limit; source eligibility and duration constraints remain unchanged. No grouping,duplicate IDs or missing timings are guessed into audio.",
+  "geometry": "Parent links are topology only. Connection heights/card layout schematic. Recorded cord lengths and knot positions use one cm scale; knot glyph sizes enlarged for legibility."
+}

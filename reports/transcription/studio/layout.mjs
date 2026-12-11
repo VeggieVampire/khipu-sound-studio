@@ -1,0 +1,25 @@
+// Topology only: never infer physical attachment heights from cord names.
+export function layoutKhipu(cords){
+ const counts=new Map();cords.forEach(c=>counts.set(c.id,(counts.get(c.id)||0)+1));
+ const records=cords.map((c,i)=>({id:counts.get(c.id)>1?c.id+'#row'+(c.source_row??i):c.id,cordId:c.id,sourceIndex:i,ambiguous:counts.get(c.id)>1,parent:c.parent}));
+ const byId=new Map(records.map(c=>[c.id,c])),children=new Map(records.map(c=>[c.id,[]])),roots=[];
+ for(const c of records){if(c.parent!==c.id&&counts.get(c.parent)===1&&byId.has(c.parent))children.get(c.parent).push(c.id);else roots.push(c.id);}
+
+ const visited=new Set(),nodes=[],edges=[];let slot=0,maxDepth=0;
+ function place(id,depth,parent=null){
+  if(visited.has(id))return null;visited.add(id);maxDepth=Math.max(maxDepth,depth);
+  const descendants=children.get(id).map(child=>place(child,depth+1,id)).filter(Boolean);
+  const x=descendants.length?(descendants[0].x+descendants.at(-1).x)/2:70+slot++*82;
+  const node={id,cordId:byId.get(id).cordId,sourceIndex:byId.get(id).sourceIndex,ambiguous:byId.get(id).ambiguous,x,y:80+depth*225,depth,parent};nodes.push(node);if(parent)edges.push({parent,child:id});return node;
+ }
+ roots.forEach(id=>place(id,0));for(const c of records)if(!visited.has(c.id))place(c.id,0);
+ return {nodes,edges,width:Math.max(700,slot*82+70),height:Math.max(330,(maxDepth+1)*225+100)};
+}
+export function knotSymbol(n,x,y,color='#6c4a32'){
+ const base=`fill="${color}" stroke="#392e24" stroke-width="1"`;
+ if(!n.eligible)return `<path d="M${x},${y-7}l7,7l-7,7l-7,-7z" fill="#fff9ef" stroke="#a23f32" stroke-width="2"/>`;
+ if(n.type==='E')return `<path d="M${x},${y}c-11,-12 -11,12 0,0c11,-12 11,12 0,0" fill="none" stroke="${color}" stroke-width="4"/>`;
+ if(n.type==='L'){const turns=Math.max(2,Math.min(9,Number(n.count_or_turns)||2));return Array.from({length:turns},(_,i)=>`<rect x="${x-6}" y="${y+(i-(turns-1)/2)*3-1}" width="12" height="2.6" rx="1" ${base}/>`).join('');}
+ if(n.type==='S')return `<circle cx="${x}" cy="${y}" r="5" ${base}/>`;
+ return `<rect x="${x-5}" y="${y-5}" width="10" height="10" ${base}/>`;
+}

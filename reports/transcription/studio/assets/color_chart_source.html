@@ -1,0 +1,102 @@
+<!--
+#################################
+# MIT License
+# ###############################
+# Copyright (c) 2020 Ashok Khosla
+
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+-->
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Khipu Field Guide - Brezine Color Chart</title>
+<link rel="icon" href="https://www.khipufieldguide.com/images/khipu_field_guide_logo.jpg">
+<link rel = "stylesheet" type = "text/css" href = "https://www.khipufieldguide.com/css/tufte_fonts.css">
+<style>
+
+.search_table {
+  padding-right: 50px;
+  padding-bottom: 50px;
+}
+table {
+  font-family: 'et-book', 'Gill Sans', 'Tahoma', 'Verdana', 'Lucida Grande', 'Helvetica', 'Arial', sans-serif;
+  font-size: 12pt;
+  background-color: #fffff8;
+  background: #fffff8;
+  width: 100%;
+  border: 1px solid #000;
+}
+th {
+  height:40px;
+  font-size: 14pt;
+  background-color: #444444;
+  color: white;
+}
+th.khipu_name {
+  width: 6%
+}
+th.original_name {
+  width: 6%
+}
+th.khipu_image {
+  width: 4%
+}
+th.museum_name {
+  width: 26%;
+}
+th.museum_num {
+  width: 12%;
+}
+th.region {
+  width: 12%;
+}
+th.provenance {
+  width: 13%;
+}
+th.num_cords {
+  width: 7%;
+}
+th.num_colors {
+  width: 7%;
+}
+th.benford_match {
+  width: 7%;
+}
+tr:nth-child(even) {background-color: #f2f2f2;}
+
+body {
+  font-family: 'et-book', 'Gill Sans', 'Tahoma', 'Verdana', 'Lucida Grande', 'Helvetica', 'Arial', sans-serif;
+  color: #000000;
+  font-size: 12pt;
+  background-color: #fffff8;
+  background: #fffff8;
+}
+</style>
+<script src="./js/sorttable.js"></script>
+</head>
+
+<body>
+  <div style="position:absolute; left:50px; top:18px;"><a href="https://www.khipufieldguide.com/index.html"><img style="width:128px; float: left;" src="https://www.khipufieldguide.com/images/khipu_field_guide_logo.jpg"/></a></div>
+  <div style="position:absolute; left:200px; top:8px;   font-weight: bold; font-size: 36pt;">Brezine Color Chart</div>
+  <div style="position:absolute; left:200px; top:90px;  font-size: 12pt;">Ascher cord colors by Color Hue and Grey-scale Intensity</div>
+  <div style="position:absolute; left:50px; top:180px;" class="search_table">
+	  <table><tr><th style="min-height:60px;width:200px;">Color Class</th><th style="min-height:60px;width:200px;">Intensity 1</th><th style="min-height:60px;width:200px;">Intensity 2</th><th style="min-height:60px;width:200px;">Intensity 3</th><th style="min-height:60px;width:200px;">Intensity 4</th><th style="min-height:60px;width:200px;">Intensity 5</th></tr><tr style="height:50px"><td class="color_category" rowspan="1"  align="center" style="font-size:18pt;"><b>A - Whites</b></td><td bgcolor="#f4f4f4" align="center" style="color:#000000"><b>W-White</b></td><td></td><td></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="2"  align="center" style="font-size:18pt;"><b>R - Reds</b></td><td></td><td bgcolor="#ee9086" align="center" style="color:#000000"><b>PK-Unknown Urton Color</b></td><td bgcolor="#ab343a" align="center" style="color:#ffffff"><b>RM-Moderate Red</b></td><td bgcolor="#4f0014" align="center" style="color:#ffffff"><b>VR-Vivid Deep Red</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#bf2233" align="center" style="color:#ffffff"><b>SR-Strong Red</b></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="3"  align="center" style="font-size:18pt;"><b>N - Oranges (Naranjas)</b></td><td></td><td></td><td bgcolor="#c34d0a" align="center" style="color:#ffffff"><b>0R-Deep Orange</b></td><td bgcolor="#9b2f1f" align="center" style="color:#ffffff"><b>R-Dark Reddish Orange</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#b85d43" align="center" style="color:#ffffff"><b>R0-Gray Reddish Orange</b></td><td></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#b15124" align="center" style="color:#ffffff"><b>SB-Brownish Orange</b></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="2"  align="center" style="font-size:18pt;"><b>Y - Yellows</b></td><td></td><td bgcolor="#ffdb8b" align="center" style="color:#000000"><b>YY-Pale Yellow</b></td><td bgcolor="#c37629" align="center" style="color:#ffffff"><b>0Y-Dark Orange Yellow</b></td><td></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#e59e1f" align="center" style="color:#ffffff"><b>SY-Strong Yellow</b></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="5"  align="center" style="font-size:18pt;"><b>G - Greens</b></td><td></td><td bgcolor="#8d917a" align="center" style="color:#000000"><b>PG-Pale Green</b></td><td bgcolor="#575e4e" align="center" style="color:#ffffff"><b>GG-Grayish Green</b></td><td bgcolor="#27261a" align="center" style="color:#ffffff"><b>0D-Dark Grayish Olive Green</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td></td><td bgcolor="#232c16" align="center" style="color:#ffffff"><b>DG-Dark Olive Green</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td></td><td bgcolor="#49423d" align="center" style="color:#ffffff"><b>GR-Dark Green</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td></td><td bgcolor="#16251c" align="center" style="color:#ffffff"><b>VG-Vivid Dark Green</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td></td><td bgcolor="#313830" align="center" style="color:#ffffff"><b>YG-Dark Grayish Green</b></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="3"  align="center" style="font-size:18pt;"><b>H - Blue Greens</b></td><td></td><td bgcolor="#919192" align="center" style="color:#000000"><b>BL-Pale Blue</b></td><td bgcolor="#4a545c" align="center" style="color:#ffffff"><b>BG-Grayish Blue</b></td><td bgcolor="#2c3337" align="center" style="color:#ffffff"><b>LC-Dark Grayish Blue</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#30626b" align="center" style="color:#ffffff"><b>GL-Moderate Greenish Blue</b></td><td bgcolor="#013a33" align="center" style="color:#ffffff"><b>TG-Dark Bluish Green</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#002f55" align="center" style="color:#ffffff"><b>PB-Deep Blue</b></td><td bgcolor="#022027" align="center" style="color:#ffffff"><b>VB-Vivid Dark Greenish Blue</b></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="9"  align="center" style="font-size:18pt;"><b>B - Browns</b></td><td></td><td bgcolor="#a86540" align="center" style="color:#000000"><b>AB-Light Brown</b></td><td bgcolor="#64400f" align="center" style="color:#ffffff"><b>0B-Moderate Olive Brown</b></td><td bgcolor="#3f2512" align="center" style="color:#ffffff"><b>BB-Dark Yellowish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td bgcolor="#b48764" align="center" style="color:#000000"><b>BY-Light Grayish Yellowish Brown</b></td><td bgcolor="#7d512d" align="center" style="color:#ffffff"><b>B-Moderate Yellowish Brown</b></td><td bgcolor="#3d2b1f" align="center" style="color:#ffffff"><b>BD-Dark Grayish Yellowish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td bgcolor="#966a57" align="center" style="color:#000000"><b>GB-Light Grayish Reddish Brown</b></td><td bgcolor="#753313" align="center" style="color:#ffffff"><b>BS-Strong Brown</b></td><td bgcolor="#32221a" align="center" style="color:#ffffff"><b>CB-Dark Grayish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td bgcolor="#aa6651" align="center" style="color:#000000"><b>RL-Light Reddish Brown</b></td><td bgcolor="#785840" align="center" style="color:#ffffff"><b>EB-Grayish Yellowish Brown</b></td><td bgcolor="#4d220e" align="center" style="color:#ffffff"><b>DB -Deep Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td bgcolor="#bb8b54" align="center" style="color:#000000"><b>YB-Light Yellowish Brown</b></td><td bgcolor="#7f180d" align="center" style="color:#ffffff"><b>FR-Strong Reddish Brown</b></td><td bgcolor="#5a3d30" align="center" style="color:#ffffff"><b>HB-Grayish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#593315" align="center" style="color:#ffffff"><b>LB-Deep Yellowish Brown</b></td><td bgcolor="#38170c" align="center" style="color:#ffffff"><b>KB-Dark Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#673923" align="center" style="color:#ffffff"><b>MB-Moderate Brown</b></td><td bgcolor="#490005" align="center" style="color:#ffffff"><b>PR-Deep Reddish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#95500c" align="center" style="color:#ffffff"><b>NB-Strong Yellowish Brown</b></td><td bgcolor="#5e3830" align="center" style="color:#ffffff"><b>RD-Grayish Reddish Brown</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#712f26" align="center" style="color:#ffffff"><b>RB-Moderate Reddish Brown</b></td><td></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="2"  align="center" style="font-size:18pt;"><b>L - Olives</b></td><td></td><td bgcolor="#8b734b" align="center" style="color:#000000"><b>0G-Light Grayish Olive</b></td><td bgcolor="#48442d" align="center" style="color:#ffffff"><b>G-Grayish Olive Green</b></td><td bgcolor="#2b2517" align="center" style="color:#ffffff"><b>0L-Dark Grayish Olive</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#52442c" align="center" style="color:#ffffff"><b>G0-Grayish Olive</b></td><td bgcolor="#362c12" align="center" style="color:#ffffff"><b>D0-Dark Olive</b></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="4"  align="center" style="font-size:18pt;"><b>M - Greys</b></td><td></td><td bgcolor="#baaf96" align="center" style="color:#000000"><b>LG-Light Greenish Gray</b></td><td bgcolor="#7d746d" align="center" style="color:#ffffff"><b>LA-Bluish Gray</b></td><td bgcolor="#503d33" align="center" style="color:#ffffff"><b>GA-Brownish Gray</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#817066" align="center" style="color:#ffffff"><b>MG-Medium Gray</b></td><td bgcolor="#4d4234" align="center" style="color:#ffffff"><b>GY-Olive Gray</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td bgcolor="#7a7666" align="center" style="color:#ffffff"><b>RG-Greenish Gray</b></td><td bgcolor="#45433b" align="center" style="color:#ffffff"><b>KG-Dark Greenish Gray</b></td><td></td></tr><tr style="height:50px"><td></td><td></td><td></td><td bgcolor="#464544" align="center" style="color:#ffffff"><b>LD-Dark Bluish Gray</b></td><td></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr><tr style="height:50px"><td class="color_category" rowspan="3"  align="center" style="font-size:18pt;"><b>Z - Blacks</b></td><td></td><td></td><td></td><td></td><td bgcolor="#121910" align="center" style="color:#ffffff"><b>0K-Olive Black</b></td></tr><tr style="height:50px"><td></td><td></td><td></td><td></td><td bgcolor="#140f0b" align="center" style="color:#ffffff"><b>FB-Brownish Black</b></td></tr><tr style="height:50px"><td></td><td></td><td></td><td></td><td bgcolor="#131313" align="center" style="color:#ffffff"><b>LK-Black</b></td></tr><tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr></table>
+  </div>
+</body>

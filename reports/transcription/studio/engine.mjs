@@ -15,7 +15,6 @@ function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0)
 export function compile(k,settings){
  const speed=number(settings.secondsPerCm,.45);if(speed<=0||speed>3)throw Error('Seconds per centimeter must be between 0 and 3.');
  const active=settings.tracks.filter(t=>!t.muted);if(!active.length)throw Error('Add at least one measured cord to listen.');
- if(active.length>24)throw Error('Listen to up to 24 cords at a time. All source cords remain available to inspect.');
  const shift=Math.max(0,...active.map(t=>-number(t.offsetMs,0)/1000));let events=[],tracks=[];
  for(const t of active){
   const c=k.cords.find(c=>c.id===t.cord);if(!eligible(c))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);

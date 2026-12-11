@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "khipus": 677,
+  "source_cord_records": 61441,
+  "recorded_parent_links": 17368,
+  "duplicate_name_records_preserved": 4,
+  "all_nodes_finite": true,
+  "known_KH0517_family_connected": true,
+  "knot_type_symbols_distinct": true,
+  "thirty_simultaneous_cords_compile": true,
+  "source_unchanged": true
+}

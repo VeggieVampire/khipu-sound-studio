@@ -14,7 +14,7 @@ Press Play loop. Move offset sliders or drag the named timeline handles.
 All measured gaps within each cord remain fixed. Select another khipu,
 check measured cords, assign a drum to each color, and press Auto if the
 selected loop period is too short. Mute individual tracks to compare them.
-Up to 24 cords can sound together. Loop length is a listening assumption.
+There is no fixed cord-count limit; select as many measured cords as desired. Loop length is a listening assumption.
 The saved KH0517 preference covered a five-offset preview, not one selected
 third-cord offset. The initial 0ms value is an audition starting point.
 Reference recordings remain attached to the relevant presets.
@@ -121,3 +121,21 @@ twist tones remain lit for their sound duration. Visuals follow the Web Audio
 clock, including phase offsets and loop wraps. Play brings the animation
 into view. Drag a cord label vertically to change its starting offset.
 The display orientation and highlights do not change events or audio.
+
+Connected whole-khipu view
+--------------------------
+Whole khipu draws every source cord and connects recorded parent/child
+relationships. Click measured cord cards to toggle any number of tracks,
+then Play selected cords. Clear selection starts a new set. Find cord and
+Show selection zoom to readable cards; Fit whole khipu shows the full tree.
+Card spacing, generation spacing and connection heights are schematic.
+Cord lengths and knot depths share a centimeter scale. Recorded lengths
+are labeled on each card; missing lengths are marked unknown. Knot symbols
+are enlarged for readability and distinguish E figure-eight, L long/turns,
+S single, and unresolved groups without inventing individual group events.
+Color RGB values come from the archived Brezine chart in assets. Mixed
+constructions show component patterns; unknown codes stay labeled gray.
+Four duplicated-name source records remain individually visible, flagged
+and unavailable for map playback pending workbook review. Source links
+are connected only where the parent record can be identified uniquely.
+Selected knots light in the whole-khipu map during playback as well.

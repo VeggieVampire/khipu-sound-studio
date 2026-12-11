@@ -5,3 +5,7 @@
 
 /* Time follows hanging cords downward; audio clock drives both knot views. */
 .timeline{overflow-x:auto}.timeline svg{min-width:460px}.timeline .handle{cursor:ns-resize}.timeline .knot.sounding,#selectedDiagram circle.sounding{stroke:#f6be43;stroke-width:5;filter:drop-shadow(0 0 5px #d18b12)}.playhead{stroke:#bc6a32;stroke-width:2;stroke-dasharray:5 5}
+
+.map-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}.map-toolbar label{margin:0;max-width:250px}.map-toolbar input[type=range]{width:150px}.map-toolbar>input{width:210px}.map-chips{display:flex;flex-wrap:wrap;gap:7px}.connected-map{max-height:560px;min-height:320px;border:1px solid #d5dccb}.connected-map svg{max-width:none;height:auto}.cord-node{cursor:pointer;outline:none}.cord-node:focus .cord-card{stroke:#db9e30;stroke-width:4}.cord-node.unavailable .cord-card{stroke-dasharray:3 3}.cord-node.chosen .cord-card{stroke-dasharray:none}#wholeDiagram [data-source-index].sounding{filter:drop-shadow(0 0 5px #df9a0b);stroke:#f6be43;stroke-width:3}#mapSelection{font-size:12px;color:#46614e}#knotLegend span{display:inline-flex;gap:6px;align-items:center}#knotLegend svg{width:32px;height:32px}
+
+#selectedDiagram g.sounding{filter:drop-shadow(0 0 5px #df9a0b)}
