@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "conditions": 25,
+  "knots_per_cycle": 12,
+  "relationship_checks": true,
+  "raw_token_and_coordinate_checks": true,
+  "within_cord_fraction_intervals_unchanged": true,
+  "both_relative_offsets_exact": true,
+  "sample_rounding_max_half_frame": true,
+  "same_recipe_renderer_hash": true,
+  "all_five_prior_pair_baselines_pcm_identical": true,
+  "fixed_cycle_frames": 153248,
+  "preview_repeats_pcm_identical": true,
+  "clipped_samples": 0
+}

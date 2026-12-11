@@ -1,0 +1,8 @@
+{
+  "user_report": "The 1st one seems to be a song",
+  "interpreted_reference": "First embedded audio in previous response:KH0517 parent/child offset preview",
+  "audio_path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/family_181_offset_sweep.wav",
+  "audio_sha256": "a7da260f647b323258d8fce418465309bd73abf117bd5618648d63cbe1707417",
+  "specific_offset_identified": false,
+  "qualification": "Reference interpreted from message order; no individual offset preference or historical musical intent inferred."
+}

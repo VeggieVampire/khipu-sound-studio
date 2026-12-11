@@ -1,0 +1,251 @@
+{
+  "schema": "khipu-three-cord-offset-audition/1.0",
+  "khipu": "KH0517",
+  "recipe_id": "color_drums_v1",
+  "cords": [
+    {
+      "cord": "p181s1",
+      "parent": "p181",
+      "color": "W:AB",
+      "source_row": 185,
+      "sequence_id": "KH0517:p181s1:r0",
+      "source_event_ids": [
+        "p181s1:token0",
+        "p181s1:token1",
+        "p181s1:token2",
+        "p181s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "1E(3.0,Z),1",
+        "1E(4.0,Z),1",
+        "2L(5.5,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "3",
+        "4",
+        "11/2"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p181s1s1",
+      "parent": "p181s1",
+      "color": "AB",
+      "source_row": 186,
+      "sequence_id": "KH0517:p181s1s1:r0",
+      "source_event_ids": [
+        "p181s1s1:token0",
+        "p181s1s1:token1",
+        "p181s1s1:token2",
+        "p181s1s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "4L(3.5,S),4",
+        "2L(5.0,S),2",
+        "2L(6.0,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "7/2",
+        "5",
+        "6"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "9/10",
+        "63/40",
+        "81/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p182s1",
+      "parent": "p182",
+      "color": "W:AB",
+      "source_row": 188,
+      "sequence_id": "KH0517:p182s1:r0",
+      "source_event_ids": [
+        "p182s1:token0",
+        "p182s1:token1",
+        "p182s1:token2",
+        "p182s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(3.0,Z),1",
+        "1E(4.5,Z),1",
+        "1E(5.5,Z),1",
+        "1E(7.0,Z),1"
+      ],
+      "positions_cm": [
+        "3",
+        "9/2",
+        "11/2",
+        "7"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "notes": null
+    }
+  ],
+  "conditions": 25,
+  "offsets_ms": [
+    -450,
+    -225,
+    0,
+    225,
+    450
+  ],
+  "fixed_reference_cord": "p181s1",
+  "color_drums": {
+    "AB": "original synthetic low drum,seed517",
+    "W:AB": "original synthetic higher drum,seed518"
+  },
+  "seconds_per_cm": "9/20",
+  "cycle_seconds": "139/40",
+  "cycle_frames": 153248,
+  "previews": [
+    {
+      "b_offset_ms": -450,
+      "variant_ids": [
+        "B_minus450_C_minus450",
+        "B_minus450_C_minus225",
+        "B_minus450_C_zero000",
+        "B_minus450_C_plus225",
+        "B_minus450_C_plus450"
+      ],
+      "demo": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_minus450_third_cord_offset_sweep.wav",
+        "filename": "child_minus450_third_cord_offset_sweep.wav",
+        "sha256": "3b56d5bfb1d7184e5f1981ed7cfa62f3f6bcd3cf390654eb475140e646a06205",
+        "seconds": 54.72517006802721,
+        "peak": 0.9500106814783166
+      }
+    },
+    {
+      "b_offset_ms": -225,
+      "variant_ids": [
+        "B_minus225_C_minus450",
+        "B_minus225_C_minus225",
+        "B_minus225_C_zero000",
+        "B_minus225_C_plus225",
+        "B_minus225_C_plus450"
+      ],
+      "demo": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_minus225_third_cord_offset_sweep.wav",
+        "filename": "child_minus225_third_cord_offset_sweep.wav",
+        "sha256": "a15d6deb4880484285453c3dc4023e4dd716961487750d2be975a00d587404ee",
+        "seconds": 54.72517006802721,
+        "peak": 0.9500106814783166
+      }
+    },
+    {
+      "b_offset_ms": 0,
+      "variant_ids": [
+        "B_zero000_C_minus450",
+        "B_zero000_C_minus225",
+        "B_zero000_C_zero000",
+        "B_zero000_C_plus225",
+        "B_zero000_C_plus450"
+      ],
+      "demo": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_zero000_third_cord_offset_sweep.wav",
+        "filename": "child_zero000_third_cord_offset_sweep.wav",
+        "sha256": "3cbc8a3bd9d23b48e083e7062f97dd8d4a6321a921dfb11f7a35743ef5579f2e",
+        "seconds": 54.72517006802721,
+        "peak": 0.9500106814783166
+      }
+    },
+    {
+      "b_offset_ms": 225,
+      "variant_ids": [
+        "B_plus225_C_minus450",
+        "B_plus225_C_minus225",
+        "B_plus225_C_zero000",
+        "B_plus225_C_plus225",
+        "B_plus225_C_plus450"
+      ],
+      "demo": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_plus225_third_cord_offset_sweep.wav",
+        "filename": "child_plus225_third_cord_offset_sweep.wav",
+        "sha256": "b37bb0e3d408c5f119839025d385fc546eaf16641b6391a666c684f3018cd2fc",
+        "seconds": 54.72517006802721,
+        "peak": 0.9500106814783166
+      }
+    },
+    {
+      "b_offset_ms": 450,
+      "variant_ids": [
+        "B_plus450_C_minus450",
+        "B_plus450_C_minus225",
+        "B_plus450_C_zero000",
+        "B_plus450_C_plus225",
+        "B_plus450_C_plus450"
+      ],
+      "demo": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_plus450_third_cord_offset_sweep.wav",
+        "filename": "child_plus450_third_cord_offset_sweep.wav",
+        "sha256": "70ded7e3a7db9938810f240d7d8b7a3a7bf169c09fe107fe85b5e59f54230393",
+        "seconds": 54.72517006802721,
+        "peak": 0.9500106814783166
+      }
+    }
+  ],
+  "relationships": {
+    "parent_child": [
+      "p181s1",
+      "p181s1s1"
+    ],
+    "third": "p182s1 is a subsidiary of the next primary pendant after p181;not a direct sibling/child of p181s1.",
+    "identical_spacing": "A and C share the same gap pattern;different C offsets test its interlocking repeat rather than a new melodic line."
+  },
+  "held_fixed": "Raw knot events,within-cord intervals,drum samples,color mapping,velocity,timing scale and recipe mastering. No song inputs,beat snapping,turn-count accents or fills.",
+  "playback_assumptions": "A at0,B/C exploratory phase offsets;shared positive shift when needed. Prior parent/child loop period preserved for all25 variants. Drum decay tails wrap across the seam without adding a strike;closing gap not inferred from knots.",
+  "prior_pair_baselines_reproduced": [
+    "family_181_minus450ms",
+    "family_181_minus225ms",
+    "family_181_zero000ms",
+    "family_181_plus225ms",
+    "family_181_plus450ms"
+  ],
+  "loops": "Player repeats single-cycle WAVs until paused. Each row preview repeats each C offset three times,with0.65second condition separators.",
+  "controls": "All25 cases retained;no random/shuffle controls or significance claim. User impression recorded separately,not promoted to a result.",
+  "inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/raw/fieldguide/KH0517.xlsx",
+      "sha256": "71896cdf07aa59f38144efe31a1ecb01eaea70ac9761a083cb64aeff2e03d8b8"
+    },
+    {
+      "path": "reports/transcription/audio/recipes/color_drums_v1/recipe.json",
+      "sha256": "d327179d93e428585048a2be0b7a5db80f303c9bea6f302a49197c82c44b7f43"
+    },
+    {
+      "path": "reports/transcription/audio/render_color_drums_KH0517.py",
+      "sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4"
+    },
+    {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/variants.json",
+      "sha256": "9c3980ad1945b9c7a42a2f6abaed0c844f9eefda9fc7e041284ef68238611ffa"
+    }
+  ]
+}
