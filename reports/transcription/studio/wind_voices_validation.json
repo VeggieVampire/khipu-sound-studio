@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "synthetic_voices_distinct": true,
+  "deterministic": true,
+  "finite_nonzero_audio": true,
+  "measured_pitch_peaks": [
+    {
+      "voice": "flute",
+      "low_hz": 220,
+      "high_hz": 247.5
+    },
+    {
+      "voice": "panpipe",
+      "low_hz": 220,
+      "high_hz": 247.5
+    }
+  ],
+  "mixed_three_cord_render": true,
+  "source_event_frames_unchanged": true,
+  "twist_rules_unchanged": true,
+  "strike_mode_repeats_220hz": true
+}

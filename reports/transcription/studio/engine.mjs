@@ -1,6 +1,7 @@
 export const RATE=44100,VERSION='color-drum-studio/1.0';
-export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',shaker:'Shaker',click:'Neutral click'};
+export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',shaker:'Shaker',click:'Neutral click',tone:'Simple tone',flute:'Flute',panpipe:'Panpipe'};
 // Python renderer uses ties-to-even for sample frames. Preserve its rounding.
+export const TONAL_VOICES=['tone','flute','panpipe'];
 const roundFrame=x=>{const lo=Math.floor(x);return x-lo===.5?lo+(lo%2):Math.round(x);};
 const number=(x,fallback)=>Number.isFinite(Number(x))?Number(x):fallback;
 export function eligible(c){return c&&c.knots.length>0&&c.knots.every((n,i,a)=>n.eligible&&['E','L','S'].includes(n.type)&&Number.isFinite(n.position_cm)&&(!i||n.position_cm>a[i-1].position_cm));}
@@ -19,6 +20,8 @@ export function compile(k,settings){
  for(const t of active){
   const c=k.cords.find(c=>c.id===t.cord);if(!eligible(c))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
   const mode=['drums','twist'].includes(t.model)?t.model:settings.mode;
+  const chosenInstrument=INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click');
+  const instrument=mode==='twist'&&!TONAL_VOICES.includes(chosenInstrument)?'tone':chosenInstrument;
   if(mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
   let gaps=c.knots.slice(1).map((n,i)=>n.position_cm-c.knots[i].position_cm);
   if(settings.control?.type==='shuffle'){
@@ -29,7 +32,7 @@ export function compile(k,settings){
    if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
    const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
    events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
-    position:c.knots[i].position_cm,time:when,mode,instrument:INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click'),rank,frequency:220*Math.pow(9/8,rank),gain:1});
+    position:c.knots[i].position_cm,time:when,mode,instrument,rank,frequency:mode==='drums'&&TONAL_VOICES.includes(instrument)?220:220*Math.pow(9/8,rank),gain:1});
   }
   tracks.push({cord:c.id,color:c.color,mode,times});
  }
@@ -50,14 +53,31 @@ export function extraSamples(){
   let peak=0;for(const x of a)peak=Math.max(peak,Math.abs(x));for(let i=0;i<a.length;i++)a[i]/=peak;result[name]=a;
  }return result;
 }
+// Illustrative wind synthesis: no sampled or historically reconstructed instrument.
+export function tonalVoice(voice,frequency,duration,seed='wind'){
+ const n=Math.max(3,Math.round(duration*.97*RATE)),sample=new Float64Array(n);
+ if(!['flute','panpipe'].includes(voice)){
+  for(let i=0;i<n;i++){const t=i/RATE,a=Math.min(1,i/(.012*RATE)),r=Math.min(1,(n-1-i)/(.035*RATE));sample[i]=(Math.sin(2*Math.PI*frequency*t)+.13*Math.sin(4*Math.PI*frequency*t))/1.13*a*r;}
+  return sample;
+ }
+ const random=rng(hash(seed+voice)),flute=voice==='flute';let phase=0,airFast=0,airSlow=0;
+ for(let i=0;i<n;i++){
+  const t=i/RATE,vibrato=Math.min(1,t/.25)*.003*Math.sin(2*Math.PI*(flute?5.1:4.4)*t);
+  phase+=2*Math.PI*frequency/RATE*(1+vibrato);
+  const noise=random()*2-1;airFast+=.25*(noise-airFast);airSlow+=.035*(airFast-airSlow);const air=airFast-airSlow;
+  const body=flute?(Math.sin(phase)+.16*Math.sin(2*phase)+.025*Math.sin(3*phase))/1.185:(Math.sin(phase)+.14*Math.sin(3*phase)+.05*Math.sin(5*phase))/1.19;
+  const attack=Math.min(1,t/(flute?.035:.018)),release=Math.min(1,(n-1-i)/((flute?.055:.075)*RATE));
+  sample[i]=(.8*body+(flute?.06:.18+.22*Math.exp(-t/.07))*air)*attack*release*(flute?1:.72+.28*Math.exp(-t/.5));
+ }
+ return sample;
+}
 export function render(plan,samples){
  const mix=new Float64Array(plan.frames);
  for(const e of plan.events){
   let sample;
-  if((e.mode||plan.mode)==='twist'){
-   const n=Math.max(3,Math.round(e.duration*.97*RATE));sample=new Float64Array(n);
-   for(let i=0;i<n;i++){const t=i/RATE,a=Math.min(1,i/(.012*RATE)),r=Math.min(1,(n-1-i)/(.035*RATE));sample[i]=(Math.sin(2*Math.PI*e.frequency*t)+.13*Math.sin(4*Math.PI*e.frequency*t))/1.13*a*r;}
-  }else sample=samples[e.instrument]||samples.click;
+  const pitched=(e.mode||plan.mode)==='twist';
+  if(pitched||TONAL_VOICES.includes(e.instrument))sample=tonalVoice(e.instrument,pitched?e.frequency:220,e.duration,e.id);
+  else sample=samples[e.instrument]||samples.click;
   for(let i=0;i<sample.length;i++)mix[(e.frame+i)%plan.frames]+=sample[i];
  }
  let peak=0;for(const v of mix)peak=Math.max(peak,Math.abs(v));if(!peak)throw Error('There are no audible events in this selection.');

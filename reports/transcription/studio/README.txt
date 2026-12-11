@@ -163,3 +163,17 @@ model/instrument fields; previous setups retain their original behavior.
 The unchanged default drum configuration still reproduces all25 archived
 reference cycles exactly. Knot highlight duration now follows each cord's
 individual model. Mixed WAV files are labeled mixed in their filename.
+
+Flute and panpipe voices
+------------------------
+Instrument menus now include Flute and Panpipe in both Compose and Whole
+khipu. These are deterministic synthetic wind timbres, not recordings or
+reconstructions of a specific archaeological instrument. The flute uses a
+soft onset and a mostly fundamental tone; panpipe adds more breath and odd
+harmonics. Both use gentle synthetic vibrato and release envelopes.
+Under Twist pitch, their pitch follows the unchanged S/Z direction and
+9:8 step rule. Under Strikes / fixed notes, they repeat220Hz; no pitch
+reading is inferred. Existing event-relative sustain/release choices apply.
+Knot spacing, start offsets, raw source values and drum samples are unchanged.
+Instrument choices persist in saved setups, JSON exports and restored drafts.
+Wind synthesis is identified as wind-voice/1.0 in exported setups.

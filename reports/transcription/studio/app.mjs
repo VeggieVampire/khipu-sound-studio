@@ -1,4 +1,4 @@
-import {layoutKhipu,knotSymbol,playbackColumns} from './layout.mjs?v=1.7';
+import {layoutKhipu,knotSymbol,playbackColumns} from './layout.mjs?v=1.8';
 import {compile,render,wav,extraSamples,eligible,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.5';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
@@ -71,8 +71,11 @@ function renderPalette(){
 }
 function trackSoundControls(t,i){
  const c=S.k.cords.find(c=>c.id===t.cord),pitch=(t.model==='twist'||(!['drums','twist'].includes(t.model)&&S.settings.mode==='twist')),hasTwist=c?.knots.every(n=>['S','Z'].includes(n.twist));
- return '<label class="sr-only">Sound model '+esc(t.cord)+'</label><select aria-label="Sound model for '+esc(t.cord)+'" data-sound-model="'+i+'">'+[['inherit','Default ('+(S.settings.mode==='twist'?'twist':'drums')+')'],['drums','Drums'],['twist',hasTwist?'Twist pitch':'Twist unavailable']].map(([v,text])=>'<option value="'+v+'" '+((t.model||'inherit')===v?'selected':'')+' '+(v==='twist'&&!hasTwist?'disabled':'')+'>'+text+'</option>').join('')+'</select>'+(!pitch?'<select aria-label="Instrument for '+esc(t.cord)+'" data-track-instrument="'+i+'">'+[['color','Use cord color'],...Object.entries(INSTRUMENTS)].map(([v,text])=>'<option value="'+v+'" '+((t.instrument||'color')===v?'selected':'')+'>'+text+'</option>').join('')+'</select>':'<small class="sound-note">S/Z pitch direction</small>');
+ const voices=pitch?[['color','Color / simple tone'],['tone','Simple tone'],['flute','Flute'],['panpipe','Panpipe']]:[['color','Use cord color'],...Object.entries(INSTRUMENTS)];
+ const value=voices.some(([v])=>v===t.instrument)?t.instrument:'color';
+ return '<label class="sr-only">Sound model '+esc(t.cord)+'</label><select aria-label="Sound model for '+esc(t.cord)+'" data-sound-model="'+i+'">'+[['inherit','Default ('+(S.settings.mode==='twist'?'twist':'strikes')+')'],['drums','Strikes / fixed notes'],['twist',hasTwist?'Twist pitch':'Twist unavailable']].map(([v,text])=>'<option value="'+v+'" '+((t.model||'inherit')===v?'selected':'')+' '+(v==='twist'&&!hasTwist?'disabled':'')+'>'+text+'</option>').join('')+'</select><select aria-label="Instrument for '+esc(t.cord)+'" data-track-instrument="'+i+'">'+voices.map(([v,text])=>'<option value="'+v+'" '+(value===v?'selected':'')+'>'+text+'</option>').join('')+'</select>'+((pitch||['flute','panpipe','tone'].includes(value))?'<small class="sound-note">'+(pitch?'S/Z controls pitch':'Repeats one note')+'</small>':'<small class="sound-note">One knot, one strike</small>');
 }
+
 function bindTrackSoundControls(container){
  container.querySelectorAll('[data-sound-model]').forEach(el=>el.onchange=()=>{S.settings.tracks[+el.dataset.soundModel].model=el.value;refresh({tracks:true});renderWhole();});
  container.querySelectorAll('[data-track-instrument]').forEach(el=>el.onchange=()=>{S.settings.tracks[+el.dataset.trackInstrument].instrument=el.value;refresh({tracks:true});renderWhole();});
@@ -175,13 +178,13 @@ function tick(){
   const phase=Math.max(0,S.ctx.currentTime-S.anchor)%S.period,e=$('playhead'),y=78+phase/S.period*312;
   if(e){e.style.display='';e.setAttribute('y1',y);e.setAttribute('y2',y);}
   const label=$('playingTime');if(label)label.textContent=phase.toFixed(2)+'s · top → bottom';
-  const active=new Set(S.plan.events.filter(e=>{const age=(phase-e.time+S.period)%S.period;return age<Math.min(e.mode==='twist'?e.duration*.97:.20,S.period*.8);}).map(e=>e.cord+':'+e.index));
+  const active=new Set(S.plan.events.filter(e=>{const age=(phase-e.time+S.period)%S.period;return age<Math.min((e.mode==='twist'||['tone','flute','panpipe'].includes(e.instrument))?e.duration*.97:.20,S.period*.8);}).map(e=>e.cord+':'+e.index));
   document.querySelectorAll('#timeline [data-knot],#selectedDiagram [data-index],#wholeDiagram [data-source-index]').forEach(n=>n.classList.toggle('sounding',active.has(n.dataset.cord+':'+(n.dataset.knot??n.dataset.index??n.dataset.sourceIndex))));
  }
  requestAnimationFrame(tick);
 }
 
-function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
+function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
  $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();S.saved.push({...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString()});try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);toast('Arrangement saved in this browser.');};

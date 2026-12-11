@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "instrument_options_in_compose_and_whole_khipu": true,
+  "tested": {
+    "p181s1": {
+      "model": "twist",
+      "instrument": "flute"
+    },
+    "p181s1s1": {
+      "model": "twist",
+      "instrument": "panpipe"
+    },
+    "p182s1": {
+      "model": "drums",
+      "instrument": "high"
+    }
+  },
+  "playback": "12 events,3.475second loop",
+  "changing_instrument_during_playback": true,
+  "choices_restored_after_reload": true,
+  "vertical_controls_retained": true,
+  "app_console_errors": []
+}
