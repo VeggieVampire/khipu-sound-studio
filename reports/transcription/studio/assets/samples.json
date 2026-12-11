@@ -1,0 +1,10 @@
+{
+  "sample_rate": 44100,
+  "format": "little-endian Float64,low then high",
+  "samples_per_drum": 28665,
+  "bytes": 458640,
+  "sha256": "cd4c2dcd6695742abfc1e17c285057752e811f8b1ae8f84ad39cf776bb173281",
+  "recipe": "color_drums_v1",
+  "source_path": "C:\\Users\\farro\\codex-worktrees\\khipu-song-transcription\\reports\\transcription\\audio\\render_color_drums_KH0517.py",
+  "source_sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4"
+}

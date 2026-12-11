@@ -1,0 +1,102 @@
+Khipu Sound Studio — local research workbench
+===========================================
+Open http://127.0.0.1:8787/ while the server is running.
+To reopen later, double-click start_studio.pyw in this directory.
+It uses the installed Python, starts a hidden local server if necessary,
+and opens the browser. It never opens a CMD window.
+An alternative is Python 3.10+ running serve_studio.py from this directory.
+No packages, build process, internet connection or account are required.
+
+Listen and explore
+------------------
+The preferred KH0517 three-cord experiment is the initial arrangement.
+Press Play loop. Move offset sliders or drag the named timeline handles.
+All measured gaps within each cord remain fixed. Select another khipu,
+check measured cords, assign a drum to each color, and press Auto if the
+selected loop period is too short. Mute individual tracks to compare them.
+Up to 24 cords can sound together. Loop length is a listening assumption.
+The saved KH0517 preference covered a five-offset preview, not one selected
+third-cord offset. The initial 0ms value is an audition starting point.
+Reference recordings remain attached to the relevant presets.
+
+Save setup stores an independent snapshot in this browser's local storage.
+The last working arrangement is restored on reload. Export JSON keeps a
+portable copy including source workbook/dataset/sample hashes and the
+interpretation settings. Import JSON restores that arrangement. Download
+WAV exports one mastered cycle; loop that file in an audio editor/player.
+Clearing browser data deletes browser saves, so export setups you value.
+
+Evidence and visual browsing
+----------------------------
+The catalog contains 677 khipus, 61,441 cords and 68,894 knot/group records.
+27,928 complete nonempty cords pass the conservative percussion eligibility
+rule: every event is individually located, eligible, ordinary E/L/S, and
+strictly increasing in depth. Grouped/missing/special events are inspectable
+but are not silently replaced, split, omitted or guessed into playback.
+One group coordinate does not locate its individual knots. Empty and
+unresolved cords remain visible. Click names or knots for raw tokens,
+source rows, twists, colors, thickness, notes and the original workbook.
+Parent/child links use recorded relationships. Catalog neighbors are not
+claimed to have measured lateral separation or synchronized phases.
+
+Collection draws every source cord and offers archived schematics where
+available. Schematic attachment geometry is not invented. Historical scores
+lists all twenty Martinez Companon works on eighteen archived plates,
+plus Hanacpachap. E188 and E191b have complete provisional written-order
+inventories; uncertainty exclusions remain in their strict exports.
+E179a has a checked five-note passage. Other works are not represented as
+complete transcriptions. Full E188 audio includes explicitly flagged edition
+readings and is not strict-search evidence. Source scores/tables are linked.
+
+Research archive indexes available local data, score plates, photographs,
+diagrams, statistical reports, negative results, audio and reproducibility
+manifests. Search by khipu, work, report folder or filename; filter by type.
+Images/audio/PDF/HTML/small text have previews. Large datasets open through
+their original-file link without loading their full contents into the UI.
+
+Data and provenance
+-------------------
+Primary root: this dedicated codex/song-transcription worktree.
+Supplementary root: the original project repository at
+C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis
+Files missing from the worktree or differing byte-for-byte are exposed
+separately under /archive, labeled Supplementary original folder.
+Identical copies are deduplicated. Root research notes from both roots are
+retained so differing research states can be inspected. No raw inputs are
+copied or modified. Core khipus/sequences/music inputs were SHA256-equal
+in both roots at implementation time. Other agents' worktrees are untouched.
+server_validation.json records the tested counts, hashes and supplementary
+paths. runtime.json records the running process and roots and is untracked.
+Restart the server to refresh the archive inventory after research additions.
+
+Playback rules and limits
+-------------------------
+Color percussion v1: one equal-velocity strike per located knot. AB selects
+the exact earlier low drum; W:AB selects the exact earlier higher drum.
+Other colors start with a neutral click until explicitly assigned. Optional
+woodblock/shaker/click samples are separate illustrative sounds. Counts,
+turns and knot types do not create extra strikes or accents. Default speed
+is 0.45seconds/cm. First-knot alignment, offsets, speed and loop closure are
+audition assumptions. Decay tails wrap across the seam, adding no events.
+
+Twist mode is a separate hypothesis: S→Z descends, Z→S ascends, unchanged
+twist repeats. No missing twist is supplied. A 220Hz initial tone and 9:8
+step merely make direction audible; neither is an inferred ancient tuning.
+The gap-shuffle control preserves each cord's gap multiset and event count.
+It is a labeled listening control, not a corrected significance test.
+Recognizability is subjective and does not establish musical decipherment.
+
+Validation / maintenance
+------------------------
+test_engine.mjs runs with Node and reads the real corpus and 25 committed
+KH0517 offset recordings. All 25 event schedules and PCM cycles reproduce
+the earlier renderer exactly on the validation platform (0 PCM difference).
+It also checks offset/gap invariance, deterministic controls, blocked
+uncertainty, source immutability, twist direction and eligibility coverage.
+test_server.py runs while the server is up: corpus totals, hashes, preset
+eligibility, every indexed source/asset link, module MIME and path bounds.
+build_samples.py regenerates binary float64 source samples using NumPy;
+the committed samples need no Python packages during ordinary playback.
+The browser was checked for live playback, offsets, save/load, source
+inspection, primary score rendering, image previews and absence of app
+console errors. This is a local-only server bound to 127.0.0.1.

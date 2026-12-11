@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "reference_conditions": 25,
+  "reference_frames": 153248,
+  "max_pcm_difference": 0,
+  "source_event_frames_identical": true,
+  "offsets_preserve_gaps": true,
+  "shuffle_preserves_gap_multisets": true,
+  "unresolved_cords_rejected": true,
+  "source_unchanged": true,
+  "playable_complete_cords": 27928
+}

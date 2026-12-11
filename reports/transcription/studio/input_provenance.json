@@ -1,0 +1,573 @@
+{
+  "schema": "khipu-studio-input-snapshot/1.0",
+  "recorded_utc": "2026-12-11T12:57:46.021Z",
+  "primary_root": "C:/Users/farro/codex-worktrees/khipu-song-transcription",
+  "supplementary_read_only_root": "C:/Users/farro/OneDrive/Documents/ChatGPT/Khipu Musical Pattern Analysis",
+  "primary_branch": "codex/song-transcription",
+  "base_commit": "dd9f64b",
+  "core": [
+    {
+      "path": "data/processed/khipus.json",
+      "worktree_sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4",
+      "original_sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "worktree_sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e",
+      "original_sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/processed/music.json",
+      "worktree_sha256": "76005282389dee9415da55a49d9deca5f512ce6a1d3e50dab33776b83734d6ab",
+      "original_sha256": "76005282389dee9415da55a49d9deca5f512ce6a1d3e50dab33776b83734d6ab"
+    }
+  ],
+  "supplementary": [
+    {
+      "path": "data/raw/cue_structure/khipu_boards_2021.html",
+      "bytes": 1375061,
+      "sha256": "66c7cf17531abe8ffebf02af8faf3c4a205e0b5e7b352cf147798dca2929e4e8"
+    },
+    {
+      "path": "data/raw/cue_structure/khipu_boards_2021.html.txt",
+      "bytes": 88958,
+      "sha256": "2fba1da759d759a567a1d05977f3f68960a360e22749d0c8cd19f504ebb473e1"
+    },
+    {
+      "path": "data/raw/cue_structure/manifest.json",
+      "bytes": 1225,
+      "sha256": "c1fde85c8beaa322d92bdf24777cfd788eaf33dc30306694f4d64b0a4660816b"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i001.jpg",
+      "bytes": 16473,
+      "sha256": "12c75423b5ce51aa91a4d241627039524abbd7d6f943f47302c8f90518a9124b"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i002.jpg",
+      "bytes": 20769,
+      "sha256": "c6f44c4c5dac490c883c5a7b727670463ac81fefa0af67bae0798488f5082136"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i003.jpg",
+      "bytes": 23665,
+      "sha256": "f46e7534a407bce41132c956e868f82272617b0726bfadb0612594a8a2b92993"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i004.jpg",
+      "bytes": 20264,
+      "sha256": "cb63832fa49ea67bddcd90f4f12e1eee6e3d74c802823d263871bc4b15e8805e"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i005.jpg",
+      "bytes": 16033,
+      "sha256": "3ca514cb1b424b289882d5769951a8616d85b8a1f29985b72ff49243ff6bb4f3"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i006.jpg",
+      "bytes": 21289,
+      "sha256": "892986e95706965985fc2e913ea7734e55fe9351a3127aca9e446f96c090c1ee"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i007.jpg",
+      "bytes": 15712,
+      "sha256": "b5328fa19affa554a3f225099adeab39f417f7f0faeb465a9c0de9fd34f90508"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i008.jpg",
+      "bytes": 19481,
+      "sha256": "22a937c0ad9f03afae4b4e55aaacd5024da36e7f4e6fbc5779826bdb6acbdbb0"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i009.jpg",
+      "bytes": 16630,
+      "sha256": "3cfd66cd37625ffcc823e912f0bedfe5ff2de1a7f1393c60398d7cf1db1a6628"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i010.jpg",
+      "bytes": 6631,
+      "sha256": "b53b9e14f25410a13b4e9a1d5d22134719e09deb18b8e7ba7bfa71e7970c5f09"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i011.jpg",
+      "bytes": 21854,
+      "sha256": "86eb40a57313a241374b6f0ccdbde3718176cb6a82c408b93ca1f76ef2085993"
+    },
+    {
+      "path": "data/raw/minimal_music/2518-8283-escepies-10-03-31-i012.jpg",
+      "bytes": 19772,
+      "sha256": "b09f86ab8d09db456008562a89b7ec220df196448b9b80418b1075257340fbd2"
+    },
+    {
+      "path": "data/raw/minimal_music/flutes_2009.pdf",
+      "bytes": 825248,
+      "sha256": "f987bbb64bb4f7b11d0a66ee866cc02fe538649b6f32c190dd72e7f8df381583"
+    },
+    {
+      "path": "data/raw/minimal_music/khipu_boards_2021.html",
+      "bytes": 1375067,
+      "sha256": "e9916eec9650eb1f67a637bc116837d2b05cae2102002007ea85b9f695c08cb2"
+    },
+    {
+      "path": "data/raw/minimal_music/nasca_2009.pdf",
+      "bytes": 2041490,
+      "sha256": "a643dee54f1429c3e017fd66e6f2df2bc14450d0db44d04344f0a3ea2ef22b66"
+    },
+    {
+      "path": "data/raw/minimal_music/neumes_basel.html",
+      "bytes": 174513,
+      "sha256": "b4054674572fefee5d459111ec431c4d36d4ec89e86b1ef7811642572b2029b9"
+    },
+    {
+      "path": "data/raw/minimal_music/panpipes_2020.html",
+      "bytes": 1428658,
+      "sha256": "962d3edeb61888bf0bcd61f71bcbdaab2aa80d64303156f4a64468d023db4ef6"
+    },
+    {
+      "path": "data/raw/minimal_music/sikuris_2023.html",
+      "bytes": 48386,
+      "sha256": "7e8f886bafcd9067673253b4711a288800218f99337a5eac06663388ddaa8693"
+    },
+    {
+      "path": "data/raw/minimal_music/sikuris_2023.pdf",
+      "bytes": 462025,
+      "sha256": "538bd8a3c2845b4ae7d9e3249c394b442fa28d9ed21cfc50fd17d65d8b5e9269"
+    },
+    {
+      "path": "data/raw/minimal_music/stobart_2025_interview.html",
+      "bytes": 148797,
+      "sha256": "9482c81bf71bd759468499c032a75c41e6d77ee2fa009c37d1fc751519e8e539"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/README.md",
+      "bytes": 6147,
+      "sha256": "6e6a1fb8b6ae8d6c3fcb2e244c183a56730886304ab8b66fb5136570ff06c405"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/khipu.db",
+      "bytes": 39170048,
+      "sha256": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/okr-kh-numbers.csv",
+      "bytes": 63771,
+      "sha256": "d0453883762b2511f72bf48672a7c018084d67d59fe12a4a11bc3ab6b9708e5e"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0002_0010/AS1-AS9.db",
+      "bytes": 39170048,
+      "sha256": "2e0c6197a5946563800aac356b813153fc10f24ae24091f93fd1d077a77b1ceb"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0002_0010/DB input for AS1 thorugh AS9.txt",
+      "bytes": 509016,
+      "sha256": "d1581e9daea2886e48ce657ad683eeb89f6362ea8da0e7c8506b51fccf2cfbad"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0631_0632/C14 date for SH001.jpg",
+      "bytes": 361557,
+      "sha256": "3daae413da114633bb4fb66e596ef339297062f1c904de4029b03609dc799384"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0631_0632/SH 001 upper half with ruler & greyscale.jpeg",
+      "bytes": 708752,
+      "sha256": "7472753f0bd19b0cc4689cc817a1d70ec9e210f7c4f9fc0f4e22cbc405d16d32"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0631_0632/SH001.xlsx",
+      "bytes": 20545,
+      "sha256": "cf2200ba9ab60127f529c589edc7a9398b15c5d65bb29b12517e59032d8b0ed5"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0633_0635/Am_1937_0213_84_khipu_1_recording_sheet.xlsx",
+      "bytes": 21781,
+      "sha256": "d1a1d6d8862b8f3430606656750df37803f295f919d2457f55f0f9c430798db4"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0633_0635/Am_1937_0213_84_khipu_2_recording_sheet.xlsx",
+      "bytes": 19025,
+      "sha256": "b1f3d0dddaa36b46dd9f1a35870d1c58925672f3bdd6b25ed2207d458604f776"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0633_0635/Am_1937_0213_84_khipu_3_recording_sheet.xlsx",
+      "bytes": 26112,
+      "sha256": "8096ac944c2c9c58f262021e4f9a466d6ef7e89892a5770db17d93adfe6b1071"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/Croquis KhipusEnlazadosEnglish.jpg",
+      "bytes": 2637485,
+      "sha256": "787a0160c2f2e69f5de2b799d30d200d8d7eeb6fb464b915ceef9cbec11581d9"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.01.xlsx",
+      "bytes": 25018,
+      "sha256": "a708acc4eafa1c8b2b0831bee66be2732047de22bcf5f756bea493c25250b53f"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.02.xlsx",
+      "bytes": 24886,
+      "sha256": "eda8c8064d2bf66bb3150330cec8bdee50ed956c07d111daa6671066baf3cba6"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.03.xlsx",
+      "bytes": 24519,
+      "sha256": "9b56d79f40e86019f6f1d419cc00a9b9d7465fd2bcc872e2bddf5037a313abc4"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.04.xlsx",
+      "bytes": 25231,
+      "sha256": "eee398a13b2e667d673e48992b1b50d6f42c23e527dffc33793d8f94b994ed16"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.05.xlsx",
+      "bytes": 25301,
+      "sha256": "22ecaff17424501212055a0b7eb01c54440324f54ec380e40bcd877e6ac20cb6"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.06.xlsx",
+      "bytes": 24137,
+      "sha256": "2cf01add7def49c43e40d0ec2725637d772016695c1e15350e664d6217f4770d"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.07.xlsx",
+      "bytes": 24639,
+      "sha256": "f7dd41516c72b2c9febcd9c7f10a71aa78386168f79c9c7c4d6c0274c094d86d"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.08.xlsx",
+      "bytes": 24282,
+      "sha256": "06286280604d410233f185784bec4a60be8e40cb7536002959798008004de27d"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.09.xlsx",
+      "bytes": 24518,
+      "sha256": "0713b3804d09dc04cf37928da5decd2e140140e90d2eabee9dd547dd2f3f63d5"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.10.xlsx",
+      "bytes": 26935,
+      "sha256": "93e327b754f268a057faf1679644898db27c454d7d9310bb01f30eec09abf8c8"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.11.xlsx",
+      "bytes": 28442,
+      "sha256": "1225751c7e26c5270f6702c53af77d1bc9a8e7278c2c60135630eb269c485c4e"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.12.xlsx",
+      "bytes": 25993,
+      "sha256": "07379c1edf90b099191c87091cc35aa6af3b748f2cfd450d694c635f2c67267f"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.13.xlsx",
+      "bytes": 25707,
+      "sha256": "0a9102243a1b621c818ed42231c324c89f56e8e9eca29c3d8663fd8d14bb6b6e"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.14.xlsx",
+      "bytes": 28616,
+      "sha256": "ad3258442f9d446825618baccd4f2a410d3dd3b473bf5acdeaac013458092cf9"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0638_0652/KHIPU ENLAZADO-MNAAHP.15.xlsx",
+      "bytes": 19854,
+      "sha256": "498d5a1dd2e52134f293bbe91c892d4b217c6fc652e4dea14f28023ba1b0bf6e"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC024_record.jpg",
+      "bytes": 3194690,
+      "sha256": "f9547dab57fc8bd7e86caa55f1b302e81cc5b829f02badbdd248e1dd04b1af76"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC025_record.jpg",
+      "bytes": 3259193,
+      "sha256": "fa34ef38056aab107535ceb1fa2bb37ab41b5ba6f5d89be6d045f6b462c2a96c"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC026_record.jpg",
+      "bytes": 2998239,
+      "sha256": "8927fe066221c8b7413af13c3132241acea5ece8c3f6041c2947a339c5b13b7d"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC027_record.jpg",
+      "bytes": 3164384,
+      "sha256": "b19070aa606b67ebeb465dab1d864b9c9c716becf4b9e1572dca9d57d37fbbdd"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC028_record.jpg",
+      "bytes": 3305253,
+      "sha256": "291730d11a05dd1b1ac2df82cfa5255402d135d79f257303b5b6aa51286b14e4"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC029_record.jpg",
+      "bytes": 3182418,
+      "sha256": "44baf7dd9a4ecc1e5eb63fcea7a01eb4ca5bef6d007766a7849cb3a4b3aabff7"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC030_record.jpg",
+      "bytes": 3231712,
+      "sha256": "e8c9046f2e7754166ba703280bf2812fdb79bb61ac5341597785ebc7aed5fc80"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC031_record.jpg",
+      "bytes": 3160123,
+      "sha256": "a49c6dbbab68cd517fd5c28ec2c82712b76afc6c85da62d4d1eff70e534fd94e"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC032_record.jpg",
+      "bytes": 3214790,
+      "sha256": "bb746d865687ed65ff29ce5cd6631191c3b1c5d9d1ecd944541e540701d131f6"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC033_record.jpg",
+      "bytes": 3110879,
+      "sha256": "4ae9516c730f64c54fe33baf19cba42ec22dc2c439fd07e3c470cb799c7ebc84"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0653_0663/JC034_record.jpg",
+      "bytes": 3294390,
+      "sha256": "a61011f6e0cd206e063e87eb5143cc4d96444c115db57faa7161db32a6b0673a"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0674_0675/PC.WBC.2016.071.pdf",
+      "bytes": 5157215,
+      "sha256": "5f639b486612d34c0917842d12d9d76efe2339c61b028e2c451c15e4c91105f7"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0674_0675/PC.WBC.2016.072.pdf",
+      "bytes": 10664054,
+      "sha256": "c490857dfe00b2e494528db69d34261a6ef43a3a31bb551d5c2b9fa9e6b4b651"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0676/JS01_Strauss_Harvard_Senior_Thesis.xlsx",
+      "bytes": 20547,
+      "sha256": "5c185947cb3df9f00442a902eadf1a262c9d7eee6c1287b31cbb899364dec8f5"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0676/Struass_Original_Notes.pdf",
+      "bytes": 13132363,
+      "sha256": "93b8f579267a2e78cfc6d24660d84bcafa223494d7eb9f0a83af2a072fb22b24"
+    },
+    {
+      "path": "data/raw/open-khipu-repository/data/KH0702/R4303.xlsx",
+      "bytes": 34360,
+      "sha256": "b06efbecb9eccf34286d0b582ebf51a54c7b218113cfeafca1ffc716d72f378b"
+    },
+    {
+      "path": "reports/cue_structure/candidates.csv",
+      "bytes": 250638,
+      "sha256": "07f726d3c95d167db3847d23e450c0f96e9e48da6bc97ea1af3b6e05a1468b56"
+    },
+    {
+      "path": "reports/cue_structure/nulls.json",
+      "bytes": 243690,
+      "sha256": "0bd1376ff0458068bd837e26d73f8f433fbb22303f06f847f089992d3791cf55"
+    },
+    {
+      "path": "reports/cue_structure/repeated_blocks.json",
+      "bytes": 874341,
+      "sha256": "32b46d8f15d66cbac97f3af97ebbe2957b53e05e2bc28467fdaa010db2d7365c"
+    },
+    {
+      "path": "reports/cue_structure/REVIEW.md",
+      "bytes": 9018,
+      "sha256": "04a347cce5f68a5b45e3af60538775d8f8a4096e71c73f963806ec6910a509d1"
+    },
+    {
+      "path": "reports/cue_structure/sign_inventory.json",
+      "bytes": 1310887,
+      "sha256": "052740089ed5e8f2b14613ceb435855ef694008ff16c0810dc450194af64f744"
+    },
+    {
+      "path": "reports/cue_structure/source_spot_checks.json",
+      "bytes": 13988,
+      "sha256": "73efad2d1200191e7a138c3a56e6ebff4ec155e457fbc6d5397fb540c6128b16"
+    },
+    {
+      "path": "reports/cue_structure/summary.json",
+      "bytes": 3935,
+      "sha256": "806e83a5a390d9b6d681ba4ba0bb0970d821bd27111d22b4375b217fdd965cae"
+    },
+    {
+      "path": "reports/cue_structure/verification.json",
+      "bytes": 277,
+      "sha256": "22b41b19541b6d5c0abda39f284cee64e820739af8f5bd2ca858d27883e28346"
+    },
+    {
+      "path": "reports/minimal_music/accounting_cohort.json",
+      "bytes": 81,
+      "sha256": "a86fd1f7737398bd6062b2edf2acaee0bf9e72f3f99a6de7b9f8eeb2135cd3c7"
+    },
+    {
+      "path": "reports/minimal_music/accounting_sensitivity.json",
+      "bytes": 116932,
+      "sha256": "63e2de1a3328ce182671be1aca30b38960f4e3712aeaea518217cae36f51ed90"
+    },
+    {
+      "path": "reports/minimal_music/evidence_review.json",
+      "bytes": 8824,
+      "sha256": "c5ebe4758d65dde52f982b93cb7453241691c638f7374ae9f234b4c4729c35a1"
+    },
+    {
+      "path": "reports/minimal_music/false_positive_comparison.png",
+      "bytes": 139209,
+      "sha256": "230fc56393a99353cf6761b2cf6023078a1c5d55c8ab66525cb6ee83e9d223ad"
+    },
+    {
+      "path": "reports/minimal_music/flutes_2009.pdf.txt",
+      "bytes": 39518,
+      "sha256": "b0576004afbbcdd9cd69ddba28838a239170e528a3bdcc7f2288ec71df04c00a"
+    },
+    {
+      "path": "reports/minimal_music/flute_positions_p173.png",
+      "bytes": 185693,
+      "sha256": "b3f3ed289a409c2c91f822d1b81ad701e6e218dcb099ee2e310fd458b20c991c"
+    },
+    {
+      "path": "reports/minimal_music/inference.json",
+      "bytes": 3775,
+      "sha256": "ad6d4afa0d1bbc9ed7f90e8c9c3b2c169838c7d4a4f00073aa20350f85a2d7a6"
+    },
+    {
+      "path": "reports/minimal_music/inference_after_accounting_sensitivity.json",
+      "bytes": 3775,
+      "sha256": "ad6d4afa0d1bbc9ed7f90e8c9c3b2c169838c7d4a4f00073aa20350f85a2d7a6"
+    },
+    {
+      "path": "reports/minimal_music/information.json",
+      "bytes": 38214,
+      "sha256": "6d5a9eba50aa261c7fd363c87f42e36d4ccfaaddc877a5e4d702e86f03178bf5"
+    },
+    {
+      "path": "reports/minimal_music/input_hashes.json",
+      "bytes": 842,
+      "sha256": "0481232232b7ea4fb9504947396f3bf205343c445e2862343127cc6657e3058d"
+    },
+    {
+      "path": "reports/minimal_music/instrument_measurements.json",
+      "bytes": 1551,
+      "sha256": "4dbadaa09bcb4bd7e98fa9d30f86552cbae9d07cbae0b328c6fb78bb9270b188"
+    },
+    {
+      "path": "reports/minimal_music/matches.json",
+      "bytes": 52734416,
+      "sha256": "dfb3196a8d827b8242a3d87f79c7dbe097fff9712df453a758048083d0de8b4c"
+    },
+    {
+      "path": "reports/minimal_music/metadata_refresh.json",
+      "bytes": 382,
+      "sha256": "d16469855918e2d3dea6623eff41ee89511b0478f18a5fbde1c3c9e0e9d47072"
+    },
+    {
+      "path": "reports/minimal_music/minimal_target_library.json",
+      "bytes": 6330472,
+      "sha256": "c6a43f75e0c32075d2e85aa1a06f8c726405ce0628e81ccbcd9f8e50c54b6536"
+    },
+    {
+      "path": "reports/minimal_music/nasca_2009.pdf.txt",
+      "bytes": 66554,
+      "sha256": "c479268a9ef6ebd990fd0e320e6dadcc99ef09646ebfe21046c6e72cd32928ef"
+    },
+    {
+      "path": "reports/minimal_music/nasca_table_p151.png",
+      "bytes": 170000,
+      "sha256": "e2bbc8b27114a2ce44b1dffbd63f07379227a78168b29e027a98c9f3e79d3f92"
+    },
+    {
+      "path": "reports/minimal_music/nulls.json",
+      "bytes": 14319600,
+      "sha256": "d045cf06e073210ea868aaee44cc566c7b422058ff68284a0d8c2bda6ee52826"
+    },
+    {
+      "path": "reports/minimal_music/preserved_prior_reports.json",
+      "bytes": 853,
+      "sha256": "476d74ee488a2af3468dc6e851b65059bf006ea343756b6f96b70237fcbeecda"
+    },
+    {
+      "path": "reports/minimal_music/protocol.json",
+      "bytes": 5438,
+      "sha256": "04bccfbdeb606ab7f1782756c69afd3d3a22b2a6e81e25223cf310e32d7402a2"
+    },
+    {
+      "path": "reports/minimal_music/pulse_feasibility.json",
+      "bytes": 79726,
+      "sha256": "b4bba9bb60ea8e0da04444b1e7ef9d43d1573d6353d640a38f88f1895dee231f"
+    },
+    {
+      "path": "reports/minimal_music/report.html",
+      "bytes": 24531,
+      "sha256": "69bd91d32e18838b036f41a0ff6dd11d744a3d2b97bb67442709a3c20fc8e481"
+    },
+    {
+      "path": "reports/minimal_music/sikuris_2023.pdf.txt",
+      "bytes": 27387,
+      "sha256": "3468076de0a78e19c0a79d0eb59ca9bd87c8d8f3a1e3a274733f356523ec337a"
+    },
+    {
+      "path": "reports/minimal_music/source_manifest.json",
+      "bytes": 9106,
+      "sha256": "e25b26af427df906793566b50b0e7ccbf396a0c27935b65a796269476c8b744e"
+    },
+    {
+      "path": "reports/minimal_music/summary.json",
+      "bytes": 6255,
+      "sha256": "cdb22a58066463a8e8c732ef098c610d7e3788cb75f2dbf72313f51566b4723e"
+    },
+    {
+      "path": "reports/minimal_music/synthetic_accounting.json",
+      "bytes": 524,
+      "sha256": "aa213b573ec3f2eb051ce912880d9e3e049e406f7e33fbaa1f77766cb1643be2"
+    },
+    {
+      "path": "reports/minimal_music/target_coverage.json",
+      "bytes": 1343,
+      "sha256": "53ca5f91f4c6cefe4618d5cb7ff127204db04c95194ac11b3fd685250ac6e099"
+    },
+    {
+      "path": "reports/minimal_music/unit_outcomes.csv",
+      "bytes": 5976659,
+      "sha256": "961742d37acf18b796566b37e3338993fcf5f4d2fc0b959896a25b8886489da3"
+    },
+    {
+      "path": "reports/minimal_music/verification.json",
+      "bytes": 227,
+      "sha256": "6b26656445aaba37bc1846190513ac3a5da5372d973748878a6f4872549a6ab6"
+    },
+    {
+      "path": "reports/pattern_match_roundup/README.md",
+      "bytes": 4404,
+      "sha256": "e4ad04f931fb65625e8d2576292a8bffb59802496d3c4f12ab0625c71b7a9344"
+    },
+    {
+      "path": "interface/sound-patterns.html",
+      "bytes": 4601,
+      "sha256": "7e7b7500b5a546c16968deb0a7bba907c32ded4def79d622f4979bfb96afe921"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6939,
+      "sha256": "842b3bcc5caeb4f2bdae2374f0a1065dfdf68ffeba23d56d33d07ea9d8af3314"
+    },
+    {
+      "path": "PROGRESS.md",
+      "bytes": 7112,
+      "sha256": "830d79b59e7b938e3f72bad177bec6ca891b192d8571eec5dc052ae7a0714a25"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 12503,
+      "sha256": "4cd1a1fc3d3d7272ece776e73fe839cc5506d396c99c51d2261a04273e434bba"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 7321,
+      "sha256": "05fd3bffbfcf71fb2b3a7c47f4ef9cb86ac3b573d22afa7689fd621e3e92694d"
+    },
+    {
+      "path": "RESEARCH.md",
+      "bytes": 11698,
+      "sha256": "02e121ffeb9928f9d13ac40ee4cd8a91bf9b66a79c83b8f894d13e97f55e7079"
+    }
+  ],
+  "policy": "Read-only paths, not copied. Differing supplementary reports retain their separate root labels. No other worktree consumed."
+}

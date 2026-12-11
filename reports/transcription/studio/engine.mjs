@@ -1,0 +1,66 @@
+export const RATE=44100,VERSION='color-drum-studio/1.0';
+export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',shaker:'Shaker',click:'Neutral click'};
+// Python renderer uses ties-to-even for sample frames. Preserve its rounding.
+const roundFrame=x=>{const lo=Math.floor(x);return x-lo===.5?lo+(lo%2):Math.round(x);};
+const number=(x,fallback)=>Number.isFinite(Number(x))?Number(x):fallback;
+export function eligible(c){return c&&c.knots.length>0&&c.knots.every((n,i,a)=>n.eligible&&['E','L','S'].includes(n.type)&&Number.isFinite(n.position_cm)&&(!i||n.position_cm>a[i-1].position_cm));}
+function rng(seed){let s=seed>>>0||1;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)/4294967296;};}
+function hash(s){let h=2166136261;for(const c of s)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;}
+export function compile(k,settings){
+ const speed=number(settings.secondsPerCm,.45);if(speed<=0||speed>3)throw Error('Seconds per centimeter must be between 0 and 3.');
+ const active=settings.tracks.filter(t=>!t.muted);if(!active.length)throw Error('Add at least one measured cord to listen.');
+ if(active.length>24)throw Error('Listen to up to 24 cords at a time. All source cords remain available to inspect.');
+ const shift=Math.max(0,...active.map(t=>-number(t.offsetMs,0)/1000));let events=[],tracks=[];
+ for(const t of active){
+  const c=k.cords.find(c=>c.id===t.cord);if(!eligible(c))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
+  if(settings.mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
+  let gaps=c.knots.slice(1).map((n,i)=>n.position_cm-c.knots[i].position_cm);
+  if(settings.control?.type==='shuffle'){
+   const random=rng(number(settings.control.seed,42)^hash(c.id));gaps=gaps.slice();for(let i=gaps.length-1;i>0;i--){let j=Math.floor(random()*(i+1));[gaps[i],gaps[j]]=[gaps[j],gaps[i]];}
+  }
+  let relative=settings.alignment==='origin'?c.knots[0].position_cm:0,rank=0;const times=[];
+  for(let i=0;i<c.knots.length;i++){
+   if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
+   const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
+   events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
+    position:c.knots[i].position_cm,time:when,instrument:settings.palette[c.color]||'click',rank,frequency:220*Math.pow(9/8,rank),gain:1});
+  }
+  tracks.push({cord:c.id,color:c.color,times});
+ }
+ let last=Math.max(...events.map(e=>e.time)),period=number(settings.cycle,0);
+ if(!period)period=last+.9;
+ if(period<=last)throw Error(`The last strike is at ${last.toFixed(3)}s. Increase the loop length or choose Auto.`);
+ if(period>180)throw Error('This loop exceeds 180 seconds. Reduce seconds/cm or select a shorter cord set.');
+ const frames=roundFrame(period*RATE);
+ for(let i=0;i<events.length;i++){
+  const e=events[i],next=events.slice(i+1).find(n=>n.cord===e.cord);e.duration=next?next.time-e.time:.6;e.frame=roundFrame(e.time*RATE);
+ }
+ return {events,tracks,period:frames/RATE,frames,mode:settings.mode,control:settings.control?.type||'original',secondsPerCm:speed,alignment:settings.alignment,commonShift:shift};
+}
+export function extraSamples(){
+ const result={};for(const name of ['wood','shaker','click']){
+  const length=name==='shaker'?.28:.18,a=new Float64Array(Math.round(length*RATE)),random=rng(hash(name));
+  for(let i=0;i<a.length;i++){const t=i/RATE;let y=name==='wood'?(Math.sin(2*Math.PI*750*t)+.45*Math.sin(2*Math.PI*1120*t))*Math.exp(-t/.025):name==='shaker'?(random()*2-1)*Math.exp(-t/.065):Math.sin(2*Math.PI*1000*t)*Math.exp(-t/.014);a[i]=y*Math.min(1,t/.001)*Math.min(1,(length-t)/.012);}
+  let peak=0;for(const x of a)peak=Math.max(peak,Math.abs(x));for(let i=0;i<a.length;i++)a[i]/=peak;result[name]=a;
+ }return result;
+}
+export function render(plan,samples){
+ const mix=new Float64Array(plan.frames);
+ for(const e of plan.events){
+  let sample;
+  if(plan.mode==='twist'){
+   const n=Math.max(3,Math.round(e.duration*.97*RATE));sample=new Float64Array(n);
+   for(let i=0;i<n;i++){const t=i/RATE,a=Math.min(1,i/(.012*RATE)),r=Math.min(1,(n-1-i)/(.035*RATE));sample[i]=(Math.sin(2*Math.PI*e.frequency*t)+.13*Math.sin(4*Math.PI*e.frequency*t))/1.13*a*r;}
+  }else sample=samples[e.instrument]||samples.click;
+  for(let i=0;i<sample.length;i++)mix[(e.frame+i)%plan.frames]+=sample[i];
+ }
+ let peak=0;for(const v of mix)peak=Math.max(peak,Math.abs(v));if(!peak)throw Error('There are no audible events in this selection.');
+ let after=0;for(let i=0;i<mix.length;i++){mix[i]=Math.tanh(mix[i]*3/peak);after=Math.max(after,Math.abs(mix[i]));}
+ const gain=.95/after;for(let i=0;i<mix.length;i++)mix[i]*=gain;
+ return mix;
+}
+export function wav(samples){
+ const b=new ArrayBuffer(44+samples.length*2),v=new DataView(b);const text=(at,s)=>[...s].forEach((c,i)=>v.setUint8(at+i,c.charCodeAt(0)));
+ text(0,'RIFF');v.setUint32(4,b.byteLength-8,true);text(8,'WAVE');text(12,'fmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,RATE,true);v.setUint32(28,RATE*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);text(36,'data');v.setUint32(40,samples.length*2,true);
+ for(let i=0;i<samples.length;i++)v.setInt16(44+i*2,Math.round(Math.max(-1,Math.min(1,samples[i]))*32767),true);return b;
+}

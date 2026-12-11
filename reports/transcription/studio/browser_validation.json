@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "browser": "Chrome",
+  "url": "http://127.0.0.1:8787/",
+  "checked": [
+    "Default KH0517 trio:12 events",
+    "Live third-cord offset225ms; playback remained active",
+    "Stop button",
+    "KH0442 transfer:6 events with same palette",
+    "Collection:79 source cords,94 records,48eligible cords for KH0442",
+    "Cord source inspector:raw tokens,source row and workbook hash",
+    "Save then edit and reload restores independent450ms snapshot",
+    "E188 source plate loads at2360pixels wide",
+    "E188 event exclusions shown by part",
+    "Supplementary minimal_music image preview",
+    "JSON export payload:12 source events,450ms offset,source hashes",
+    "WAV export payload:306540bytes,exact saved zero-offset PCM"
+  ],
+  "app_console_errors": [],
+  "browser_download_note": "Exported payloads validated from Chrome temporary download files; download-event automation timed out. No export content failure observed.",
+  "responsive": "Desktop layout visually inspected; mobile breakpoints implemented but not device-tested."
+}
