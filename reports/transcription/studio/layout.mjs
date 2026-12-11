@@ -23,3 +23,5 @@ export function knotSymbol(n,x,y,color='#6c4a32'){
  if(n.type==='S')return `<circle cx="${x}" cy="${y}" r="5" ${base}/>`;
  return `<rect x="${x-5}" y="${y-5}" width="10" height="10" ${base}/>`;
 }
+
+export function playbackColumns(count){const width=Math.max(460,70+count*110);return {width,x:Array.from({length:count},(_,i)=>count===1?width/2:100+i*(width-160)/Math.max(1,count-1))};}

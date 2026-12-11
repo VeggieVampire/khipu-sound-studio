@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "range_geometry": {
+    "width": 24,
+    "height": 105,
+    "writing_mode": "vertical-lr",
+    "direction": "ltr"
+  },
+  "arrow_down_from_zero_ms": 25,
+  "preferred_trio_playback": "12 events,3.475seconds",
+  "alignment_after_muting_middle_cord": {
+    "active_cord_centers": [
+      152.5,
+      452.5
+    ],
+    "control_centers": [
+      152.5,
+      302.5,
+      452.5
+    ]
+  },
+  "no_horizontal_offset_sliders": true,
+  "source_and_audio_unchanged": true
+}

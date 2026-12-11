@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import {layoutKhipu,knotSymbol} from './layout.mjs';
+import {layoutKhipu,knotSymbol,playbackColumns} from './layout.mjs';
 import {compile,eligible} from './engine.mjs';
 const root=new URL('../../../',import.meta.url),here=new URL('./',import.meta.url);
 const corpus=JSON.parse(await fs.readFile(new URL('data/processed/khipus.json',root),'utf8'));
@@ -12,6 +12,7 @@ for(const k of corpus){
  for(const e of l.edges)assert.equal(k.cords[by.get(e.child).sourceIndex].parent,by.get(e.parent).cordId);
  assert.equal(JSON.stringify(k),before);nodes+=l.nodes.length;edges+=l.edges.length;duplicates+=l.nodes.filter(n=>n.ambiguous).length;
 }
+for(const count of [1,3,4,30,300]){const columns=playbackColumns(count);assert.equal(columns.x.length,count);assert.ok(columns.x.every(x=>x>0&&x<columns.width));assert.ok(columns.x.every((x,i)=>!i||x>columns.x[i-1]));}
 const k=corpus.find(k=>k.id==='KH0517'),map=layoutKhipu(k.cords);
 assert.ok(map.edges.some(e=>e.parent==='p181s1'&&e.child==='p181s1s1'));
 const symbols=['E','L','S'].map(type=>knotSymbol({type,eligible:true,count_or_turns:4},0,0));

@@ -139,3 +139,11 @@ Four duplicated-name source records remain individually visible, flagged
 and unavailable for map playback pending workbook review. Source links
 are connected only where the parent record can be identified uniquely.
 Selected knots light in the whole-khipu map during playback as well.
+
+Vertical offset controls
+------------------------
+Offset sliders now run vertically beneath their matching hanging cords.
+Up is earlier; down is later. Number fields retain exact millisecond input.
+Diagram and controls share horizontal scrolling when many cords are selected;
+muting a cord leaves its control column in place. Audio timings and samples
+are unchanged by this presentation update.
