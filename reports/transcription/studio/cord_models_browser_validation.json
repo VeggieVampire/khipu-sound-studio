@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "browser": "ChatGPT in-app browser",
+  "controls_in_both_views": true,
+  "playback": "12 events,3.475seconds with mixed tones and percussion",
+  "tested_assignments": {
+    "p181s1": {
+      "model": "twist"
+    },
+    "p181s1s1": {
+      "model": "drums",
+      "instrument": "wood"
+    },
+    "p182s1": {
+      "model": "drums",
+      "instrument": "shaker"
+    }
+  },
+  "restored_after_reload": [
+    "p181s1 twist",
+    "p181s1s1 woodblock"
+  ],
+  "vertical_controls_retained": true,
+  "app_console_errors": []
+}

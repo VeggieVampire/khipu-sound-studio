@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "per_cord_modes": true,
+  "per_cord_instrument_override": true,
+  "mixed_audio_distinct_from_both_uniform_models": true,
+  "unaffected_third_cord_identical": true,
+  "event_frames_unchanged": true,
+  "missing_twist_rejected_only_for_pitch": true,
+  "default_mode_can_be_overridden": true,
+  "source_unchanged": true
+}

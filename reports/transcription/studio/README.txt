@@ -147,3 +147,19 @@ Up is earlier; down is later. Number fields retain exact millisecond input.
 Diagram and controls share horizontal scrolling when many cords are selected;
 muting a cord leaves its control column in place. Audio timings and samples
 are unchanged by this presentation update.
+
+Independent cord sound models
+------------------------------
+Each selected cord now has its own model: Default, Drums or Twist pitch.
+Default follows the shared default model; explicit choices override it.
+For a drum cord, choose Use cord color or override its sound with Low drum,
+Higher drum, Woodblock, Shaker or Neutral click. These controls appear below
+each vertical playback cord and on selected-cord cards in Whole khipu.
+Twist pitch requires recorded S/Z twists; missing values are not inferred.
+Mixed playback keeps each cord's measured gaps and starting offset.
+Changing a model during playback rebuilds the sound while retaining phase.
+Saved setups, restored drafts and JSON exports keep the optional per-track
+model/instrument fields; previous setups retain their original behavior.
+The unchanged default drum configuration still reproduces all25 archived
+reference cycles exactly. Knot highlight duration now follows each cord's
+individual model. Mixed WAV files are labeled mixed in their filename.

@@ -18,7 +18,8 @@ export function compile(k,settings){
  const shift=Math.max(0,...active.map(t=>-number(t.offsetMs,0)/1000));let events=[],tracks=[];
  for(const t of active){
   const c=k.cords.find(c=>c.id===t.cord);if(!eligible(c))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
-  if(settings.mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
+  const mode=['drums','twist'].includes(t.model)?t.model:settings.mode;
+  if(mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
   let gaps=c.knots.slice(1).map((n,i)=>n.position_cm-c.knots[i].position_cm);
   if(settings.control?.type==='shuffle'){
    const random=rng(number(settings.control.seed,42)^hash(c.id));gaps=gaps.slice();for(let i=gaps.length-1;i>0;i--){let j=Math.floor(random()*(i+1));[gaps[i],gaps[j]]=[gaps[j],gaps[i]];}
@@ -28,9 +29,9 @@ export function compile(k,settings){
    if(i){relative+=gaps[i-1];const a=c.knots[i-1].twist,b=c.knots[i].twist;rank+=(a==='Z'?1:0)-(b==='Z'?1:0);}
    const when=Number((.1+shift+number(t.offsetMs,0)/1000+relative*speed).toFixed(10));times.push(when);
    events.push({cord:c.id,index:i,id:`${k.id}:${c.id}:token${i}`,raw:c.knots[i].raw,color:c.color,type:c.knots[i].type,twist:c.knots[i].twist,
-    position:c.knots[i].position_cm,time:when,instrument:settings.palette[c.color]||'click',rank,frequency:220*Math.pow(9/8,rank),gain:1});
+    position:c.knots[i].position_cm,time:when,mode,instrument:INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click'),rank,frequency:220*Math.pow(9/8,rank),gain:1});
   }
-  tracks.push({cord:c.id,color:c.color,times});
+  tracks.push({cord:c.id,color:c.color,mode,times});
  }
  let last=Math.max(...events.map(e=>e.time)),period=number(settings.cycle,0);
  if(!period)period=last+.9;
@@ -40,7 +41,7 @@ export function compile(k,settings){
  for(let i=0;i<events.length;i++){
   const e=events[i],next=events.slice(i+1).find(n=>n.cord===e.cord);e.duration=next?next.time-e.time:.6;e.frame=roundFrame(e.time*RATE);
  }
- return {events,tracks,period:frames/RATE,frames,mode:settings.mode,control:settings.control?.type||'original',secondsPerCm:speed,alignment:settings.alignment,commonShift:shift};
+ return {events,tracks,period:frames/RATE,frames,mode:new Set(events.map(e=>e.mode)).size>1?'mixed':events[0].mode,control:settings.control?.type||'original',secondsPerCm:speed,alignment:settings.alignment,commonShift:shift};
 }
 export function extraSamples(){
  const result={};for(const name of ['wood','shaker','click']){
@@ -53,7 +54,7 @@ export function render(plan,samples){
  const mix=new Float64Array(plan.frames);
  for(const e of plan.events){
   let sample;
-  if(plan.mode==='twist'){
+  if((e.mode||plan.mode)==='twist'){
    const n=Math.max(3,Math.round(e.duration*.97*RATE));sample=new Float64Array(n);
    for(let i=0;i<n;i++){const t=i/RATE,a=Math.min(1,i/(.012*RATE)),r=Math.min(1,(n-1-i)/(.035*RATE));sample[i]=(Math.sin(2*Math.PI*e.frequency*t)+.13*Math.sin(4*Math.PI*e.frequency*t))/1.13*a*r;}
   }else sample=samples[e.instrument]||samples.click;
