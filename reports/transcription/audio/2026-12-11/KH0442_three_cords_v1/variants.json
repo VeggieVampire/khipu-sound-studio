@@ -1,0 +1,392 @@
+[
+  {
+    "variant_id": "KH0442_C_minus450",
+    "b_offset_ms": 0,
+    "c_offset_ms": -450,
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "event_count": 6,
+    "events": [
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "4L(5.0,Z),4",
+        "source_event_id": "p13:token0",
+        "position_cm": "5",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "velocity": 1
+      },
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "1E(9.5,Z),1",
+        "source_event_id": "p13:token1",
+        "position_cm": "19/2",
+        "onset_seconds": "103/40",
+        "onset_frame": 113558,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "1S(3.5,Z),10",
+        "source_event_id": "p13s3:token0",
+        "position_cm": "7/2",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "4L(8.5,Z),4",
+        "source_event_id": "p13s3:token1",
+        "position_cm": "17/2",
+        "onset_seconds": "14/5",
+        "onset_frame": 123480,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(7.5,Z),3",
+        "source_event_id": "p21:token0",
+        "position_cm": "15/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(10.5,Z),3",
+        "source_event_id": "p21:token1",
+        "position_cm": "21/2",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/third_minus450.wav",
+      "filename": "third_minus450.wav",
+      "sha256": "16dfdeab9b46b1d8f476bc8f020012b4d768bf6b9fcb2acdfc1824258baa76bb",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated"
+  },
+  {
+    "variant_id": "KH0442_C_minus225",
+    "b_offset_ms": 0,
+    "c_offset_ms": -225,
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "event_count": 6,
+    "events": [
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "4L(5.0,Z),4",
+        "source_event_id": "p13:token0",
+        "position_cm": "5",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "velocity": 1
+      },
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "1E(9.5,Z),1",
+        "source_event_id": "p13:token1",
+        "position_cm": "19/2",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "1S(3.5,Z),10",
+        "source_event_id": "p13s3:token0",
+        "position_cm": "7/2",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "4L(8.5,Z),4",
+        "source_event_id": "p13s3:token1",
+        "position_cm": "17/2",
+        "onset_seconds": "103/40",
+        "onset_frame": 113558,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(7.5,Z),3",
+        "source_event_id": "p21:token0",
+        "position_cm": "15/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(10.5,Z),3",
+        "source_event_id": "p21:token1",
+        "position_cm": "21/2",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/third_minus225.wav",
+      "filename": "third_minus225.wav",
+      "sha256": "086f81d2195583b6d9af92555e78aa7feba8e51c8870db6bc6514f188572f6e0",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated"
+  },
+  {
+    "variant_id": "KH0442_C_zero000",
+    "b_offset_ms": 0,
+    "c_offset_ms": 0,
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "event_count": 6,
+    "events": [
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "4L(5.0,Z),4",
+        "source_event_id": "p13:token0",
+        "position_cm": "5",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "1E(9.5,Z),1",
+        "source_event_id": "p13:token1",
+        "position_cm": "19/2",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "1S(3.5,Z),10",
+        "source_event_id": "p13s3:token0",
+        "position_cm": "7/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "4L(8.5,Z),4",
+        "source_event_id": "p13s3:token1",
+        "position_cm": "17/2",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(7.5,Z),3",
+        "source_event_id": "p21:token0",
+        "position_cm": "15/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(10.5,Z),3",
+        "source_event_id": "p21:token1",
+        "position_cm": "21/2",
+        "onset_seconds": "29/20",
+        "onset_frame": 63945,
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/third_zero000.wav",
+      "filename": "third_zero000.wav",
+      "sha256": "db2b65e8d66c2f01f837c09dac906fceefe96d3ed2ad0670a63e394a131980cc",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated"
+  },
+  {
+    "variant_id": "KH0442_C_plus225",
+    "b_offset_ms": 0,
+    "c_offset_ms": 225,
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "event_count": 6,
+    "events": [
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "4L(5.0,Z),4",
+        "source_event_id": "p13:token0",
+        "position_cm": "5",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "1E(9.5,Z),1",
+        "source_event_id": "p13:token1",
+        "position_cm": "19/2",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "1S(3.5,Z),10",
+        "source_event_id": "p13s3:token0",
+        "position_cm": "7/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "4L(8.5,Z),4",
+        "source_event_id": "p13s3:token1",
+        "position_cm": "17/2",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(7.5,Z),3",
+        "source_event_id": "p21:token0",
+        "position_cm": "15/2",
+        "onset_seconds": "13/40",
+        "onset_frame": 14332,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(10.5,Z),3",
+        "source_event_id": "p21:token1",
+        "position_cm": "21/2",
+        "onset_seconds": "67/40",
+        "onset_frame": 73868,
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/third_plus225.wav",
+      "filename": "third_plus225.wav",
+      "sha256": "68de0f8ccdaf17123c1affa3f1f67ee395ee2006eb604508443abc3b69f6745f",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated"
+  },
+  {
+    "variant_id": "KH0442_C_plus450",
+    "b_offset_ms": 0,
+    "c_offset_ms": 450,
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "event_count": 6,
+    "events": [
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "4L(5.0,Z),4",
+        "source_event_id": "p13:token0",
+        "position_cm": "5",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13",
+        "color": "W:AB",
+        "raw_token": "1E(9.5,Z),1",
+        "source_event_id": "p13:token1",
+        "position_cm": "19/2",
+        "onset_seconds": "17/8",
+        "onset_frame": 93712,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "1S(3.5,Z),10",
+        "source_event_id": "p13s3:token0",
+        "position_cm": "7/2",
+        "onset_seconds": "1/10",
+        "onset_frame": 4410,
+        "velocity": 1
+      },
+      {
+        "cord": "p13s3",
+        "color": "AB",
+        "raw_token": "4L(8.5,Z),4",
+        "source_event_id": "p13s3:token1",
+        "position_cm": "17/2",
+        "onset_seconds": "47/20",
+        "onset_frame": 103635,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(7.5,Z),3",
+        "source_event_id": "p21:token0",
+        "position_cm": "15/2",
+        "onset_seconds": "11/20",
+        "onset_frame": 24255,
+        "velocity": 1
+      },
+      {
+        "cord": "p21",
+        "color": "W:AB",
+        "raw_token": "3L(10.5,Z),3",
+        "source_event_id": "p21:token1",
+        "position_cm": "21/2",
+        "onset_seconds": "19/10",
+        "onset_frame": 83790,
+        "velocity": 1
+      }
+    ],
+    "audio": {
+      "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/third_plus450.wav",
+      "filename": "third_plus450.wav",
+      "sha256": "153182fdd1bb7ab609c99d622c56aceb36e7f291c39126e0c401633611651b35",
+      "seconds": 3.4750113378684806,
+      "peak": 0.9500106814783166
+    },
+    "listener_rating": "not yet rated"
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "schema": "khipu-preferred-trio-transfer/1.0",
+  "khipu": "KH0442",
+  "alias": "UR204",
+  "cords": [
+    {
+      "cord": "p13",
+      "parent": "primary",
+      "color": "W:AB",
+      "source_row": 32,
+      "source_event_ids": [
+        "p13:token0",
+        "p13:token1"
+      ],
+      "raw_tokens": [
+        "4L(5.0,Z),4",
+        "1E(9.5,Z),1"
+      ],
+      "positions_cm": [
+        "5",
+        "19/2"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "81/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p13s3",
+      "parent": "p13",
+      "color": "AB",
+      "source_row": 35,
+      "source_event_ids": [
+        "p13s3:token0",
+        "p13s3:token1"
+      ],
+      "raw_tokens": [
+        "1S(3.5,Z),10",
+        "4L(8.5,Z),4"
+      ],
+      "positions_cm": [
+        "7/2",
+        "17/2"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "9/4"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p21",
+      "parent": "primary",
+      "color": "W:AB",
+      "source_row": 61,
+      "source_event_ids": [
+        "p21:token0",
+        "p21:token1"
+      ],
+      "raw_tokens": [
+        "3L(7.5,Z),3",
+        "3L(10.5,Z),3"
+      ],
+      "positions_cm": [
+        "15/2",
+        "21/2"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "27/20"
+      ],
+      "notes": null
+    }
+  ],
+  "parent_child": [
+    "p13",
+    "p13s3"
+  ],
+  "third_relationship": "p21 is another primary pendant;not asserted to be adjacent to p13.",
+  "choice": "New previously unauditioned khipu trio with complete measured parent/child pair,same color roles,and a third higher-color cord. No listening/song-fit ranking.",
+  "reference_setup": "reports/transcription/audio/saved_setups/KH0517_preferred_trio_v1/setup.json",
+  "reference_setup_sha256": "f22312a985c6b560e7463695ed1e7e6c787438ad65612146f3efbe6115b361ac",
+  "settings_preserved": {
+    "recipe_id": "color_drums_v1",
+    "color_roles": [
+      "W:AB",
+      "AB",
+      "W:AB"
+    ],
+    "seconds_per_cm": "9/20",
+    "cycle_seconds": "139/40",
+    "cycle_frames": 153248,
+    "b_offset_ms": 0,
+    "c_offsets_ms": [
+      -450,
+      -225,
+      0,
+      225,
+      450
+    ],
+    "loop_repeats_per_preview_condition": 3,
+    "condition_separator_seconds": ".65"
+  },
+  "differences": "Only selected source cords/khipu changed;6 knots rather than12. Source events were not padded,duplicated,stretched or interpolated to match reference density.",
+  "preview": {
+    "path": "reports/transcription/audio/2026-12-11/KH0442_three_cords_v1/KH0442_first_pair_together_third_cord_sweep.wav",
+    "filename": "KH0442_first_pair_together_third_cord_sweep.wav",
+    "sha256": "15887d9bbdcdcff6e1fb2e35772b8f60d1b0f1ff7e38324a2a223b7fba0322ab",
+    "seconds": 54.72517006802721,
+    "peak": 0.9500106814783166
+  },
+  "inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/raw/fieldguide/KH0442.xlsx",
+      "sha256": "d10e00c5d9149a06175c6eccfdf6f0c49a4842bc98ce998c0297eb0e976c9c9f"
+    },
+    {
+      "path": "reports/transcription/audio/recipes/color_drums_v1/recipe.json",
+      "sha256": "d327179d93e428585048a2be0b7a5db80f303c9bea6f302a49197c82c44b7f43"
+    },
+    {
+      "path": "reports/transcription/audio/render_color_drums_KH0517.py",
+      "sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4"
+    }
+  ],
+  "uncertainty": "Color drum assignments,synchronization and loop closure remain audition assumptions. User preferred the whole earlier preview;no C offset individually selected.",
+  "validation": "Original preferred preview copied byte-exact;all6 raw records/coordinates/colors checked;within-cord intervals and relative offsets unchanged;exact reference frame period;nonclipping WAVs and identical preview repetitions checked."
+}

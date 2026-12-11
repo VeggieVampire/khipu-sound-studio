@@ -1,0 +1,884 @@
+{
+  "setup_id": "KH0517_preferred_trio_v1",
+  "source_generation_commit": "c9adb02",
+  "user_selection": "The first one",
+  "interpreted_reference": "First embedded preview in the prior three-cord response: B=0,third-cord offset sweep.",
+  "specific_c_offset_selected": false,
+  "cords": [
+    {
+      "cord": "p181s1",
+      "parent": "p181",
+      "color": "W:AB",
+      "source_row": 185,
+      "sequence_id": "KH0517:p181s1:r0",
+      "source_event_ids": [
+        "p181s1:token0",
+        "p181s1:token1",
+        "p181s1:token2",
+        "p181s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "1E(3.0,Z),1",
+        "1E(4.0,Z),1",
+        "2L(5.5,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "3",
+        "4",
+        "11/2"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p181s1s1",
+      "parent": "p181s1",
+      "color": "AB",
+      "source_row": 186,
+      "sequence_id": "KH0517:p181s1s1:r0",
+      "source_event_ids": [
+        "p181s1s1:token0",
+        "p181s1s1:token1",
+        "p181s1s1:token2",
+        "p181s1s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(1.5,Z),1",
+        "4L(3.5,S),4",
+        "2L(5.0,S),2",
+        "2L(6.0,S),2"
+      ],
+      "positions_cm": [
+        "3/2",
+        "7/2",
+        "5",
+        "6"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "9/10",
+        "63/40",
+        "81/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p182s1",
+      "parent": "p182",
+      "color": "W:AB",
+      "source_row": 188,
+      "sequence_id": "KH0517:p182s1:r0",
+      "source_event_ids": [
+        "p182s1:token0",
+        "p182s1:token1",
+        "p182s1:token2",
+        "p182s1:token3"
+      ],
+      "raw_tokens": [
+        "1E(3.0,Z),1",
+        "1E(4.5,Z),1",
+        "1E(5.5,Z),1",
+        "1E(7.0,Z),1"
+      ],
+      "positions_cm": [
+        "3",
+        "9/2",
+        "11/2",
+        "7"
+      ],
+      "relative_onsets_seconds": [
+        "0",
+        "27/40",
+        "9/8",
+        "9/5"
+      ],
+      "notes": null
+    }
+  ],
+  "b_offset_ms": 0,
+  "c_offsets_ms": [
+    -450,
+    -225,
+    0,
+    225,
+    450
+  ],
+  "cycle_seconds": "139/40",
+  "cycle_frames": 153248,
+  "recipe_id": "color_drums_v1",
+  "color_drums": {
+    "AB": "original synthetic low drum,seed517",
+    "W:AB": "original synthetic higher drum,seed518"
+  },
+  "seconds_per_cm": "9/20",
+  "preview": {
+    "path": "reports/transcription/audio/saved_setups/KH0517_preferred_trio_v1/preferred_preview.wav",
+    "sha256": "3cbc8a3bd9d23b48e083e7062f97dd8d4a6321a921dfb11f7a35743ef5579f2e",
+    "source_path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/child_zero000_third_cord_offset_sweep.wav",
+    "source_sha256": "3cbc8a3bd9d23b48e083e7062f97dd8d4a6321a921dfb11f7a35743ef5579f2e"
+  },
+  "selected_variants": [
+    {
+      "variant_id": "B_zero000_C_minus450",
+      "cord_a": "p181s1",
+      "cord_b": "p181s1s1",
+      "cord_c": "p182s1",
+      "b_offset_ms": 0,
+      "c_offset_ms": -450,
+      "b_offset_seconds": "0",
+      "c_offset_seconds": "-9/20",
+      "common_shift_seconds": "9/20",
+      "cycle_seconds": "139/40",
+      "cycle_frames": 153248,
+      "event_count": 12,
+      "events": [
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "11/20",
+          "onset_frame": 24255,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p181s1:token1",
+          "position_cm": "3",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.0,Z),1",
+          "source_event_id": "p181s1:token2",
+          "position_cm": "4",
+          "onset_seconds": "67/40",
+          "onset_frame": 73868,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "2L(5.5,S),2",
+          "source_event_id": "p181s1:token3",
+          "position_cm": "11/2",
+          "onset_seconds": "47/20",
+          "onset_frame": 103635,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "11/20",
+          "onset_frame": 24255,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "4L(3.5,S),4",
+          "source_event_id": "p181s1s1:token1",
+          "position_cm": "7/2",
+          "onset_seconds": "29/20",
+          "onset_frame": 63945,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(5.0,S),2",
+          "source_event_id": "p181s1s1:token2",
+          "position_cm": "5",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(6.0,S),2",
+          "source_event_id": "p181s1s1:token3",
+          "position_cm": "6",
+          "onset_seconds": "103/40",
+          "onset_frame": 113558,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p182s1:token0",
+          "position_cm": "3",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.5,Z),1",
+          "source_event_id": "p182s1:token1",
+          "position_cm": "9/2",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(5.5,Z),1",
+          "source_event_id": "p182s1:token2",
+          "position_cm": "11/2",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(7.0,Z),1",
+          "source_event_id": "p182s1:token3",
+          "position_cm": "7",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        }
+      ],
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/B_zero000_C_minus450.wav",
+        "filename": "B_zero000_C_minus450.wav",
+        "sha256": "b8ea1b108a7867f63c627c2e9188f713804f681d081b6cb0125ac265068320e7",
+        "seconds": 3.4750113378684806,
+        "peak": 0.9500106814783166
+      },
+      "listener_rating": "not yet rated",
+      "interpretation": "Exploratory phase setting,not measured synchronization."
+    },
+    {
+      "variant_id": "B_zero000_C_minus225",
+      "cord_a": "p181s1",
+      "cord_b": "p181s1s1",
+      "cord_c": "p182s1",
+      "b_offset_ms": 0,
+      "c_offset_ms": -225,
+      "b_offset_seconds": "0",
+      "c_offset_seconds": "-9/40",
+      "common_shift_seconds": "9/40",
+      "cycle_seconds": "139/40",
+      "cycle_frames": 153248,
+      "event_count": 12,
+      "events": [
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "13/40",
+          "onset_frame": 14332,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p181s1:token1",
+          "position_cm": "3",
+          "onset_seconds": "1",
+          "onset_frame": 44100,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.0,Z),1",
+          "source_event_id": "p181s1:token2",
+          "position_cm": "4",
+          "onset_seconds": "29/20",
+          "onset_frame": 63945,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "2L(5.5,S),2",
+          "source_event_id": "p181s1:token3",
+          "position_cm": "11/2",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "13/40",
+          "onset_frame": 14332,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "4L(3.5,S),4",
+          "source_event_id": "p181s1s1:token1",
+          "position_cm": "7/2",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(5.0,S),2",
+          "source_event_id": "p181s1s1:token2",
+          "position_cm": "5",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(6.0,S),2",
+          "source_event_id": "p181s1s1:token3",
+          "position_cm": "6",
+          "onset_seconds": "47/20",
+          "onset_frame": 103635,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p182s1:token0",
+          "position_cm": "3",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.5,Z),1",
+          "source_event_id": "p182s1:token1",
+          "position_cm": "9/2",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(5.5,Z),1",
+          "source_event_id": "p182s1:token2",
+          "position_cm": "11/2",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(7.0,Z),1",
+          "source_event_id": "p182s1:token3",
+          "position_cm": "7",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        }
+      ],
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/B_zero000_C_minus225.wav",
+        "filename": "B_zero000_C_minus225.wav",
+        "sha256": "6563580338bae32b34cda4303f2e175f6eb7f0358e066dfd203e21b071563f80",
+        "seconds": 3.4750113378684806,
+        "peak": 0.9500106814783166
+      },
+      "listener_rating": "not yet rated",
+      "interpretation": "Exploratory phase setting,not measured synchronization."
+    },
+    {
+      "variant_id": "B_zero000_C_zero000",
+      "cord_a": "p181s1",
+      "cord_b": "p181s1s1",
+      "cord_c": "p182s1",
+      "b_offset_ms": 0,
+      "c_offset_ms": 0,
+      "b_offset_seconds": "0",
+      "c_offset_seconds": "0",
+      "common_shift_seconds": "0",
+      "cycle_seconds": "139/40",
+      "cycle_frames": 153248,
+      "event_count": 12,
+      "events": [
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p181s1:token1",
+          "position_cm": "3",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.0,Z),1",
+          "source_event_id": "p181s1:token2",
+          "position_cm": "4",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "2L(5.5,S),2",
+          "source_event_id": "p181s1:token3",
+          "position_cm": "11/2",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "4L(3.5,S),4",
+          "source_event_id": "p181s1s1:token1",
+          "position_cm": "7/2",
+          "onset_seconds": "1",
+          "onset_frame": 44100,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(5.0,S),2",
+          "source_event_id": "p181s1s1:token2",
+          "position_cm": "5",
+          "onset_seconds": "67/40",
+          "onset_frame": 73868,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(6.0,S),2",
+          "source_event_id": "p181s1s1:token3",
+          "position_cm": "6",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p182s1:token0",
+          "position_cm": "3",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.5,Z),1",
+          "source_event_id": "p182s1:token1",
+          "position_cm": "9/2",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(5.5,Z),1",
+          "source_event_id": "p182s1:token2",
+          "position_cm": "11/2",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(7.0,Z),1",
+          "source_event_id": "p182s1:token3",
+          "position_cm": "7",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        }
+      ],
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/B_zero000_C_zero000.wav",
+        "filename": "B_zero000_C_zero000.wav",
+        "sha256": "0558f359a0920d27fc6e33fe9b66912383d0ba557aa50cddd1ec84f3b2715640",
+        "seconds": 3.4750113378684806,
+        "peak": 0.9500106814783166
+      },
+      "listener_rating": "not yet rated",
+      "interpretation": "Exploratory phase setting,not measured synchronization."
+    },
+    {
+      "variant_id": "B_zero000_C_plus225",
+      "cord_a": "p181s1",
+      "cord_b": "p181s1s1",
+      "cord_c": "p182s1",
+      "b_offset_ms": 0,
+      "c_offset_ms": 225,
+      "b_offset_seconds": "0",
+      "c_offset_seconds": "9/40",
+      "common_shift_seconds": "0",
+      "cycle_seconds": "139/40",
+      "cycle_frames": 153248,
+      "event_count": 12,
+      "events": [
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p181s1:token1",
+          "position_cm": "3",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.0,Z),1",
+          "source_event_id": "p181s1:token2",
+          "position_cm": "4",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "2L(5.5,S),2",
+          "source_event_id": "p181s1:token3",
+          "position_cm": "11/2",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "4L(3.5,S),4",
+          "source_event_id": "p181s1s1:token1",
+          "position_cm": "7/2",
+          "onset_seconds": "1",
+          "onset_frame": 44100,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(5.0,S),2",
+          "source_event_id": "p181s1s1:token2",
+          "position_cm": "5",
+          "onset_seconds": "67/40",
+          "onset_frame": 73868,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(6.0,S),2",
+          "source_event_id": "p181s1s1:token3",
+          "position_cm": "6",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p182s1:token0",
+          "position_cm": "3",
+          "onset_seconds": "13/40",
+          "onset_frame": 14332,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.5,Z),1",
+          "source_event_id": "p182s1:token1",
+          "position_cm": "9/2",
+          "onset_seconds": "1",
+          "onset_frame": 44100,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(5.5,Z),1",
+          "source_event_id": "p182s1:token2",
+          "position_cm": "11/2",
+          "onset_seconds": "29/20",
+          "onset_frame": 63945,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(7.0,Z),1",
+          "source_event_id": "p182s1:token3",
+          "position_cm": "7",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        }
+      ],
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/B_zero000_C_plus225.wav",
+        "filename": "B_zero000_C_plus225.wav",
+        "sha256": "bd3fc666bfa610ce6949217be26bdc0a2c72f1efee123cfaaf4c3102b993509e",
+        "seconds": 3.4750113378684806,
+        "peak": 0.9500106814783166
+      },
+      "listener_rating": "not yet rated",
+      "interpretation": "Exploratory phase setting,not measured synchronization."
+    },
+    {
+      "variant_id": "B_zero000_C_plus450",
+      "cord_a": "p181s1",
+      "cord_b": "p181s1s1",
+      "cord_c": "p182s1",
+      "b_offset_ms": 0,
+      "c_offset_ms": 450,
+      "b_offset_seconds": "0",
+      "c_offset_seconds": "9/20",
+      "common_shift_seconds": "0",
+      "cycle_seconds": "139/40",
+      "cycle_frames": 153248,
+      "event_count": 12,
+      "events": [
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p181s1:token1",
+          "position_cm": "3",
+          "onset_seconds": "31/40",
+          "onset_frame": 34178,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.0,Z),1",
+          "source_event_id": "p181s1:token2",
+          "position_cm": "4",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1",
+          "color": "W:AB",
+          "raw_token": "2L(5.5,S),2",
+          "source_event_id": "p181s1:token3",
+          "position_cm": "11/2",
+          "onset_seconds": "19/10",
+          "onset_frame": 83790,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "1E(1.5,Z),1",
+          "source_event_id": "p181s1s1:token0",
+          "position_cm": "3/2",
+          "onset_seconds": "1/10",
+          "onset_frame": 4410,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "4L(3.5,S),4",
+          "source_event_id": "p181s1s1:token1",
+          "position_cm": "7/2",
+          "onset_seconds": "1",
+          "onset_frame": 44100,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(5.0,S),2",
+          "source_event_id": "p181s1s1:token2",
+          "position_cm": "5",
+          "onset_seconds": "67/40",
+          "onset_frame": 73868,
+          "velocity": 1
+        },
+        {
+          "cord": "p181s1s1",
+          "color": "AB",
+          "raw_token": "2L(6.0,S),2",
+          "source_event_id": "p181s1s1:token3",
+          "position_cm": "6",
+          "onset_seconds": "17/8",
+          "onset_frame": 93712,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(3.0,Z),1",
+          "source_event_id": "p182s1:token0",
+          "position_cm": "3",
+          "onset_seconds": "11/20",
+          "onset_frame": 24255,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(4.5,Z),1",
+          "source_event_id": "p182s1:token1",
+          "position_cm": "9/2",
+          "onset_seconds": "49/40",
+          "onset_frame": 54023,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(5.5,Z),1",
+          "source_event_id": "p182s1:token2",
+          "position_cm": "11/2",
+          "onset_seconds": "67/40",
+          "onset_frame": 73868,
+          "velocity": 1
+        },
+        {
+          "cord": "p182s1",
+          "color": "W:AB",
+          "raw_token": "1E(7.0,Z),1",
+          "source_event_id": "p182s1:token3",
+          "position_cm": "7",
+          "onset_seconds": "47/20",
+          "onset_frame": 103635,
+          "velocity": 1
+        }
+      ],
+      "audio": {
+        "path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/B_zero000_C_plus450.wav",
+        "filename": "B_zero000_C_plus450.wav",
+        "sha256": "a84d5cd9c770319249f2f992183d62964813d557be224287e9d8f40a6a0f2c85",
+        "seconds": 3.4750113378684806,
+        "peak": 0.9500106814783166
+      },
+      "listener_rating": "not yet rated",
+      "interpretation": "Exploratory phase setting,not measured synchronization."
+    }
+  ],
+  "source_manifest_path": "reports/transcription/audio/2026-12-11/KH0517_three_cord_offsets_v1/manifest.json",
+  "source_manifest_sha256": "f3296c52355d0026cb9defa5e6f08c6847644c7e09e7831abce41255611a0a7c",
+  "source_inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/raw/fieldguide/KH0517.xlsx",
+      "sha256": "71896cdf07aa59f38144efe31a1ecb01eaea70ac9761a083cb64aeff2e03d8b8"
+    },
+    {
+      "path": "reports/transcription/audio/recipes/color_drums_v1/recipe.json",
+      "sha256": "d327179d93e428585048a2be0b7a5db80f303c9bea6f302a49197c82c44b7f43"
+    },
+    {
+      "path": "reports/transcription/audio/render_color_drums_KH0517.py",
+      "sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4"
+    },
+    {
+      "path": "reports/transcription/audio/2026-12-11/cord_pair_offsets_v1/variants.json",
+      "sha256": "9c3980ad1945b9c7a42a2f6abaed0c844f9eefda9fc7e041284ef68238611ffa"
+    }
+  ],
+  "listening_observation": "User said three cords felt like they fit,then selected the first preview. Preference saved at preview-group level;no exact third-cord offset inferred.",
+  "scientific_status": "Subjective preferred listening configuration,not established song identification or a statistical result."
+}

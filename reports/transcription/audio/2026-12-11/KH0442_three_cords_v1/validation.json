@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "preferred_preview_byte_identical": true,
+  "conditions": 5,
+  "knots_per_cycle": 6,
+  "color_roles_match_reference": true,
+  "seconds_per_cm_unchanged": true,
+  "cycle_frames_equal_reference": true,
+  "raw_source_records_checked": true,
+  "preview_blocks_pcm_identical": true,
+  "clipped_samples": 0
+}
