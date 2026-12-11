@@ -1,0 +1,55 @@
+{
+  "recipe_id": "color_drums_v1",
+  "source_commit": "844489e",
+  "source_renderer": "reports/transcription/audio/render_color_drums_KH0517.py",
+  "renderer_sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4",
+  "renderer_lf_canonical_sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4",
+  "frozen_renderer": "reports/transcription/audio/recipes/color_drums_v1/original_KH0517_renderer.py.txt",
+  "first_recording_manifest_sha256": "cec101292a3aa6668ea0d75c0d66f99207e72d5af8ad13559476ffce5ac440d7",
+  "byte_exact_sources_archive": "reports/transcription/audio/recipes/color_drums_v1/original_recipe_sources.zip",
+  "archive_sha256": "4ad85b08a4fedc7d69e8515c52d359b0051c355cc1c62b5be408c9083b5dacb1",
+  "color_drums": {
+    "AB": "original synthetic low drum,seed517",
+    "W:AB": "original synthetic higher drum,seed518"
+  },
+  "event_rule": "One equal-velocity strike per individually located recorded knot; no turn-count accents,extra beats,fills or song inputs.",
+  "timing": {
+    "seconds_per_cm": "9/20",
+    "first_knot_seconds": ".1",
+    "per_cord_cycle": "last relative onset +1second",
+    "sequential_inter_cord_gap_seconds": ".6",
+    "simultaneous": "First knots aligned; timing within each cord preserved. Cross-cord synchronization unknown.",
+    "loops": "Repeat whole cycle enough times to reach at least72seconds."
+  },
+  "synthesis": {
+    "sample_rate": 44100,
+    "sample_duration_seconds": ".65",
+    "mastering": "original tanh(3*mix/peak),then95percent peak;mono",
+    "instrument_identity": "Illustrative color-to-drum assignment,not an established historical decoding."
+  },
+  "original_set": {
+    "khipu": "KH0517",
+    "cords": [
+      "p180s1",
+      "p180s1s1",
+      "p181s1",
+      "p181s1s1",
+      "p182s1",
+      "p182s1s1"
+    ]
+  },
+  "original_reproduction_checks": [
+    {
+      "output": "together_single",
+      "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/color_drums/color_drums_together_once.wav",
+      "sha256": "e874632ef41d0a9c015a59d7b26a664b7fd5a374904dce2025f53ddd00b0e1ef",
+      "pcm_identical": true
+    },
+    {
+      "output": "sequential_single",
+      "path": "reports/transcription/audio/2026-12-11/KH0517_six_cords/color_drums/color_drums_one_after_another_once.wav",
+      "sha256": "0e3fae62002f5f854a5ab5e13cb60b4500c4f0cd248323cbcf1bf3e2cea85cb3",
+      "pcm_identical": true
+    }
+  ]
+}

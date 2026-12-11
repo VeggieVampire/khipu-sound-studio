@@ -1,0 +1,339 @@
+{
+  "recipe_id": "color_drums_v1",
+  "recipe_path": "reports/transcription/audio/recipes/color_drums_v1/recipe.json",
+  "recipe_sha256": "d327179d93e428585048a2be0b7a5db80f303c9bea6f302a49197c82c44b7f43",
+  "khipu": "KH0441",
+  "alias": "UR203",
+  "whole_khipu": false,
+  "selection": "All complete >=2-event individually resolved E/L/S runs in the same AB,W:AB categories. No song match or audio ranking used.",
+  "cord_count": 5,
+  "knot_events_per_cycle": 11,
+  "cords": [
+    {
+      "cord": "p43",
+      "parent": "primary",
+      "color": "W:AB",
+      "source_row": 67,
+      "events": 3,
+      "complete_recorded_cord": true,
+      "positions_cm": [
+        "8",
+        "13",
+        "39/2"
+      ],
+      "onsets_seconds": [
+        "0",
+        "9/4",
+        "207/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p59s1",
+      "parent": "p59",
+      "color": "W:AB",
+      "source_row": 93,
+      "events": 2,
+      "complete_recorded_cord": true,
+      "positions_cm": [
+        "29/2",
+        "20"
+      ],
+      "onsets_seconds": [
+        "0",
+        "99/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p64s2",
+      "parent": "p64",
+      "color": "W:AB",
+      "source_row": 103,
+      "events": 2,
+      "complete_recorded_cord": true,
+      "positions_cm": [
+        "17/2",
+        "18"
+      ],
+      "onsets_seconds": [
+        "0",
+        "171/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p71",
+      "parent": "primary",
+      "color": "AB",
+      "source_row": 112,
+      "events": 2,
+      "complete_recorded_cord": true,
+      "positions_cm": [
+        "11",
+        "31/2"
+      ],
+      "onsets_seconds": [
+        "0",
+        "81/40"
+      ],
+      "notes": null
+    },
+    {
+      "cord": "p80",
+      "parent": "primary",
+      "color": "AB",
+      "source_row": 122,
+      "events": 2,
+      "complete_recorded_cord": true,
+      "positions_cm": [
+        "9",
+        "21"
+      ],
+      "onsets_seconds": [
+        "0",
+        "27/5"
+      ],
+      "notes": null
+    }
+  ],
+  "events": [
+    {
+      "cord": "p43",
+      "color": "W:AB",
+      "raw_token": "1E(8.0,Z),1",
+      "source_event_id": "p43:token0",
+      "source_row": 67,
+      "position_cm": "8",
+      "relative_onset_seconds": "0",
+      "audio_start_frame": 4410,
+      "knot_type": "E",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p43",
+      "color": "W:AB",
+      "raw_token": "8L(13.0,Z),8",
+      "source_event_id": "p43:token1",
+      "source_row": 67,
+      "position_cm": "13",
+      "relative_onset_seconds": "9/4",
+      "audio_start_frame": 103635,
+      "knot_type": "L",
+      "turn_count": 8,
+      "velocity": 1
+    },
+    {
+      "cord": "p43",
+      "color": "W:AB",
+      "raw_token": "1S(19.5,Z),10",
+      "source_event_id": "p43:token2",
+      "source_row": 67,
+      "position_cm": "39/2",
+      "relative_onset_seconds": "207/40",
+      "audio_start_frame": 232627,
+      "knot_type": "S",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p59s1",
+      "color": "W:AB",
+      "raw_token": "1E(14.5,S),1",
+      "source_event_id": "p59s1:token0",
+      "source_row": 93,
+      "position_cm": "29/2",
+      "relative_onset_seconds": "0",
+      "audio_start_frame": 4410,
+      "knot_type": "E",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p59s1",
+      "color": "W:AB",
+      "raw_token": "1S(20.0,Z),10",
+      "source_event_id": "p59s1:token1",
+      "source_row": 93,
+      "position_cm": "20",
+      "relative_onset_seconds": "99/40",
+      "audio_start_frame": 113558,
+      "knot_type": "S",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p64s2",
+      "color": "W:AB",
+      "raw_token": "7L(8.5,Z),7",
+      "source_event_id": "p64s2:token0",
+      "source_row": 103,
+      "position_cm": "17/2",
+      "relative_onset_seconds": "0",
+      "audio_start_frame": 4410,
+      "knot_type": "L",
+      "turn_count": 7,
+      "velocity": 1
+    },
+    {
+      "cord": "p64s2",
+      "color": "W:AB",
+      "raw_token": "9L(18.0,Z),9",
+      "source_event_id": "p64s2:token1",
+      "source_row": 103,
+      "position_cm": "18",
+      "relative_onset_seconds": "171/40",
+      "audio_start_frame": 192938,
+      "knot_type": "L",
+      "turn_count": 9,
+      "velocity": 1
+    },
+    {
+      "cord": "p71",
+      "color": "AB",
+      "raw_token": "1E(11.0,S),1",
+      "source_event_id": "p71:token0",
+      "source_row": 112,
+      "position_cm": "11",
+      "relative_onset_seconds": "0",
+      "audio_start_frame": 4410,
+      "knot_type": "E",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p71",
+      "color": "AB",
+      "raw_token": "1S(15.5,Z),10",
+      "source_event_id": "p71:token1",
+      "source_row": 112,
+      "position_cm": "31/2",
+      "relative_onset_seconds": "81/40",
+      "audio_start_frame": 93712,
+      "knot_type": "S",
+      "turn_count": 1,
+      "velocity": 1
+    },
+    {
+      "cord": "p80",
+      "color": "AB",
+      "raw_token": "5L(9.0,Z),5",
+      "source_event_id": "p80:token0",
+      "source_row": 122,
+      "position_cm": "9",
+      "relative_onset_seconds": "0",
+      "audio_start_frame": 4410,
+      "knot_type": "L",
+      "turn_count": 5,
+      "velocity": 1
+    },
+    {
+      "cord": "p80",
+      "color": "AB",
+      "raw_token": "1E(21.0,S),1",
+      "source_event_id": "p80:token1",
+      "source_row": 122,
+      "position_cm": "21",
+      "relative_onset_seconds": "27/5",
+      "audio_start_frame": 242550,
+      "knot_type": "E",
+      "turn_count": 1,
+      "velocity": 1
+    }
+  ],
+  "excluded_same_color_cords": [
+    {
+      "cord": "p14s1",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p44s1",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p45s1",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p47s1",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p56",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p63",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    },
+    {
+      "cord": "p82",
+      "reason": "Not a complete >=2-event ordinary individually resolved run under this selection policy."
+    }
+  ],
+  "color_drums": {
+    "AB": "original synthetic low drum,seed517",
+    "W:AB": "original synthetic higher drum,seed518"
+  },
+  "mapping_or_timing_changes": false,
+  "source_manifest_for_previous_set": "reports/transcription/audio/2026-12-11/KH0517_six_cords/color_drums/manifest.json",
+  "inputs": [
+    {
+      "path": "data/processed/khipus.json",
+      "sha256": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4"
+    },
+    {
+      "path": "data/processed/sequences.json",
+      "sha256": "c5eab9920a8d6318c455b68d0f33986e6e80819a4b33eecd2d0bbc808298605e"
+    },
+    {
+      "path": "data/raw/fieldguide/KH0441.xlsx",
+      "sha256": "882c0552f64fb9aac1e65be546fb63a1e53a18c94f542f2502f9ab53753c943e"
+    },
+    {
+      "path": "reports/transcription/audio/render_color_drums_KH0517.py",
+      "sha256": "7ece05338bcc009ec95ddc652195c5aeb7e70a46df45750787f8d88dd4ec14c4"
+    }
+  ],
+  "outputs": {
+    "together": {
+      "path": "reports/transcription/audio/2026-12-11/KH0441_color_drums_v1/KH0441_together_looped.wav",
+      "sha256": "46a10435b61b81f93848f8e35e47d1b323eac79eb66f504eaceadff9ef1d6d56",
+      "seconds": 76.8,
+      "cycles": 12,
+      "peak": 0.9500106814783166,
+      "rms": 0.11280896229642469,
+      "identical_loop_blocks": true
+    },
+    "together_single": {
+      "path": "reports/transcription/audio/2026-12-11/KH0441_color_drums_v1/KH0441_together_once.wav",
+      "sha256": "984b6bbd96cb62dd05b446f05312206772538a4b10e3cdd6271f489d7b24d66f",
+      "seconds": 6.4,
+      "cycles": 1,
+      "peak": 0.9500106814783166,
+      "rms": 0.11280896229642469,
+      "identical_loop_blocks": true
+    },
+    "one_after_another": {
+      "path": "reports/transcription/audio/2026-12-11/KH0441_color_drums_v1/KH0441_one_after_another_looped.wav",
+      "sha256": "04556b402024d5c27b8355b2e6f05036830306af2011c735a7800a71373f1169",
+      "seconds": 80.25006802721089,
+      "cycles": 3,
+      "peak": 0.9500106814783166,
+      "rms": 0.14633147226452076,
+      "identical_loop_blocks": true
+    },
+    "one_after_another_single": {
+      "path": "reports/transcription/audio/2026-12-11/KH0441_color_drums_v1/KH0441_one_after_another_once.wav",
+      "sha256": "87a15534f4b52f03379a9c86470f0da04840c52814f3c415b252a80b39e9438b",
+      "seconds": 26.75002267573696,
+      "cycles": 1,
+      "peak": 0.9500106814783166,
+      "rms": 0.14633147226452076,
+      "identical_loop_blocks": true
+    }
+  },
+  "validation": "Original KH0517 together/sequential PCM reproduced byte-for-byte; all11 new raw records/positions matched; same ratio-preserving timing,color samples and master; nonclipping WAVs and identical repeats checked.",
+  "uncertainty": "Cross-cord phase,loop closure,drum identification and absolute tempo are playback assumptions. This is a percussion hypothesis,not proof of intended music."
+}
