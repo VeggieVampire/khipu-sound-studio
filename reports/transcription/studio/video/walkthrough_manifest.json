@@ -1,0 +1,729 @@
+{
+  "preset": {
+    "id": "HUM-02",
+    "name": "HUM-02 · KH0049 parent p91 + two children · humming",
+    "khipu": "KH0049",
+    "settings": {
+      "khipu": "KH0049",
+      "includeUnresolved": true,
+      "tracks": [
+        {
+          "cord": "p91",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p91s4",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p91s7",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        }
+      ],
+      "mode": "count",
+      "alignment": "attachment",
+      "secondsPerCm": 0.45,
+      "cycle": 0,
+      "defaultInstrument": "tone",
+      "palette": {
+        "W": "tone",
+        "AB": "tone",
+        "MB": "tone"
+      },
+      "control": {
+        "type": "original",
+        "seed": 42
+      }
+    },
+    "note": "Confirmed sustained humming voice transferred to KH0049. Parent p91 has 4 knot entries; direct children p91s4 and p91s7 each have 3. Both attach at recorded 7.5 cm depth. Other children excluded to keep exactly three cords. Count pitch, original spacing, zero offsets."
+  },
+  "plan": {
+    "events": [
+      {
+        "cord": "p91",
+        "index": 0,
+        "id": "KH0049:p91:token0",
+        "raw": "6S(2.5,S),6000",
+        "color": "W",
+        "type": "S",
+        "twist": "S",
+        "position": 2.5,
+        "time": 1.225,
+        "uncertain": true,
+        "interpretation": "one sound per positioned source entry; group not expanded",
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 5,
+        "countOrTurns": 6,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 396.4471435546875,
+        "gain": 1,
+        "duration": 3.15,
+        "frame": 54023
+      },
+      {
+        "cord": "p91",
+        "index": 1,
+        "id": "KH0049:p91:token1",
+        "raw": "4S(9.5,S),400",
+        "color": "W",
+        "type": "S",
+        "twist": "S",
+        "position": 9.5,
+        "time": 4.375,
+        "uncertain": true,
+        "interpretation": "one sound per positioned source entry; group not expanded",
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 3,
+        "countOrTurns": 4,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 313.2421875,
+        "gain": 1,
+        "duration": 2.7,
+        "frame": 192938
+      },
+      {
+        "cord": "p91",
+        "index": 2,
+        "id": "KH0049:p91:token2",
+        "raw": "8S(15.5,S),80",
+        "color": "W",
+        "type": "S",
+        "twist": "S",
+        "position": 15.5,
+        "time": 7.075,
+        "uncertain": true,
+        "interpretation": "one sound per positioned source entry; group not expanded",
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 7,
+        "countOrTurns": 8,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 501.75341606140137,
+        "gain": 1,
+        "duration": 2.7,
+        "frame": 312008
+      },
+      {
+        "cord": "p91",
+        "index": 3,
+        "id": "KH0049:p91:token3",
+        "raw": "5L(21.5,S),5",
+        "color": "W",
+        "type": "L",
+        "twist": "S",
+        "position": 21.5,
+        "time": 9.775,
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 4,
+        "countOrTurns": 5,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 352.3974609375,
+        "gain": 1,
+        "duration": 0.6,
+        "frame": 431078
+      },
+      {
+        "cord": "p91s4",
+        "index": 0,
+        "id": "KH0049:p91s4:token0",
+        "raw": "1S(3.0,S),100",
+        "color": "AB",
+        "type": "S",
+        "twist": "S",
+        "position": 3,
+        "time": 4.825,
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 0,
+        "countOrTurns": 1,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 220,
+        "gain": 1,
+        "duration": 3.1499999999999995,
+        "frame": 212782
+      },
+      {
+        "cord": "p91s4",
+        "index": 1,
+        "id": "KH0049:p91s4:token1",
+        "raw": "6S(10.0,S),60",
+        "color": "AB",
+        "type": "S",
+        "twist": "S",
+        "position": 10,
+        "time": 7.975,
+        "uncertain": true,
+        "interpretation": "one sound per positioned source entry; group not expanded",
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 5,
+        "countOrTurns": 6,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 396.4471435546875,
+        "gain": 1,
+        "duration": 2.25,
+        "frame": 351698
+      },
+      {
+        "cord": "p91s4",
+        "index": 2,
+        "id": "KH0049:p91s4:token2",
+        "raw": "8L(15.0,S),8",
+        "color": "AB",
+        "type": "L",
+        "twist": "S",
+        "position": 15,
+        "time": 10.225,
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 7,
+        "countOrTurns": 8,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 501.75341606140137,
+        "gain": 1,
+        "duration": 0.6,
+        "frame": 450922
+      },
+      {
+        "cord": "p91s7",
+        "index": 0,
+        "id": "KH0049:p91s7:token0",
+        "raw": "2S(3.0,S),200",
+        "color": "MB",
+        "type": "S",
+        "twist": "S",
+        "position": 3,
+        "time": 4.825,
+        "uncertain": true,
+        "interpretation": "one sound per positioned source entry; group not expanded",
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 1,
+        "countOrTurns": 2,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 247.5,
+        "gain": 1,
+        "duration": 2.25,
+        "frame": 212782
+      },
+      {
+        "cord": "p91s7",
+        "index": 1,
+        "id": "KH0049:p91s7:token1",
+        "raw": "1S(8.0,S),10",
+        "color": "MB",
+        "type": "S",
+        "twist": "S",
+        "position": 8,
+        "time": 7.075,
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 0,
+        "countOrTurns": 1,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 220,
+        "gain": 1,
+        "duration": 2.925,
+        "frame": 312008
+      },
+      {
+        "cord": "p91s7",
+        "index": 2,
+        "id": "KH0049:p91s7:token2",
+        "raw": "2L(14.5,S),2",
+        "color": "MB",
+        "type": "L",
+        "twist": "S",
+        "position": 14.5,
+        "time": 10,
+        "mode": "count",
+        "instrument": "tone",
+        "rank": 1,
+        "countOrTurns": 2,
+        "pitchMapping": "220 Hz × (9/8)^(count−1)",
+        "frequency": 247.5,
+        "gain": 1,
+        "duration": 0.6,
+        "frame": 441000
+      }
+    ],
+    "tracks": [
+      {
+        "cord": "p91",
+        "color": "W",
+        "mode": "count",
+        "times": [
+          1.225,
+          4.375,
+          7.075,
+          9.775
+        ],
+        "originCm": 0,
+        "originTime": 0.1
+      },
+      {
+        "cord": "p91s4",
+        "color": "AB",
+        "mode": "count",
+        "times": [
+          4.825,
+          7.975,
+          10.225
+        ],
+        "originCm": 7.5,
+        "originTime": 3.475
+      },
+      {
+        "cord": "p91s7",
+        "color": "MB",
+        "mode": "count",
+        "times": [
+          4.825,
+          7.075,
+          10
+        ],
+        "originCm": 7.5,
+        "originTime": 3.475
+      }
+    ],
+    "period": 11.12498866213152,
+    "frames": 490612,
+    "mode": "count",
+    "control": "original",
+    "secondsPerCm": 0.45,
+    "alignment": "attachment",
+    "commonShift": 0
+  },
+  "hashes": {
+    "data/processed/khipus.json": "7028758c9394f613e87b09591c90f4b11ba41c7a6b0b2dc59c53376891af90f4",
+    "reports/transcription/studio/engine.mjs": "2433a483a243b80581243e6193e4ed50a58063a5bb6cf51a0927d963e51b4c54",
+    "reports/transcription/studio/builder_presets.mjs": "ca8fd7c60f5954f533c1a4aa0c959aa28c0411ff35589c2245b064ac84725b66"
+  },
+  "totalSeconds": 95.23400000000001,
+  "introSeconds": 11.125,
+  "playbackStarts": 60.125,
+  "playbackEnds": 83.23400000000001,
+  "liveCapture": {
+    "animated": [
+      {
+        "file": "live-000.png",
+        "at": 0
+      },
+      {
+        "file": "live-001.png",
+        "at": 0.408
+      },
+      {
+        "file": "live-002.png",
+        "at": 0.788
+      },
+      {
+        "file": "live-003.png",
+        "at": 1.165
+      },
+      {
+        "file": "live-004.png",
+        "at": 1.58
+      },
+      {
+        "file": "live-005.png",
+        "at": 1.819
+      },
+      {
+        "file": "live-006.png",
+        "at": 2.038
+      },
+      {
+        "file": "live-007.png",
+        "at": 2.286
+      },
+      {
+        "file": "live-008.png",
+        "at": 2.522
+      },
+      {
+        "file": "live-009.png",
+        "at": 2.757
+      },
+      {
+        "file": "live-010.png",
+        "at": 2.994
+      },
+      {
+        "file": "live-011.png",
+        "at": 3.231
+      },
+      {
+        "file": "live-012.png",
+        "at": 3.468
+      },
+      {
+        "file": "live-013.png",
+        "at": 3.691
+      },
+      {
+        "file": "live-014.png",
+        "at": 3.931
+      },
+      {
+        "file": "live-015.png",
+        "at": 4.171
+      },
+      {
+        "file": "live-016.png",
+        "at": 4.422
+      },
+      {
+        "file": "live-017.png",
+        "at": 4.66
+      },
+      {
+        "file": "live-018.png",
+        "at": 4.897
+      },
+      {
+        "file": "live-019.png",
+        "at": 5.135
+      },
+      {
+        "file": "live-020.png",
+        "at": 5.389
+      },
+      {
+        "file": "live-021.png",
+        "at": 5.785
+      },
+      {
+        "file": "live-022.png",
+        "at": 6.166
+      },
+      {
+        "file": "live-023.png",
+        "at": 6.579
+      },
+      {
+        "file": "live-024.png",
+        "at": 6.99
+      },
+      {
+        "file": "live-025.png",
+        "at": 7.365
+      },
+      {
+        "file": "live-026.png",
+        "at": 7.761
+      },
+      {
+        "file": "live-027.png",
+        "at": 7.996
+      },
+      {
+        "file": "live-028.png",
+        "at": 8.231
+      },
+      {
+        "file": "live-029.png",
+        "at": 8.465
+      },
+      {
+        "file": "live-030.png",
+        "at": 8.701
+      },
+      {
+        "file": "live-031.png",
+        "at": 9.064
+      },
+      {
+        "file": "live-032.png",
+        "at": 9.301
+      },
+      {
+        "file": "live-033.png",
+        "at": 9.522
+      },
+      {
+        "file": "live-034.png",
+        "at": 9.761
+      },
+      {
+        "file": "live-035.png",
+        "at": 9.998
+      },
+      {
+        "file": "live-036.png",
+        "at": 10.236
+      },
+      {
+        "file": "live-037.png",
+        "at": 10.488
+      },
+      {
+        "file": "live-038.png",
+        "at": 10.723
+      },
+      {
+        "file": "live-039.png",
+        "at": 10.958
+      },
+      {
+        "file": "live-040.png",
+        "at": 11.194
+      },
+      {
+        "file": "live-041.png",
+        "at": 11.432
+      },
+      {
+        "file": "live-042.png",
+        "at": 11.668
+      },
+      {
+        "file": "live-043.png",
+        "at": 11.888
+      },
+      {
+        "file": "live-044.png",
+        "at": 12.139
+      },
+      {
+        "file": "live-045.png",
+        "at": 12.379
+      },
+      {
+        "file": "live-046.png",
+        "at": 12.63
+      },
+      {
+        "file": "live-047.png",
+        "at": 12.864
+      },
+      {
+        "file": "live-048.png",
+        "at": 13.102
+      },
+      {
+        "file": "live-049.png",
+        "at": 13.336
+      },
+      {
+        "file": "live-050.png",
+        "at": 13.587
+      },
+      {
+        "file": "live-051.png",
+        "at": 13.821
+      },
+      {
+        "file": "live-052.png",
+        "at": 14.074
+      },
+      {
+        "file": "live-053.png",
+        "at": 14.31
+      },
+      {
+        "file": "live-054.png",
+        "at": 14.574
+      },
+      {
+        "file": "live-055.png",
+        "at": 14.813
+      },
+      {
+        "file": "live-056.png",
+        "at": 15.05
+      },
+      {
+        "file": "live-057.png",
+        "at": 15.302
+      },
+      {
+        "file": "live-058.png",
+        "at": 15.525
+      },
+      {
+        "file": "live-059.png",
+        "at": 15.761
+      },
+      {
+        "file": "live-060.png",
+        "at": 15.997
+      },
+      {
+        "file": "live-061.png",
+        "at": 16.233
+      },
+      {
+        "file": "live-062.png",
+        "at": 16.468
+      },
+      {
+        "file": "live-063.png",
+        "at": 16.704
+      },
+      {
+        "file": "live-064.png",
+        "at": 16.94
+      },
+      {
+        "file": "live-065.png",
+        "at": 17.178
+      },
+      {
+        "file": "live-066.png",
+        "at": 17.431
+      },
+      {
+        "file": "live-067.png",
+        "at": 17.669
+      },
+      {
+        "file": "live-068.png",
+        "at": 17.92
+      },
+      {
+        "file": "live-069.png",
+        "at": 18.156
+      },
+      {
+        "file": "live-070.png",
+        "at": 18.407
+      },
+      {
+        "file": "live-071.png",
+        "at": 18.643
+      },
+      {
+        "file": "live-072.png",
+        "at": 18.88
+      },
+      {
+        "file": "live-073.png",
+        "at": 19.118
+      },
+      {
+        "file": "live-074.png",
+        "at": 19.355
+      },
+      {
+        "file": "live-075.png",
+        "at": 19.591
+      },
+      {
+        "file": "live-076.png",
+        "at": 19.828
+      },
+      {
+        "file": "live-077.png",
+        "at": 20.066
+      },
+      {
+        "file": "live-078.png",
+        "at": 20.302
+      },
+      {
+        "file": "live-079.png",
+        "at": 20.553
+      },
+      {
+        "file": "live-080.png",
+        "at": 20.773
+      },
+      {
+        "file": "live-081.png",
+        "at": 21.011
+      },
+      {
+        "file": "live-082.png",
+        "at": 21.249
+      },
+      {
+        "file": "live-083.png",
+        "at": 21.486
+      },
+      {
+        "file": "live-084.png",
+        "at": 21.722
+      },
+      {
+        "file": "live-085.png",
+        "at": 21.958
+      },
+      {
+        "file": "live-086.png",
+        "at": 22.193
+      },
+      {
+        "file": "live-087.png",
+        "at": 22.429
+      },
+      {
+        "file": "live-088.png",
+        "at": 22.668
+      },
+      {
+        "file": "live-089.png",
+        "at": 22.889
+      }
+    ],
+    "liveDuration": 23.109
+  },
+  "method": "Actual Chrome UI screenshots captured over real playback time, encoded at 15fps; static setup and control frames held for readability. Soundtrack rendered from the identical unmodified studio engine and preset, synchronized to playback restart. No microphone narration. UI motion sampled about 4fps.",
+  "chapters": [
+    {
+      "file": "setup.png",
+      "duration": 13
+    },
+    {
+      "file": "01-enter-code.png",
+      "duration": 6
+    },
+    {
+      "file": "02-loaded.png",
+      "duration": 5
+    },
+    {
+      "file": "03-family-map.png",
+      "duration": 7
+    },
+    {
+      "file": "04-attachments.png",
+      "duration": 7
+    },
+    {
+      "file": "05-toggle-off.png",
+      "duration": 3
+    },
+    {
+      "file": "06-toggle-on.png",
+      "duration": 4
+    },
+    {
+      "file": "07-ready.png",
+      "duration": 4
+    },
+    {
+      "file": "08-save-dialog.png",
+      "duration": 7
+    },
+    {
+      "file": "09-saved-code.png",
+      "duration": 5
+    }
+  ]
+}
