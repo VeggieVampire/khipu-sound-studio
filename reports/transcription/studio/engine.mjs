@@ -1,4 +1,4 @@
-import {recordedOrigins} from './layout.mjs?v=2.5';
+import {recordedOrigins} from './layout.mjs?v=2.9';
 export const RATE=44100,VERSION='color-drum-studio/1.0';
 export const INSTRUMENTS={low:'Low drum',high:'Higher drum',wood:'Woodblock',shaker:'Shaker',click:'Neutral click',tone:'Simple tone',flute:'Flute',panpipe:'Panpipe'};
 // Python renderer uses ties-to-even for sample frames. Preserve its rounding.

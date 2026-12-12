@@ -1,8 +1,8 @@
 // Exact attachment depths are used only where the parent Position field is unambiguous.
 export function attachmentDepthCm(parent,childCount){
- const raw=String(parent.raw?.Position??'').replace(/\s/g,''),m=raw.match(/^\((\d+):(\d*\.?\d+)\)$/);
- if(!m||Number(m[1])!==childCount||childCount<1)return null;
- const depth=Number(m[2]);if(!Number.isFinite(depth)||depth<0||(Number.isFinite(parent.length_cm)&&depth>parent.length_cm))return null;
+ const raw=String(parent.raw?.Position??'').replace(/\s/g,''),groups=[...raw.matchAll(/\((\d+):(\d*\.?\d+)\)/g)];
+ if(!groups.length||groups.map(m=>m[0]).join('')!==raw||groups.reduce((n,m)=>n+Number(m[1]),0)!==childCount||childCount<1)return null;
+ const depths=groups.map(m=>Number(m[2])),depth=depths[0];if(depths.some(d=>d!==depth)||!Number.isFinite(depth)||depth<0||(Number.isFinite(parent.length_cm)&&depth>parent.length_cm))return null;
  return depth;
 }
 export function layoutKhipu(cords,{rowStep=225,pixelsPerCm=null}={}){

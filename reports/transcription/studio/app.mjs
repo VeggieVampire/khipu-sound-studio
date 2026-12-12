@@ -1,4 +1,4 @@
-import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.7';
+import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.9';
 import {compile,render,wav,extraSamples,positionedCord,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.8';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,t)=>`<option value="${esc(v)}">${esc(t)}</option>`;
