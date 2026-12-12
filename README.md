@@ -1,3 +1,30 @@
+# Khipu Sound Studio
+
+Build and loop musical experiments directly from source-linked khipu cords. Explore all 677 catalogued khipus, select any number of cords or connected families, see cord colors and knot turn/count numbers, and listen with recorded spacing.
+
+## Run the studio
+
+Requires Python 3.10 or later. From this repository’s root, run:
+
+```powershell
+python reports/transcription/studio/serve_studio.py
+```
+
+Open **http://127.0.0.1:8787/** in Chrome. Keep the server running while using the studio. On Windows, you can also double-click `reports/transcription/studio/start_studio.pyw`. The studio server uses the Python standard library; the broader research scripts have their own dependencies.
+
+## Build a loop
+
+1. Choose a khipu and click cords on its connected map. Enable **Include all child cords** to select a family.
+2. The default humming voice uses turn/count numbers for pitch and recorded knot spacing for timing. Change instruments by color or override individual cords.
+3. Choose **Recorded parent attachments** for source-supported child origins. If playback is blocked, the screen explains why and offers guided fixes; Auto-fix never invents missing measurements.
+4. Press **Play selected cords** and enable **Loop**. Adjust volume and offsets, then save your arrangement or export JSON/WAV.
+
+Preset codes: **HUM-01** is the confirmed sustained-tone trial; **HUM-02** uses KH0049 parent p91 with p91s4 and p91s7 at recorded 7.5 cm attachment depths. TURN-01 and FAMILY-01/02 retain the other listening experiments. Personal SAVED- codes live in the browser where you save them; export JSON to transfer an arrangement to another browser or computer.
+
+The sound mappings are exploratory listening choices, not an established musical decoding of khipus. Original source measurements and uncertain readings remain labeled. See [studio documentation](reports/transcription/studio/README.txt), [sources](SOURCES.md), and the retained research history below. GitHub stores the code and data; running this Python-backed studio requires the local server.
+
+---
+
 <!-- FIXED_COMPLEMENTARY_UPDATE -->
 ## Latest fixed complementary-cord experiment
 
