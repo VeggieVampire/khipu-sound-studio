@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "existing_settings_unchanged": true,
+  "migration_idempotent": true,
+  "reordering_keeps_codes": true,
+  "new_codes_unique": true,
+  "counter_prevents_reuse": true,
+  "duplicate_codes_repaired": true
+}

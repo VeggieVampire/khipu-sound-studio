@@ -1,4 +1,5 @@
-import {BUILDER_PRESETS} from './builder_presets.mjs?v=3.1';
+import {assignSavedCodes} from './saved_preset_codes.mjs?v=3.2';
+import {BUILDER_PRESETS} from './builder_presets.mjs?v=3.3';
 import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.9';
 import {compile,render,wav,extraSamples,positionedCord,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.8';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,8 +32,9 @@ function renderCatalog(){
  $('khipu').innerHTML=list.map(k=>opt(k.id,`${k.id} · ${k.alias||'No alias'}`)).join('');if(S.k)$('khipu').value=S.k.id;
 }
 function renderPresets(){
- $('preset').innerHTML='<option value="draft" disabled>Current arrangement</option><optgroup label="Research presets">'+S.presets.map(p=>opt(p.id,p.name)).join('')+'</optgroup>'+(S.saved.length?'<optgroup label="Your saved setups">'+S.saved.map((p,i)=>opt('local:'+i,p.name)).join('')+'</optgroup>':'');
+ $('preset').innerHTML='<option value="draft" disabled>Current arrangement</option><optgroup label="Research presets">'+S.presets.map(p=>opt(p.id,p.name)).join('')+'</optgroup>'+(S.saved.length?'<optgroup label="Your saved setups">'+S.saved.map((p,i)=>opt('local:'+i,p.code+' · '+p.name)).join('')+'</optgroup>':'');
  $('buildPreset').innerHTML=$('preset').innerHTML;$('buildPreset').value=$('preset').value||'draft';
+ $('savedCodeList').innerHTML=S.saved.map(p=>'<button class="secondary saved-code-choice" data-saved-code="'+esc(p.code)+'"><b>'+esc(p.code)+'</b> · '+esc(p.name)+'</button>').join('')||'<p class="small">Save an arrangement to give it a code.</p>';$('savedCodeList').querySelectorAll('[data-saved-code]').forEach(b=>b.onclick=()=>loadPreset(b.dataset.savedCode).catch(fail));
 }
 async function loadKhipu(id,{settings=null}={}){
  const token=++loadTicket;$('status').textContent=`Loading ${id}…`;
@@ -49,7 +51,8 @@ async function loadKhipu(id,{settings=null}={}){
  syncControls();refresh({tracks:true,library:true});renderWhole();persist();
 }
 async function loadPreset(id){
- if(id.startsWith('local:')){const p=S.saved[Number(id.split(':')[1])];if(!p)return;await loadKhipu(p.settings.khipu,{settings:safeSettings(p.settings)});$('presetNote').textContent=p.notes||'Your saved arrangement.';setReference(null);$('preset').value=id;return;}
+ const savedIndex=S.saved.findIndex(p=>p.code===id);if(savedIndex>=0)id='local:'+savedIndex;
+ if(id.startsWith('local:')){const p=S.saved[Number(id.split(':')[1])];if(!p)return;await loadKhipu(p.settings.khipu,{settings:safeSettings(p.settings)});$('presetNote').textContent=p.notes||'Your saved arrangement.';setReference(null);$('preset').value=id;$('buildPreset').value=id;$('buildCode').value=p.code;$('loop').checked=p.loop??true;return;}
  const p=S.presets.find(p=>p.id===id);if(!p)return;if(p.settings){await loadKhipu(p.khipu,{settings:safeSettings(p.settings)});$('presetNote').textContent=p.note||'';setReference(null);$('preset').value=id;$('buildPreset').value=id;$('buildCode').value=id;$('loop').checked=true;return;}const x=defaults();x.khipu=p.khipu;x.cycle=p.cycle;x.tracks=p.cords.map((cord,i)=>({cord,offsetMs:p.offsets[i]||0,muted:false}));
  await loadKhipu(p.khipu,{settings:x});$('presetNote').textContent=p.note||'';setReference(p.audio);$('preset').value=id;
 }
@@ -220,7 +223,7 @@ function tick(){
 function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude and turn/count pitch mapping (1 = 220 Hz, each +1 multiplies frequency by 9/8) are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
- $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();S.saved.push({...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString()});try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);$('buildPreset').value=$('preset').value;toast('Arrangement saved in this browser.');};
+ $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();const coded=assignSavedCodes([...S.saved,{...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString(),loop:$('loop').checked}],S.nextSavedCode);S.saved=coded.saved;S.nextSavedCode=coded.nextNumber;try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));localStorage.setItem('khipuStudio:nextSavedCode',String(S.nextSavedCode));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);$('buildPreset').value=$('preset').value;$('buildCode').value=S.saved.at(-1).code;toast('Saved as '+S.saved.at(-1).code+' · '+name+'.');};
 }
 async function changeView(view){
  S.view=view;document.body.classList.toggle('building',view==='collection');document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+view));document.querySelectorAll('.nav').forEach(e=>e.classList.toggle('active',e.dataset.view===view));
@@ -257,7 +260,7 @@ async function init(){
  try{
   const [stats,catalog,presets,meta,binary]=await Promise.all([get('/api/overview'),get('/api/catalog'),get('/api/presets'),get('/studio/assets/samples.json'),fetch('/api/drum-samples').then(r=>{if(!r.ok)throw Error('Drum sample load failed');return r.arrayBuffer();})]);
   S.mapLengthScale=Math.max(.5,Math.min(3,num(stored('khipuStudio:cordScale',1),1)));S.colorChart=await get('/studio/assets/cord_colors.json');S.stats=stats;S.catalog=catalog;S.presets=[...presets,...BUILDER_PRESETS];S.sampleMeta=meta;const values=new Float64Array(binary),n=meta.samples_per_drum;S.samples={low:values.slice(0,n),high:values.slice(n,n*2),...extraSamples()};
-  S.saved=stored('khipuStudio:saved',[]);if(!Array.isArray(S.saved))S.saved=[];renderPresets();
+  S.saved=stored('khipuStudio:saved',[]);if(!Array.isArray(S.saved))S.saved=[];const coded=assignSavedCodes(S.saved,num(stored('khipuStudio:nextSavedCode',1),1));S.saved=coded.saved;S.nextSavedCode=coded.nextNumber;try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));localStorage.setItem('khipuStudio:nextSavedCode',String(S.nextSavedCode));}catch{toast('Codes are available now, but browser storage could not save them. Export arrangements to keep a copy.');}renderPresets();
   $('headlineStats').innerHTML=[[stats.khipus,'KHIPUS'],[stats.cords,'CORDS'],[stats.knot_records,'KNOT / GROUP RECORDS']].map(([n,t])=>`<div><strong>${n.toLocaleString()}</strong><span>${t}</span></div>`).join('');
   const draft=stored('khipuStudio:draft',null);if(draft?.version===1){try{const x=safeSettings(draft.settings);await loadKhipu(x.khipu,{settings:x});$('presetNote').textContent='Restored your last arrangement. Your source records remain unchanged.';}catch{await loadPreset('favorite');}}
   else await loadPreset('favorite');
@@ -269,7 +272,7 @@ async function init(){
   $('buildMode').onchange=()=>{S.settings.mode=$('buildMode').value;syncControls();refresh({tracks:true});renderWhole();};
   $('buildAlignment').onchange=()=>{S.settings.alignment=$('buildAlignment').value;S.settings.cycle=0;syncControls();refresh();renderWhole();};
   $('buildSpeed').oninput=()=>{const value=Number($('buildSpeed').value);if(!Number.isFinite(value)||value<.05||value>1)return;S.settings.secondsPerCm=value;S.settings.cycle=0;syncControls();refresh();};
-  $('buildCodeLoad').onclick=()=>{const code=$('buildCode').value.trim().toUpperCase();if(!BUILDER_PRESETS.some(p=>p.id===code)){toast('Choose TURN-01, FAMILY-01 or FAMILY-02.');return;}loadPreset(code).catch(fail);};$('buildCode').onkeydown=e=>{if(e.key==='Enter')$('buildCodeLoad').click();};$('buildCodes').querySelectorAll('[data-builder-code]').forEach(b=>b.onclick=()=>loadPreset(b.dataset.builderCode).catch(fail));
+  $('buildCodeLoad').onclick=()=>{const code=$('buildCode').value.trim().toUpperCase();if(!BUILDER_PRESETS.some(p=>p.id===code)&&!S.saved.some(p=>p.code===code)){toast('Code not found. Choose a code listed below, such as HUM-01, FAMILY-02 or SAVED-001.');return;}loadPreset(code).catch(fail);};$('buildCode').onkeydown=e=>{if(e.key==='Enter')$('buildCodeLoad').click();};$('buildCodes').querySelectorAll('[data-builder-code]').forEach(b=>b.onclick=()=>loadPreset(b.dataset.builderCode).catch(fail));
   $('buildSave').onclick=saveSetupDialog;$('buildStop').onclick=stop;$('buildLoad').onclick=()=>{const id=$('buildPreset').value;if(id!=='draft')loadPreset(id).then(()=>{$('buildPreset').value=id;}).catch(fail);};
   $('mapClear').onclick=()=>{S.settings.tracks=[];refresh({tracks:true,library:true});renderWhole();};
   $('mapCountPitch').onclick=()=>{S.settings.mode='count';S.settings.control.type='original';S.settings.cycle=0;for(const t of S.settings.tracks){t.model='inherit';t.instrument='color';}syncControls();refresh({tracks:true});renderWhole();toast(S.plan?'Turn/count now selects pitch; spacing and color instruments are retained.':'A selected cord is missing a usable count. See Compose for details.');};

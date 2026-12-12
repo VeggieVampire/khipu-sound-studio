@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "existing_codes": [
+    "SAVED-001",
+    "SAVED-002",
+    "SAVED-003"
+  ],
+  "existing_names_preserved": true,
+  "existing_codes_persist_reload": true,
+  "case_insensitive_load": true,
+  "new_code": "SAVED-004",
+  "new_name": "Humming trial · first turn-number pitch · KH0275",
+  "new_code_persist_reload": true,
+  "loaded_khipu": "KH0275",
+  "cords": [
+    "p75",
+    "p76",
+    "p7",
+    "p7s1",
+    "p34"
+  ],
+  "events": 10,
+  "period_seconds": 12.025,
+  "loop": true,
+  "playing": true,
+  "console_errors": []
+}

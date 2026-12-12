@@ -144,5 +144,70 @@ export const BUILDER_PRESETS=[
       }
     },
     "note": "Both children attach 0.5 cm down p7. MB drum; AB panpipe. Eleven events; grandchild excluded."
+  },
+  {
+    "id": "HUM-01",
+    "name": "HUM-01 · first turn-number trial · KH0275",
+    "khipu": "KH0275",
+    "settings": {
+      "khipu": "KH0275",
+      "includeUnresolved": true,
+      "tracks": [
+        {
+          "cord": "p75",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 0.75
+        },
+        {
+          "cord": "p76",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p7",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p7s1",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p34",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        }
+      ],
+      "mode": "count",
+      "alignment": "attachment",
+      "secondsPerCm": 0.45,
+      "cycle": 0,
+      "palette": {
+        "AB": "low",
+        "W:AB": "high",
+        "W:BG": "click"
+      },
+      "control": {
+        "type": "original",
+        "seed": 42
+      }
+    },
+    "note": "Recreated first turn-number pitch audition from the recorded browser checkpoints: KH0275 p75,p76,p7,p7s1,p34. Color-selected low/high drums transposed by count. Original spacing, exact known attachments, p75 at 75 percent. A candidate for the humming/throat-like sound the user requested."
   }
 ];
