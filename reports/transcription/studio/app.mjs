@@ -1,3 +1,4 @@
+import {playbackHelp,autoFixPlayback} from './playback_help.mjs?v=3.7';
 import {assignSavedCodes} from './saved_preset_codes.mjs?v=3.2';
 import {BUILDER_PRESETS} from './builder_presets.mjs?v=3.5';
 import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.9';
@@ -112,19 +113,25 @@ function refresh({tracks=false,library=false}={}){
  if(!S.k)return;$('preset').value='draft';S.cache=null;let error='';try{S.settings.includeUnresolved=true;S.plan=compile(S.k,S.settings);}catch(e){S.plan=null;error=e.message;}
  const n=S.settings.tracks.length;$('arrangementTitle').textContent=n?`${n} cord${n===1?'':'s'}. Your starting points.`:'Choose your first cord.';
  $('arrangementStats').textContent=S.plan?`${S.plan.events.length} strikes · ${S.plan.period.toFixed(3)} second cycle · ${S.settings.secondsPerCm.toFixed(2)} seconds/cm${S.settings.control.type==='shuffle'?' · SHUFFLED CONTROL':''}`:'Choose measured cords from the collection to build a loop.';
- $('planError').hidden=!error||!n;$('planError').textContent=error;$('play').disabled=!S.plan;$('exportWav').disabled=!S.plan;
+ S.playbackHelp=error&&n?playbackHelp(S.k,S.settings,error):null;$('planError').hidden=!error||!n;$('planError').textContent=error;$('play').disabled=!S.plan;$('exportWav').disabled=!S.plan;
  if(tracks){renderTracks();renderPalette();renderPhysical();}if(library)renderCords();renderTimeline();syncBuilder();persist();
  if(S.playing){if(S.plan){clearTimeout(timer);timer=setTimeout(()=>startAudio(true).catch(fail),130);}else stop();}
 }
 function syncBuilder(){
  $('buildMode').value=S.settings.mode;$('buildAlignment').value=S.settings.alignment;if(document.activeElement!==$('buildSpeed'))$('buildSpeed').value=S.settings.secondsPerCm;
- $('buildError').textContent=$('planError').textContent;$('buildError').hidden=$('planError').hidden;
- const blocked=!$('planError').hidden,attachment=blocked&&$('planError').textContent.includes('parent attachment depth');
- $('transportProblem').hidden=!blocked;$('transportProblemText').textContent=blocked?'Cannot play: '+$('planError').textContent:'';for(const id of ['planFixOrigin','buildFixOrigin','transportFixOrigin'])$(id).hidden=!attachment;
+ renderPlaybackHelp();
  $('mapPlay').disabled=!S.plan;$('mapSelection').textContent=S.settings.tracks.length+' selected'+(S.plan?' · '+S.plan.events.length+' events · '+S.plan.period.toFixed(3)+'s loop':'');
 }
+function renderPlaybackHelp(){
+ const h=S.playbackHelp,blocked=!!h;const content=h?'<strong>'+esc(h.title)+'</strong><p>'+esc(h.why)+'</p><p><b>How to fix it:</b> '+esc(h.fix)+'</p>'+(h.canAuto?'<p>Click <b>Auto-fix playback</b>, then <b>Play loop</b>.</p>':'')+'<details><summary>Keep the current interpretation</summary><p>'+esc(h.manual)+'</p></details>':'';
+ for(const id of ['planError','buildError']){$(id).hidden=!blocked;$(id).innerHTML=content;}
+ $('transportProblem').hidden=!blocked;$('transportProblemText').innerHTML=content;
+ for(const id of ['planFixOrigin','buildFixOrigin','transportFixOrigin'])$(id).hidden=true;
+ for(const [id,target] of [['planHelpActions','planError'],['buildHelpActions','buildError'],['transportHelpActions','transportProblemText']]){let box=$(id);if(!box){box=document.createElement('div');box.id=id;box.className='playback-help-actions';$(target).after(box);}box.hidden=!blocked;box.innerHTML=h?((h.canAuto?'<button class="primary" data-playback-fix="auto">Auto-fix playback</button>':'')+(h.issues.length?'<button class="secondary" data-playback-fix="inspect">Inspect '+esc(h.inspectCord||h.issues[0].cord)+'</button><button class="secondary" data-playback-fix="remove">Remove problem cords</button>':'')):'';
+ box.querySelectorAll('[data-playback-fix]').forEach(b=>b.onclick=()=>{const help=S.playbackHelp;if(!help)return;if(b.dataset.playbackFix==='inspect'){inspect(help.inspectCord||help.issues[0].cord);return;}if(b.dataset.playbackFix==='auto'){const result=autoFixPlayback(S.settings,help);S.settings=result.settings;S.lastPlaybackFix=result.changes;toast('Auto-fix: '+result.changes.join(' · ')+'.');}else {const ids=new Set(help.issues.map(i=>i.cord));S.settings.tracks=S.settings.tracks.filter(t=>!ids.has(t.cord));toast('Removed '+ids.size+' problem cords. Other cords kept.');}syncControls();refresh({tracks:true,library:true});renderWhole();});}
+}
 function renderTimeline(){
- const p=S.plan;if(!p){const any=S.k.cords.some(eligible);$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">'+(S.settings.tracks.length?esc($('planError').textContent):any?'Select measured cords below to build a loop. For twist mode, each knot also needs a recorded S/Z twist.':'This khipu has no complete playable cords. Its measurements are missing, grouped or unresolved. Source cords remain visible below and in Collection.')+'</div>';return;}
+ const p=S.plan;if(!p){const any=S.k.cords.some(eligible);$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">'+(S.settings.tracks.length?esc(S.playbackHelp?.why||$('planError').textContent):any?'Select measured cords below to build a loop. For twist mode, each knot also needs a recorded S/Z twist.':'This khipu has no complete playable cords. Its measurements are missing, grouped or unresolved. Source cords remain visible below and in Collection.')+'</div>';return;}
  const columns=playbackColumns(S.settings.tracks.length),width=columns.width;$('timeline').style.width=width+'px';const top=78,bottom=390,h=438,span=p.period,y=t=>top+t/span*(bottom-top);
  let svg=`<svg viewBox="0 0 ${width} ${h}" style="width:${width}px;min-width:${width}px;height:438px" role="img" aria-label="Vertical cord playback, time moves from top to bottom"><rect width="100%" height="100%" fill="#fcfcf5"/><text id="playingTime" x="12" y="20" font-size="11" fill="#60766a">${S.playing?'Playing':'Ready'} · top → bottom</text>`;
  for(let i=0;i<=6;i++){const t=span*i/6;svg+=`<line x1="52" x2="${width-18}" y1="${y(t)}" y2="${y(t)}" stroke="#e5eadc"/><text x="6" y="${y(t)+4}" fill="#788373" font-size="10">${t.toFixed(2)}s</text>`;}
@@ -222,7 +229,7 @@ function tick(){
  requestAnimationFrame(tick);
 }
 
-function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude and turn/count pitch mapping (1 = 220 Hz, each +1 multiplies frequency by 9/8) are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
+function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude and turn/count pitch mapping (1 = 220 Hz, each +1 multiplies frequency by 9/8) are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent,playback_adjustments:S.lastPlaybackFix||[]};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
  $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();const coded=assignSavedCodes([...S.saved,{...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString(),loop:$('loop').checked}],S.nextSavedCode);S.saved=coded.saved;S.nextSavedCode=coded.nextNumber;try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));localStorage.setItem('khipuStudio:nextSavedCode',String(S.nextSavedCode));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);$('buildPreset').value=$('preset').value;$('buildCode').value=S.saved.at(-1).code;toast('Saved as '+S.saved.at(-1).code+' · '+name+'.');};

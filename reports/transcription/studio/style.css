@@ -29,3 +29,5 @@
 .build-code-entry{display:flex;gap:8px;margin:10px 0}.build-code-entry input{flex:1;min-width:90px;font-family:monospace}.build-code-choices{display:flex;flex-wrap:wrap;gap:7px}.build-code-choices button{font-size:11px}
 
 .transport-problem{flex-basis:100%;display:flex;gap:10px;align-items:center;color:#803c29;background:#fff3e9;padding:8px 12px;border:1px solid #e3bfa6;border-radius:7px;font-size:12px}.transport-problem[hidden]{display:none}.transport-problem span{flex:1;overflow-wrap:anywhere}.transport-problem button{flex-shrink:0;font-size:11px}#planFixOrigin,#buildFixOrigin{margin:8px 0}#planFixOrigin[hidden],#buildFixOrigin[hidden],#transportFixOrigin[hidden]{display:none}
+
+.playback-help-actions{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.playback-help-actions[hidden]{display:none}.transport-problem{align-items:flex-start;max-height:38vh;overflow-y:auto}.transport-problem p{margin:5px 0}.transport-problem .playback-help-actions{min-width:150px;max-width:240px}.transport-problem details{font-size:11px}.error p{margin:8px 0}.error details{font-size:12px}

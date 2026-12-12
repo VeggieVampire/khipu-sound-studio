@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "khipu": "KH0264",
+  "named_problem_cords": [
+    "p1s1",
+    "p1s2"
+  ],
+  "explains_why": true,
+  "explains_fix_before_apply": true,
+  "offers_inspect_and_remove": true,
+  "auto_fix": {
+    "alignment": "origin",
+    "cycle": 0,
+    "cords_retained": 8,
+    "events_retained": 8,
+    "voice": "tone",
+    "source_changed": false,
+    "playback_verified": true,
+    "period_seconds": 5.275
+  },
+  "missing_position_auto_fix": false
+}
