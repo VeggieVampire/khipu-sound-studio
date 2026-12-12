@@ -2,6 +2,14 @@
 
 Build and loop musical experiments directly from source-linked khipu cords. Explore all 677 catalogued khipus, select any number of cords or connected families, see cord colors and knot turn/count numbers, and listen with recorded spacing.
 
+## Watch the walkthrough
+
+A **1 minute 35 second guide** to setup, selecting cords, looping playback and saving combinations. Hear the **HUM-02 humming example** first, then follow along.
+
+https://github.com/user-attachments/assets/996c621f-7f1f-4925-8afd-3c8dfd247726
+
+[Download the video](reports/transcription/studio/video/khipu-sound-studio-walkthrough.mp4). Setup begins at **0:11** and looping playback at **1:00**. To reproduce the example, follow [Run the studio](#run-the-studio) below and enter **HUM-02** under **Try a preset code**.
+
 ## Run the studio
 
 Requires Python 3.10 or later. From this repository’s root, run:
