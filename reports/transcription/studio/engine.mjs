@@ -23,7 +23,7 @@ export function compile(k,settings){
  for(const t of active){
   const c=k.cords.find(c=>c.id===t.cord);if(!(settings.includeUnresolved?positionedCord(c):eligible(c)))throw Error(`${t.cord}: this full cord has missing, grouped or special-type knot measurements. Inspect its source record; no missing hits will be guessed.`);
   const mode=['drums','twist','count'].includes(t.model)?t.model:settings.mode;
-  const chosenInstrument=INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||'click');
+  const chosenInstrument=INSTRUMENTS[t.instrument]?t.instrument:(settings.palette[c.color]||(INSTRUMENTS[settings.defaultInstrument]?settings.defaultInstrument:'click'));
   const instrument=mode==='twist'&&!TONAL_VOICES.includes(chosenInstrument)?'tone':chosenInstrument;
   if(mode==='twist'&&c.knots.some(n=>!['S','Z'].includes(n.twist)))throw Error(`${c.id}: knot twist is unrecorded; use the drum model for this cord.`);
   if(mode==='count'&&c.knots.some(n=>!Number.isInteger(n.count_or_turns)||n.count_or_turns<1||220*Math.pow(9/8,n.count_or_turns-1)>20000))throw Error(c.id+': turn/count pitch needs a recorded positive integer in the audible range.');

@@ -68,6 +68,26 @@
       ],
       "events": 10,
       "period_seconds": 12.02498866213152
+    },
+    {
+      "code": "DRUM-COUNT-01",
+      "khipu": "KH0275",
+      "cords": [
+        "p75",
+        "p76",
+        "p7",
+        "p7s1",
+        "p34"
+      ],
+      "origins_cm": [
+        0,
+        0,
+        0,
+        15.5,
+        0
+      ],
+      "events": 10,
+      "period_seconds": 12.02498866213152
     }
   ],
   "source_unchanged": true

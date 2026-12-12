@@ -147,7 +147,73 @@ export const BUILDER_PRESETS=[
   },
   {
     "id": "HUM-01",
-    "name": "HUM-01 · first turn-number trial · KH0275",
+    "name": "HUM-01 · confirmed sustained humming tones · KH0275",
+    "khipu": "KH0275",
+    "settings": {
+      "khipu": "KH0275",
+      "includeUnresolved": true,
+      "tracks": [
+        {
+          "cord": "p75",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 0.75
+        },
+        {
+          "cord": "p76",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p7",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p7s1",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p34",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        }
+      ],
+      "mode": "count",
+      "alignment": "attachment",
+      "secondsPerCm": 0.45,
+      "cycle": 0,
+      "palette": {
+        "AB": "tone",
+        "W:AB": "tone",
+        "W:BG": "tone"
+      },
+      "control": {
+        "type": "original",
+        "seed": 42
+      },
+      "defaultInstrument": "tone"
+    },
+    "note": "User-confirmed humming setup: sustained simple tones, count pitch, recorded spacing and exact known attachments. Default sound for new cord arrangements. p75 volume 75 percent."
+  },
+  {
+    "id": "DRUM-COUNT-01",
+    "name": "DRUM-COUNT-01 · earlier pitched drum trial",
     "khipu": "KH0275",
     "settings": {
       "khipu": "KH0275",
@@ -208,6 +274,6 @@ export const BUILDER_PRESETS=[
         "seed": 42
       }
     },
-    "note": "Recreated first turn-number pitch audition from the recorded browser checkpoints: KH0275 p75,p76,p7,p7s1,p34. Color-selected low/high drums transposed by count. Original spacing, exact known attachments, p75 at 75 percent. A candidate for the humming/throat-like sound the user requested."
+    "note": "Earlier drum candidate rejected by the user as the humming sound; preserved for comparison."
   }
 ];

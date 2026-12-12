@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "confirmed_preset": "HUM-01",
+  "confirmed_saved_code": "SAVED-005",
+  "voices": {
+    "AB": "tone",
+    "W:AB": "tone",
+    "W:BG": "tone"
+  },
+  "new_khipu_test": {
+    "khipu": "KH0009",
+    "cord": "p2",
+    "color": "W:YB",
+    "instrument": "tone",
+    "mode": "count",
+    "alignment": "attachment"
+  },
+  "legacy_drum_candidate_preserved": "DRUM-COUNT-01",
+  "final_loop": {
+    "khipu": "KH0275",
+    "events": 10,
+    "period_seconds": 12.025,
+    "playing": true
+  }
+}
