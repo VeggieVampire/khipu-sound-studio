@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "khipu": "KH0264",
+  "selected_cords": [
+    "p1",
+    "p1s1",
+    "p1s2",
+    "p2",
+    "p2s1",
+    "p3",
+    "p3s1",
+    "p4"
+  ],
+  "attachment_mode_requires_mapping": true,
+  "explicit_cord_top_mode_events": 8,
+  "all_selected_knots_retained": true,
+  "source_positions_preserved": true,
+  "humming_voice_retained": true,
+  "source_unchanged": true,
+  "browser_checks": {
+    "error_visible_above_timeline": true,
+    "error_visible_beside_transport": true,
+    "one_click_playback": "8 events, 5.275 seconds",
+    "exact_mode_restored_after_test": true
+  }
+}
