@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "date": "2026-12-11",
+  "initial_view": "collection",
+  "color_mixer_synced": true,
+  "offset": {
+    "cord": "p7",
+    "offset_ms": 250,
+    "event_time_before": 3.7,
+    "event_time_after": 3.95,
+    "restored": true
+  },
+  "volume_percent_tested": 80,
+  "speed": {
+    "seconds_per_cm": 0.4,
+    "loop_seconds": 14.4,
+    "restored_to": 0.45
+  },
+  "mute_unmute": true,
+  "save_dialog": true,
+  "load_from_main": true,
+  "new_khipu_empty_selection": true,
+  "family_selection": true,
+  "inline_unknown_attachment_error": true,
+  "preset_codes": [
+    "TURN-01",
+    "FAMILY-01",
+    "FAMILY-02"
+  ],
+  "preset_events": [
+    14,
+    4,
+    11
+  ],
+  "case_insensitive_code": true,
+  "playback_verified": true,
+  "console_errors": []
+}

@@ -1,3 +1,4 @@
+import {BUILDER_PRESETS} from './builder_presets.mjs?v=3.1';
 import {layoutKhipu,knotSymbol,playbackColumns,cordFamily} from './layout.mjs?v=2.9';
 import {compile,render,wav,extraSamples,positionedCord,starterTracks,INSTRUMENTS,RATE,VERSION} from './engine.mjs?v=1.8';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,6 +32,7 @@ function renderCatalog(){
 }
 function renderPresets(){
  $('preset').innerHTML='<option value="draft" disabled>Current arrangement</option><optgroup label="Research presets">'+S.presets.map(p=>opt(p.id,p.name)).join('')+'</optgroup>'+(S.saved.length?'<optgroup label="Your saved setups">'+S.saved.map((p,i)=>opt('local:'+i,p.name)).join('')+'</optgroup>':'');
+ $('buildPreset').innerHTML=$('preset').innerHTML;$('buildPreset').value=$('preset').value||'draft';
 }
 async function loadKhipu(id,{settings=null}={}){
  const token=++loadTicket;$('status').textContent=`Loading ${id}…`;
@@ -48,7 +50,7 @@ async function loadKhipu(id,{settings=null}={}){
 }
 async function loadPreset(id){
  if(id.startsWith('local:')){const p=S.saved[Number(id.split(':')[1])];if(!p)return;await loadKhipu(p.settings.khipu,{settings:safeSettings(p.settings)});$('presetNote').textContent=p.notes||'Your saved arrangement.';setReference(null);$('preset').value=id;return;}
- const p=S.presets.find(p=>p.id===id);if(!p)return;const x=defaults();x.khipu=p.khipu;x.cycle=p.cycle;x.tracks=p.cords.map((cord,i)=>({cord,offsetMs:p.offsets[i]||0,muted:false}));
+ const p=S.presets.find(p=>p.id===id);if(!p)return;if(p.settings){await loadKhipu(p.khipu,{settings:safeSettings(p.settings)});$('presetNote').textContent=p.note||'';setReference(null);$('preset').value=id;$('buildPreset').value=id;$('buildCode').value=id;$('loop').checked=true;return;}const x=defaults();x.khipu=p.khipu;x.cycle=p.cycle;x.tracks=p.cords.map((cord,i)=>({cord,offsetMs:p.offsets[i]||0,muted:false}));
  await loadKhipu(p.khipu,{settings:x});$('presetNote').textContent=p.note||'';setReference(p.audio);$('preset').value=id;
 }
 function setReference(url){$('referenceAudio').pause();if(url){$('referenceAudio').src=url;$('referenceAudio').hidden=false;$('referenceNote').textContent='Original saved listening recording. Stop live playback to compare.';}else{$('referenceAudio').removeAttribute('src');$('referenceAudio').hidden=true;$('referenceNote').textContent='No saved recording is attached to this arrangement.';}}
@@ -67,8 +69,10 @@ function toggleCord(id,on){
 }
 function renderPalette(){
  if(!S.k)return;const colors=[...new Set(S.settings.tracks.map(t=>S.k.cords.find(c=>c.id===t.cord)?.color).filter(Boolean))];
- $('palette').innerHTML=colors.length?colors.map(c=>`<div class="palette-row"><span><i class="dot" style="background:${instrumentColor(c)}"></i>${esc(c)}</span><select aria-label="Drum for ${esc(c)}" data-color="${esc(c)}">${Object.entries(INSTRUMENTS).map(([id,label])=>opt(id,label)).join('')}</select></div>`).join(''):'<p class="small">Add cords to assign color voices.</p>';
- $('palette').querySelectorAll('select').forEach(s=>{s.value=S.settings.palette[s.dataset.color]||'click';s.onchange=()=>{S.settings.palette[s.dataset.color]=s.value;renderPhysical();refresh();};});
+ for(const id of ['palette','buildPalette']){
+ $(id).innerHTML=colors.length?colors.map(c=>`<div class="palette-row"><span><span class="color-swatch" style="background:${specimenColor(c)}"></span>${esc(c)}</span><select aria-label="${id==='buildPalette'?'Builder instrument':'Drum'} for ${esc(c)}" data-color="${esc(c)}">${Object.entries(INSTRUMENTS).map(([id,label])=>opt(id,label)).join('')}</select></div>`).join(''):'<p class="small">Click cords to choose their instruments.</p>';
+ $(id).querySelectorAll('select').forEach(s=>{s.value=S.settings.palette[s.dataset.color]||'click';s.onchange=()=>{S.settings.palette[s.dataset.color]=s.value;renderPalette();renderPhysical();refresh();};});
+ }
 }
 function trackSoundControls(t,i){
  const c=S.k.cords.find(c=>c.id===t.cord),pitch=(t.model==='twist'||(!['drums','twist','count'].includes(t.model)&&S.settings.mode==='twist')),hasTwist=c?.knots.every(n=>['S','Z'].includes(n.twist));
@@ -99,15 +103,20 @@ function renderTracks(){
 }
 function setOffset(i,value){
  const t=S.settings.tracks[i];if(!t)return;t.offsetMs=Math.round(Math.max(-10000,Math.min(10000,value)));
- const slider=$('trackList').querySelector(`[data-slider="${i}"]`),input=$('trackList').querySelector(`[data-offset="${i}"]`);if(slider)slider.value=t.offsetMs;if(input)input.value=t.offsetMs;refresh();
+ const slider=$('trackList').querySelector(`[data-slider="${i}"]`),input=$('trackList').querySelector(`[data-offset="${i}"]`);if(slider)slider.value=t.offsetMs;if(input)input.value=t.offsetMs;const builder=$('mapSelectedCords').querySelector('[data-build-offset="'+i+'"]');if(builder&&builder!==document.activeElement)builder.value=t.offsetMs;refresh();
 }
 function refresh({tracks=false,library=false}={}){
  if(!S.k)return;$('preset').value='draft';S.cache=null;let error='';try{S.settings.includeUnresolved=true;S.plan=compile(S.k,S.settings);}catch(e){S.plan=null;error=e.message;}
  const n=S.settings.tracks.length;$('arrangementTitle').textContent=n?`${n} cord${n===1?'':'s'}. Your starting points.`:'Choose your first cord.';
  $('arrangementStats').textContent=S.plan?`${S.plan.events.length} strikes · ${S.plan.period.toFixed(3)} second cycle · ${S.settings.secondsPerCm.toFixed(2)} seconds/cm${S.settings.control.type==='shuffle'?' · SHUFFLED CONTROL':''}`:'Choose measured cords from the collection to build a loop.';
  $('planError').hidden=!error||!n;$('planError').textContent=error;$('play').disabled=!S.plan;$('exportWav').disabled=!S.plan;
- if(tracks){renderTracks();renderPalette();renderPhysical();}if(library)renderCords();renderTimeline();persist();
+ if(tracks){renderTracks();renderPalette();renderPhysical();}if(library)renderCords();renderTimeline();syncBuilder();persist();
  if(S.playing){if(S.plan){clearTimeout(timer);timer=setTimeout(()=>startAudio(true).catch(fail),130);}else stop();}
+}
+function syncBuilder(){
+ $('buildMode').value=S.settings.mode;$('buildAlignment').value=S.settings.alignment;if(document.activeElement!==$('buildSpeed'))$('buildSpeed').value=S.settings.secondsPerCm;
+ $('buildError').textContent=$('planError').textContent;$('buildError').hidden=$('planError').hidden;
+ $('mapPlay').disabled=!S.plan;$('mapSelection').textContent=S.settings.tracks.length+' selected'+(S.plan?' · '+S.plan.events.length+' events · '+S.plan.period.toFixed(3)+'s loop':'');
 }
 function renderTimeline(){
  const p=S.plan;if(!p){const any=S.k.cords.some(eligible);$('timeline').innerHTML='<div style="padding:45px 20px;text-align:center;color:#738474">'+(any?'Select measured cords below to build a loop. For twist mode, each knot also needs a recorded S/Z twist.':'This khipu has no complete playable cords. Its measurements are missing, grouped or unresolved. Source cords remain visible below and in Collection.')+'</div>';return;}
@@ -157,8 +166,8 @@ function renderWhole(){
  $('collectionKhipu').innerHTML=S.catalog.map(k=>opt(k.id,k.id+' · '+(k.alias||'No alias'))).join('');$('collectionKhipu').value=k.id;
  $('mapAttachment').textContent=S.settings.alignment==='attachment'?'✓ Recorded attachment timing':'Align playback to attachments';
  $('mapSelection').textContent=S.settings.tracks.length+' selected · '+(S.plan?S.plan.events.length+' events · '+S.plan.period.toFixed(3)+'s cycle':'choose measured cords');
- $('mapSelectedCords').innerHTML=S.settings.tracks.map((t,i)=>`<div class="map-sound-chip"><button class="secondary" data-map-remove="${esc(t.cord)}">${esc(t.cord)} ×</button>${trackSoundControls(t,i)}${trackVolumeControls(t,i)}</div>`).join('')||'<p class="small">Click any measured cord to select it. Click again to remove it.</p>';
- $('mapSelectedCords').querySelectorAll('[data-map-remove]').forEach(b=>b.onclick=()=>toggleCord(b.dataset.mapRemove,false));bindTrackSoundControls($('mapSelectedCords'));$('mapPlay').disabled=!S.plan;
+ $('mapSelectedCords').innerHTML=S.settings.tracks.map((t,i)=>`<div class="map-sound-chip"><button class="secondary" data-map-remove="${esc(t.cord)}">${esc(t.cord)} ×</button>${trackSoundControls(t,i)}${trackVolumeControls(t,i)}<label class="small">Offset (ms)<input type="number" aria-label="Builder offset for ${esc(t.cord)}" data-build-offset="${i}" step="25" value="${t.offsetMs}"></label><button class="secondary" data-build-mute="${i}" aria-pressed="${!!t.muted}">${t.muted?'Unmute':'Mute'} ${esc(t.cord)}</button></div>`).join('')||'<p class="small">Click any measured cord to select it. Click again to remove it.</p>';
+ $('mapSelectedCords').querySelectorAll('[data-map-remove]').forEach(b=>b.onclick=()=>toggleCord(b.dataset.mapRemove,false));bindTrackSoundControls($('mapSelectedCords'));$('mapSelectedCords').querySelectorAll('[data-build-offset]').forEach(el=>el.oninput=()=>{setOffset(+el.dataset.buildOffset,num(el.value));});$('mapSelectedCords').querySelectorAll('[data-build-mute]').forEach(el=>el.onclick=()=>{const t=S.settings.tracks[+el.dataset.buildMute];t.muted=!t.muted;refresh({tracks:true});renderWhole();});syncBuilder();
  $('knotLegend').innerHTML=[['E','Figure-eight'],['L','Long / turns'],['S','Single'],['?','Unresolved knot / group (plays at recorded depth)']].map(([type,label])=>'<span><svg viewBox="0 0 32 32">'+knotSymbol({type,eligible:type!=='?',count_or_turns:4},16,16)+'</svg>'+label+'</span>').join('');
  $('collectionTitle').textContent=`${k.id} · ${k.metadata.Aliases||'Catalog record'}`;
  $('collectionDetails').innerHTML='<div class="collection-meta">'+[['Recorded cords',cs.length],['Knot / group records',cs.reduce((n,c)=>n+c.knots.length,0)],['Cords with recorded knot positions',cs.filter(eligible).length],['Provenance',k.metadata.Provenance||'Unknown'],['Museum',k.metadata['Museum Name']||'Not recorded'],['Source recorder',k.metadata.Contributors||'Not recorded']].map(([a,b])=>`<div><small>${esc(a)}</small>${esc(b)}</div>`).join('')+'</div>';
@@ -211,10 +220,10 @@ function tick(){
 function project(){return {schema:'khipu-studio-setup/1.0',engine:VERSION,wind_synthesis:'wind-voice/1.0',settings:structuredClone(S.settings),compiled:S.plan?structuredClone(S.plan):null,source:{khipu:S.k.id,workbook:S.k.source,workbook_sha256:S.k.source_hash,dataset_hashes:S.stats.hashes,samples_sha256:S.sampleMeta.sha256},assumptions:'Color assignments,absolute speed,phase,loop closure and optional twist magnitude and turn/count pitch mapping (1 = 220 Hz, each +1 multiplies frequency by 9/8) are playback choices. Recorded spacing is preserved unless an explicitly labeled shuffle control is selected.',notes:$('presetNote').textContent};}
 function saveSetupDialog(){
  $('inspectTitle').textContent='Save this arrangement';$('inspectBody').innerHTML='<p>Saved on this browser. Export JSON for a portable,source-linked copy.</p><label>Name<input id="setupName" type="text" maxlength="100" placeholder="My three-cord experiment"></label><label>Listening notes<textarea id="setupNotes" rows="3" style="width:100%"></textarea></label><button id="confirmSave" class="primary">Save arrangement</button>';
- $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();S.saved.push({...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString()});try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);toast('Arrangement saved in this browser.');};
+ $('inspectDialog').showModal();$('setupName').focus();$('confirmSave').onclick=()=>{const name=$('setupName').value.trim()||`${S.k.id} arrangement`;const p=project();S.saved.push({...p,name,notes:$('setupNotes').value,savedAt:new Date().toISOString()});try{localStorage.setItem('khipuStudio:saved',JSON.stringify(S.saved));}catch(e){toast('Browser storage is full. Export JSON to keep this setup.');return;}$('inspectDialog').close();renderPresets();$('preset').value='local:'+(S.saved.length-1);$('buildPreset').value=$('preset').value;toast('Arrangement saved in this browser.');};
 }
 async function changeView(view){
- S.view=view;document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+view));document.querySelectorAll('.nav').forEach(e=>e.classList.toggle('active',e.dataset.view===view));
+ S.view=view;document.body.classList.toggle('building',view==='collection');document.querySelectorAll('.view').forEach(e=>e.classList.toggle('active',e.id==='view-'+view));document.querySelectorAll('.nav').forEach(e=>e.classList.toggle('active',e.dataset.view===view));
  if(view==='collection')renderWhole();if(view==='scores'&&!S.corpus){S.corpus=await get('/api/corpus');renderScores();await selectScore(S.corpus.find(w=>w.work==='E188'));}
  if(view==='archive'&&!S.library){$('assetList').textContent='Indexing local research assets…';S.library=await get('/api/library');renderAssets();}
 }
@@ -247,7 +256,7 @@ function fail(e){console.error(e);toast(e.message||String(e));$('status').textCo
 async function init(){
  try{
   const [stats,catalog,presets,meta,binary]=await Promise.all([get('/api/overview'),get('/api/catalog'),get('/api/presets'),get('/studio/assets/samples.json'),fetch('/api/drum-samples').then(r=>{if(!r.ok)throw Error('Drum sample load failed');return r.arrayBuffer();})]);
-  S.mapLengthScale=Math.max(.5,Math.min(3,num(stored('khipuStudio:cordScale',1),1)));S.colorChart=await get('/studio/assets/cord_colors.json');S.stats=stats;S.catalog=catalog;S.presets=presets;S.sampleMeta=meta;const values=new Float64Array(binary),n=meta.samples_per_drum;S.samples={low:values.slice(0,n),high:values.slice(n,n*2),...extraSamples()};
+  S.mapLengthScale=Math.max(.5,Math.min(3,num(stored('khipuStudio:cordScale',1),1)));S.colorChart=await get('/studio/assets/cord_colors.json');S.stats=stats;S.catalog=catalog;S.presets=[...presets,...BUILDER_PRESETS];S.sampleMeta=meta;const values=new Float64Array(binary),n=meta.samples_per_drum;S.samples={low:values.slice(0,n),high:values.slice(n,n*2),...extraSamples()};
   S.saved=stored('khipuStudio:saved',[]);if(!Array.isArray(S.saved))S.saved=[];renderPresets();
   $('headlineStats').innerHTML=[[stats.khipus,'KHIPUS'],[stats.cords,'CORDS'],[stats.knot_records,'KNOT / GROUP RECORDS']].map(([n,t])=>`<div><strong>${n.toLocaleString()}</strong><span>${t}</span></div>`).join('');
   const draft=stored('khipuStudio:draft',null);if(draft?.version===1){try{const x=safeSettings(draft.settings);await loadKhipu(x.khipu,{settings:x});$('presetNote').textContent='Restored your last arrangement. Your source records remain unchanged.';}catch{await loadPreset('favorite');}}
@@ -256,7 +265,12 @@ async function init(){
   $('khipuSearch').oninput=renderCatalog;$('khipu').onchange=()=>{setReference(null);$('presetNote').textContent='Select measured cords to start a new arrangement.';loadKhipu($('khipu').value).catch(fail);};$('cordSearch').oninput=renderCords;$('playableOnly').onchange=renderCords;
   $('mode').onchange=()=>{S.settings.mode=$('mode').value;refresh({tracks:true});renderWhole();};$('speed').oninput=()=>{S.settings.secondsPerCm=num($('speed').value,.45);$('speedValue').textContent=S.settings.secondsPerCm.toFixed(2);refresh();};$('cycle').oninput=()=>{S.settings.cycle=num($('cycle').value);refresh();};$('autoCycle').onclick=()=>{S.settings.cycle=0;$('cycle').value=0;refresh();};$('alignment').onchange=()=>{S.settings.alignment=$('alignment').value;refresh();};$('control').onchange=()=>{S.settings.control.type=$('control').value;refresh();};$('seed').oninput=()=>{S.settings.control.seed=num($('seed').value,42);refresh();};
   $('clearTracks').onclick=()=>{S.settings.tracks=[];refresh({tracks:true,library:true});renderWhole();};$('inspectSelected').onclick=()=>inspect(S.inspect||S.settings.tracks[0]?.cord);$('collectionSource').onclick=()=>inspect();$('chooseWhole').onclick=()=>changeView('collection');
-  $('collectionKhipu').onchange=()=>loadKhipu($('collectionKhipu').value).catch(fail);
+  $('collectionKhipu').onchange=()=>{const id=$('collectionKhipu').value;loadKhipu(id,{settings:{...structuredClone(S.settings),khipu:id,tracks:[],cycle:0}}).catch(fail);};
+  $('buildMode').onchange=()=>{S.settings.mode=$('buildMode').value;syncControls();refresh({tracks:true});renderWhole();};
+  $('buildAlignment').onchange=()=>{S.settings.alignment=$('buildAlignment').value;S.settings.cycle=0;syncControls();refresh();renderWhole();};
+  $('buildSpeed').oninput=()=>{const value=Number($('buildSpeed').value);if(!Number.isFinite(value)||value<.05||value>1)return;S.settings.secondsPerCm=value;S.settings.cycle=0;syncControls();refresh();};
+  $('buildCodeLoad').onclick=()=>{const code=$('buildCode').value.trim().toUpperCase();if(!BUILDER_PRESETS.some(p=>p.id===code)){toast('Choose TURN-01, FAMILY-01 or FAMILY-02.');return;}loadPreset(code).catch(fail);};$('buildCode').onkeydown=e=>{if(e.key==='Enter')$('buildCodeLoad').click();};$('buildCodes').querySelectorAll('[data-builder-code]').forEach(b=>b.onclick=()=>loadPreset(b.dataset.builderCode).catch(fail));
+  $('buildSave').onclick=saveSetupDialog;$('buildStop').onclick=stop;$('buildLoad').onclick=()=>{const id=$('buildPreset').value;if(id!=='draft')loadPreset(id).then(()=>{$('buildPreset').value=id;}).catch(fail);};
   $('mapClear').onclick=()=>{S.settings.tracks=[];refresh({tracks:true,library:true});renderWhole();};
   $('mapCountPitch').onclick=()=>{S.settings.mode='count';S.settings.control.type='original';S.settings.cycle=0;for(const t of S.settings.tracks){t.model='inherit';t.instrument='color';}syncControls();refresh({tracks:true});renderWhole();toast(S.plan?'Turn/count now selects pitch; spacing and color instruments are retained.':'A selected cord is missing a usable count. See Compose for details.');};
   $('mapAttachment').onclick=()=>{S.settings.alignment='attachment';$('alignment').value='attachment';S.settings.cycle=0;$('cycle').value=0;refresh();renderWhole();toast(S.plan?'Playback now follows recorded parent attachment depths.':'Exact playback needs recorded attachment depths for every selected child. See Compose for details.');};
@@ -270,7 +284,7 @@ async function init(){
   $('importSetup').onchange=async()=>{try{const file=$('importSetup').files[0];if(!file)return;if(file.size>2000000)throw Error('Setup files must be smaller than2MB.');const p=JSON.parse(await file.text());if(p.schema!=='khipu-studio-setup/1.0')throw Error('Unrecognized setup schema.');const x=safeSettings(p.settings);await loadKhipu(x.khipu,{settings:x});$('presetNote').textContent=p.notes||'Imported arrangement.';setReference(null);if(p.source?.dataset_hashes?.khipus!==S.stats.hashes.khipus)toast('This setup references a different data snapshot. Check the source records before comparing results.');else toast('Setup imported.');}catch(e){fail(e);}finally{$('importSetup').value='';}};
   $('assetSearch').oninput=()=>{S.assetLimit=70;renderAssets();};$('assetKind').onchange=()=>{S.assetLimit=70;renderAssets();};$('moreAssets').onclick=()=>{S.assetLimit+=100;renderAssets();};
   window.addEventListener('keydown',e=>{if(e.code==='Space'&&!['INPUT','TEXTAREA','SELECT','BUTTON'].includes(document.activeElement.tagName)&&!$('inspectDialog').open){e.preventDefault();if(S.playing)stop();else startAudio(false).catch(fail);}});
-  tick();window.KhipuStudio={state:S,compile,render,wav,project,loadPreset,loadKhipu,stop,startAudio,makeAudio,changeView};
+  await changeView('collection');tick();window.KhipuStudio={state:S,compile,render,wav,project,loadPreset,loadKhipu,stop,startAudio,makeAudio,changeView};
  }catch(e){fail(e);$('status').textContent='Unable to load the studio: '+e.message;}
 }
 init();
