@@ -275,5 +275,55 @@ export const BUILDER_PRESETS=[
       }
     },
     "note": "Earlier drum candidate rejected by the user as the humming sound; preserved for comparison."
+  },
+  {
+    "id": "HUM-02",
+    "name": "HUM-02 · KH0049 parent p91 + two children · humming",
+    "khipu": "KH0049",
+    "settings": {
+      "khipu": "KH0049",
+      "includeUnresolved": true,
+      "tracks": [
+        {
+          "cord": "p91",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p91s4",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        },
+        {
+          "cord": "p91s7",
+          "offsetMs": 0,
+          "muted": false,
+          "model": "inherit",
+          "instrument": "color",
+          "volume": 1
+        }
+      ],
+      "mode": "count",
+      "alignment": "attachment",
+      "secondsPerCm": 0.45,
+      "cycle": 0,
+      "defaultInstrument": "tone",
+      "palette": {
+        "W": "tone",
+        "AB": "tone",
+        "MB": "tone"
+      },
+      "control": {
+        "type": "original",
+        "seed": 42
+      }
+    },
+    "note": "Confirmed sustained humming voice transferred to KH0049. Parent p91 has 4 knot entries; direct children p91s4 and p91s7 each have 3. Both attach at recorded 7.5 cm depth. Other children excluded to keep exactly three cords. Count pitch, original spacing, zero offsets."
   }
 ];

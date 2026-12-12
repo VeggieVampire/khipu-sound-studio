@@ -88,6 +88,22 @@
       ],
       "events": 10,
       "period_seconds": 12.02498866213152
+    },
+    {
+      "code": "HUM-02",
+      "khipu": "KH0049",
+      "cords": [
+        "p91",
+        "p91s4",
+        "p91s7"
+      ],
+      "origins_cm": [
+        0,
+        7.5,
+        7.5
+      ],
+      "events": 10,
+      "period_seconds": 11.12498866213152
     }
   ],
   "source_unchanged": true
